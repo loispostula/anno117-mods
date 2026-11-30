@@ -101,21 +101,7 @@ Upstream checks read the ZIPs in `UPSTREAM_DIR` (matched by the `ModID` in each 
 
 ### CI and releases
 
-`.github/workflows/ci.yml`:
-
-- Push / PR: run tests, build the ZIP, upload it as the `mod-zip` artifact.
-- Tag `vX.Y.Z` (must equal `Version` in `mod/modinfo.json`): create a GitHub Release with the ZIP, then upload it to mod.io.
-
-mod.io upload runs only when these are set in the repository settings:
-
-| Kind | Name | Value |
-|---|---|---|
-| Variable | `MODIO_GAME_ID` | numeric Anno 117 game ID on mod.io |
-| Variable | `MODIO_MOD_ID` | numeric ID of a mod page you own |
-| Secret | `MODIO_TOKEN` | mod.io OAuth token with write scope |
-| Secret | `MODIO_DOMAIN` | API subdomain from mod.io/me/access, `<this>.modapi.io` (`api.mod.io` is deprecated) |
-
-Create the mod.io page manually first (logo: `media/modio-logo.png`). `MODIO_TOKEN` must be an OAuth 2 access token with read+write scope from mod.io/me/access: an API key is read-only and cannot upload. Release flow: bump `Version` in `mod/modinfo.json`, commit, tag `v<version>`, push the tag.
+See the [hub README](../../README.md#ci-and-releases). Tag: `olive-oil-amphora/v<version>`.
 
 ## Layout
 
@@ -135,4 +121,4 @@ media/modio-chains.png  mod.io gallery image: production chains
 
 ## Licensing
 
-[MIT](LICENSE), including the olive oil amphora icon. Third-party mod files are not redistributed. The mod.io images in `media/` show game goods icons and the Unguentarium and Oil Lamp icons; those belong to their owners and are not covered by the MIT license. Anno and its names belong to their respective owners.
+[MIT](../../LICENSE), including the olive oil amphora icon. Third-party mod files are not redistributed. The mod.io images in `media/` show game goods icons and the Unguentarium and Oil Lamp icons; those belong to their owners and are not covered by the MIT license. Anno and its names belong to their respective owners.
