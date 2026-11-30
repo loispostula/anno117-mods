@@ -44,7 +44,7 @@ Listing image `media/modio-logo.png` (1920×1080, goods icons from the game via 
 
 > Two new NPC traders on islands of their own: Metallarius in Latium and Gobannix in Albion sell the ores and minerals of their region (coal, iron, gold, silver, tin, copper, marble, granite...). New game required.
 
-Once the mod.io page exists, add `modio.json` with its `mod_id` so tag releases upload there.
+Page: [mod.io/g/anno-117-pax-romana/m/ore-traders](https://mod.io/g/anno-117-pax-romana/m/ore-traders) (mod ID `6564726`, in `modio.json`, so tag releases upload there). 0.1.0 was uploaded by hand.
 
 ## Unresolved issues
 
