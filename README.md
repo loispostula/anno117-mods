@@ -4,8 +4,8 @@ My mods for Anno 117: Pax Romana. One folder per mod under `mods/`, each self-co
 
 | Mod | Folder | ModID | Version | mod.io |
 |---|---|---|---|---|
-| Olive Oil in Amphorae | [`mods/olive-oil-amphora`](mods/olive-oil-amphora) | `olive-oil-amphora-compat` | 0.2.0 | ID `6446381` |
-| NPC Traders Sell All Finished Goods | [`mods/traders-all-goods`](mods/traders-all-goods) | `traders-sell-all-goods-postula` | 0.3.1 | [page](https://mod.io/g/anno-117-pax-romana/m/npc-traders-sell-all-finished-goods) |
+| Olive Oil in Amphorae | [`mods/olive-oil-amphora`](mods/olive-oil-amphora) | `olive-oil-amphora-compat` | 0.3.0 | ID `6446381` |
+| NPC Traders Sell All Finished Goods | [`mods/traders-all-goods`](mods/traders-all-goods) | `traders-sell-all-goods-postula` | 0.4.0 | [page](https://mod.io/g/anno-117-pax-romana/m/npc-traders-sell-all-finished-goods) |
 
 ## Development
 
