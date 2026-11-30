@@ -3,18 +3,44 @@ name: CI
 on:
   push:
     branches: [main]
-    tags: ["v*"]
+    tags: ["*/v*"]
   pull_request:
 
 permissions:
   contents: read
 
 jobs:
-  build:
+  mods:
     runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.list.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+      # A tag <mod>/vX.Y.Z builds and releases only that mod.
+      - id: list
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/* ]]; then
+            mod="${GITHUB_REF_NAME%/v*}"
+            [ -f "mods/$mod/mod/modinfo.json" ] || { echo "::error::no mod $mod"; exit 1; }
+            echo "list=[\"$mod\"]" >> "$GITHUB_OUTPUT"
+          else
+            echo "list=$(ls mods | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
+          fi
+
+  build:
+    needs: mods
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        mod: ${{ fromJSON(needs.mods.outputs.list) }}
+    defaults:
+      run:
+        working-directory: mods/${{ matrix.mod }}
     outputs:
       zip: ${{ steps.package.outputs.zip }}
       version: ${{ steps.package.outputs.version }}
+      modio_id: ${{ steps.package.outputs.modio_id }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,28 +52,30 @@ jobs:
           zip=$(python tools/package.py)
           echo "zip=$(basename "$zip")" >> "$GITHUB_OUTPUT"
           echo "version=$(jq -r .Version mod/modinfo.json)" >> "$GITHUB_OUTPUT"
+          echo "modio_id=$(jq -r '.mod_id // empty' modio.json 2>/dev/null)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
-          name: mod-zip
-          path: dist/*.zip
+          name: ${{ matrix.mod }}
+          path: mods/${{ matrix.mod }}/dist/*.zip
           if-no-files-found: error
 
+  # Matrix outputs are last-writer-wins; a tag run has exactly one mod, so they are that mod's.
   release:
-    if: startsWith(github.ref, 'refs/tags/v')
-    needs: build
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [mods, build]
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
       - name: Check tag matches modinfo version
-        if: github.ref_name != format('v{0}', needs.build.outputs.version)
+        if: github.ref_name != format('{0}/v{1}', fromJSON(needs.mods.outputs.list)[0], needs.build.outputs.version)
         run: |
           echo "::error::tag ${{ github.ref_name }} does not match modinfo Version ${{ needs.build.outputs.version }}"
           exit 1
       - uses: actions/download-artifact@v4
         with:
-          name: mod-zip
           path: dist
+          merge-multiple: true
       - name: GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -60,16 +88,16 @@ jobs:
             gh release create "$GITHUB_REF_NAME" "$zip" --repo "$GITHUB_REPOSITORY" --generate-notes --prerelease
           fi
       - name: Upload to mod.io
-        if: vars.MODIO_GAME_ID != '' && vars.MODIO_MOD_ID != ''
+        if: vars.MODIO_GAME_ID != '' && needs.build.outputs.modio_id != ''
         # v3.0.0. Its default host is g-<game>.modapi.io; mod.io wants the account's
         # modapi.io domain from mod.io/me/access, injected through the action's URL override.
         uses: nickelc/upload-to-modio@48cc22afe94d0d93083ba6f49946cef1090153a2
         env:
-          MODIO_DEBUG_OVERRIDE_URL: ${{ secrets.MODIO_DOMAIN && format('https://{0}.modapi.io/v1/games/{1}/mods/{2}/files', secrets.MODIO_DOMAIN, vars.MODIO_GAME_ID, vars.MODIO_MOD_ID) || '' }}
+          MODIO_DEBUG_OVERRIDE_URL: ${{ secrets.MODIO_DOMAIN && format('https://{0}.modapi.io/v1/games/{1}/mods/{2}/files', secrets.MODIO_DOMAIN, vars.MODIO_GAME_ID, needs.build.outputs.modio_id) || '' }}
         with:
           token: ${{ secrets.MODIO_TOKEN }}
           game: ${{ vars.MODIO_GAME_ID }}
-          mod: ${{ vars.MODIO_MOD_ID }}
+          mod: ${{ needs.build.outputs.modio_id }}
           path: dist/${{ needs.build.outputs.zip }}
           version: ${{ needs.build.outputs.version }}
           active: true
