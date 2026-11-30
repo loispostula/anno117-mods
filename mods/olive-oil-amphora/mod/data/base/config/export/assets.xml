@@ -24,6 +24,27 @@
     <CycleTime>270</CycleTime>
   </ModOp>
 
+  <!-- Egyptian Olive Press (152729): same batch recipe as the Roman one. -->
+  <ModOp GUID="152729" Add="FactoryBase/FactoryInputs"
+         Condition="!FactoryBase/FactoryInputs/Item[Product='31700']">
+    <Item>
+      <Product>31700</Product>
+      <Amount>1</Amount>
+      <StorageAmount>3</StorageAmount>
+    </Item>
+  </ModOp>
+  <ModOp GUID="152729" Merge="FactoryBase/FactoryInputs/Item[Product='2072']">
+    <Amount>3</Amount>
+    <StorageAmount>9</StorageAmount>
+  </ModOp>
+  <ModOp GUID="152729" Merge="FactoryBase/FactoryOutputs/Item[Product='2149']">
+    <Amount>3</Amount>
+    <StorageAmount>6</StorageAmount>
+  </ModOp>
+  <ModOp GUID="152729" Merge="FactoryBase">
+    <CycleTime>270</CycleTime>
+  </ModOp>
+
   <!-- Production chain views: Latium (31806) and Albion (55972) olive oil. -->
   <ModOp GUID="31806" Add="ProductionChain/Tier1"
          Condition="!ProductionChain/Tier1/Item[Building='3199']">
@@ -47,6 +68,90 @@
   </ModOp>
 
   <!--
+    Egyptian Potter: vanilla has no amphorae workshop in Aegyptus. Built on the Roman Potter (3199,
+    Roman graphics, as some vanilla Egyptian buildings use) with mud + reeds, Egyptian costs and
+    Scribe workers. Every overridden list keeps the base list's length, so it reads the same whether
+    the game replaces the list or patches it item by item.
+  -->
+  <ModOp Add="/AssetList/Groups[last()]"><Group><Assets /></Group></ModOp>  <!-- loader workaround: needed once before Asset ModOps -->
+  <Asset>
+    <BaseAssetGUID>3199</BaseAssetGUID>
+    <Values>
+      <Standard>
+        <GUID>2001004200</GUID>
+        <Name>Production Household Greco Roman Amphorae (olive-oil-amphora)</Name>
+      </Standard>
+      <Building>
+        <AssociatedRegions>Egyptian</AssociatedRegions>
+      </Building>
+      <Cost>
+        <Costs>
+          <Item><Ingredient>1010017</Ingredient></Item>
+          <Item><Ingredient>151704</Ingredient><Amount>2</Amount></Item>
+          <Item><Ingredient>2176</Ingredient><Amount>2</Amount></Item>
+          <Item><Ingredient>2178</Ingredient></Item>
+          <Item><Ingredient>2152</Ingredient></Item>
+          <Item><Ingredient>151705</Ingredient></Item>
+        </Costs>
+      </Cost>
+      <Selection>
+        <ParticipantMessageArcheType>153073</ParticipantMessageArcheType>
+      </Selection>
+      <FactoryBase>
+        <FactoryInputs>
+          <Item><Product>2102</Product><Amount>1</Amount><StorageAmount>4</StorageAmount></Item>
+          <Item><Product>2103</Product><Amount>1</Amount><StorageAmount>4</StorageAmount></Item>
+        </FactoryInputs>
+      </FactoryBase>
+      <Maintenance>
+        <Maintenances>
+          <Item><Product>1010017</Product><Amount>14</Amount></Item>
+          <Item><Product>150545</Product><Amount>4</Amount></Item>
+        </Maintenances>
+      </Maintenance>
+      <AttributeProvider>
+        <Population>150534</Population>
+      </AttributeProvider>
+    </Values>
+  </Asset>
+  <Asset>
+    <BaseAssetGUID>3300</BaseAssetGUID>
+    <Values>
+      <Standard>
+        <GUID>2001004201</GUID>
+        <Name>Production Chain Greco Roman Amphorae (olive-oil-amphora)</Name>
+      </Standard>
+      <ProductionChain>
+        <Building>2001004200</Building>
+        <Tier1>
+          <Item><Building>151998</Building></Item>
+          <Item><Building>151997</Building></Item>
+        </Tier1>
+      </ProductionChain>
+    </Values>
+  </Asset>
+  <!-- Build menu: Scribes tier (152081). Unlocked with olive oil (pool 153254, 300 Scribes). -->
+  <ModOp GUID="152081" Add="ConstructionCategory/BuildingList"
+         Condition="!ConstructionCategory/BuildingList/Item[Building='2001004201']">
+    <Item><Building>2001004201</Building></Item>
+  </ModOp>
+  <ModOp GUID="153254" Add="AssetPool/AssetList"
+         Condition="!AssetPool/AssetList/Item[Asset='2001004200']">
+    <Item><Asset>2001004201</Asset></Item>
+    <Item><Asset>2001004200</Asset></Item>
+  </ModOp>
+  <ModOp GUID="152951" Add="ProductionChain/Tier1"
+         Condition="!ProductionChain/Tier1/Item[Building='2001004200']">
+    <Item>
+      <Building>2001004200</Building>
+      <Tier2>
+        <Item><Building>151998</Building></Item>
+        <Item><Building>151997</Building></Item>
+      </Tier2>
+    </Item>
+  </ModOp>
+
+  <!--
     Olive oil (2149) becomes "Olive Oil Amphora". Same GUID on purpose: Roman / Albion household
     needs, Unguentarium perfume and the oil lamp workshop keep consuming it unchanged.
   -->
@@ -64,6 +169,9 @@
   <ModOp GUID="55961" Merge="Standard">
     <IconFilename>data/olive-oil-amphora/ui/icon_olive_oil_amphora.png</IconFilename>
   </ModOp>
+  <ModOp GUID="151750" Merge="Standard">
+    <IconFilename>data/olive-oil-amphora/ui/icon_olive_oil_amphora.png</IconFilename>
+  </ModOp>
   <!-- Production chain views and the build menu show building / chain icons, not product icons. -->
   <ModOp GUID="4831" Merge="Standard">
     <IconFilename>data/olive-oil-amphora/ui/icon_olive_oil_amphora.png</IconFilename>
@@ -72,6 +180,12 @@
     <IconFilename>data/olive-oil-amphora/ui/icon_olive_oil_amphora.png</IconFilename>
   </ModOp>
   <ModOp GUID="55972" Merge="Standard">
+    <IconFilename>data/olive-oil-amphora/ui/icon_olive_oil_amphora.png</IconFilename>
+  </ModOp>
+  <ModOp GUID="152729" Merge="Standard">
+    <IconFilename>data/olive-oil-amphora/ui/icon_olive_oil_amphora.png</IconFilename>
+  </ModOp>
+  <ModOp GUID="152951" Merge="Standard">
     <IconFilename>data/olive-oil-amphora/ui/icon_olive_oil_amphora.png</IconFilename>
   </ModOp>
 

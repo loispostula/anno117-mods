@@ -23,7 +23,11 @@ import package  # noqa: E402
 OLIVE_PRESS, OLIVES, OLIVE_OIL, AMPHORAE, GLASS, LAVENDER, CLAY = "4831", "2072", "2149", "31700", "2117", "2071", "2086"
 # Every asset this mod may touch. Sources: anno-mods/anno-117-calculator params, Taludas' patch.
 PERFUME_CHAINS = ("1556002102", "1556002103")  # Unguentarium chain views, display only
-PATCHED_GUIDS = {OLIVE_PRESS, "31806", "55972", OLIVE_OIL, "2778", "55961", *PERFUME_CHAINS}
+EGYPT_PRESS, EGYPT_CHAIN, EGYPT_MENU, EGYPT_POOL = "152729", "152951", "152081", "153254"
+EGYPT_POTTER, EGYPT_POTTER_CHAIN = "2001004200", "2001004201"  # new assets
+MUD, REEDS, MUD_DRIER, REED_FIELD = "2102", "2103", "151998", "151997"
+PATCHED_GUIDS = {OLIVE_PRESS, "31806", "55972", OLIVE_OIL, "2778", "55961", "151750",
+                 EGYPT_PRESS, EGYPT_CHAIN, EGYPT_MENU, EGYPT_POOL, *PERFUME_CHAINS}
 PERFUMERY, LAMP_WORKSHOP, AMPHORA_WORKSHOP = "1556002101", "2100200101", "3199"
 TALUDAS = "taludas-oliveoilneedsglass"
 LINE_ID = "2001004149"
@@ -52,6 +56,23 @@ VANILLA_FIXTURE = f"""<AssetList>
     <Text><OasisId>-6911555031864321364</OasisId></Text></Values></Asset>
   <Asset><Values><Standard><GUID>2778</GUID><IconFilename>vanilla.png</IconFilename></Standard></Values></Asset>
   <Asset><Values><Standard><GUID>55961</GUID><IconFilename>vanilla.png</IconFilename></Standard></Values></Asset>
+  <Asset><Values><Standard><GUID>151750</GUID><IconFilename>vanilla.png</IconFilename></Standard></Values></Asset>
+  <Asset><Values><Standard><GUID>{EGYPT_PRESS}</GUID><IconFilename>vanilla.png</IconFilename></Standard>
+    <FactoryBase>
+      <FactoryInputs><Item><Product>{OLIVES}</Product><Amount>1</Amount><StorageAmount>3</StorageAmount></Item></FactoryInputs>
+      <FactoryOutputs><Item><Product>{OLIVE_OIL}</Product><Amount>1</Amount><StorageAmount>2</StorageAmount></Item></FactoryOutputs>
+      <CycleTime>90</CycleTime><IsMainFactory>1</IsMainFactory>
+    </FactoryBase>
+  </Values></Asset>
+  <Asset><Values><Standard><GUID>{EGYPT_CHAIN}</GUID><IconFilename>vanilla.png</IconFilename></Standard>
+    <ProductionChain><Building>{EGYPT_PRESS}</Building><Tier1><Item><Building>152153</Building></Item></Tier1></ProductionChain>
+  </Values></Asset>
+  <Asset><Values><Standard><GUID>{EGYPT_MENU}</GUID></Standard>
+    <ConstructionCategory><BuildingList><Item><Building>152949</Building></Item><Item><Building>{EGYPT_CHAIN}</Building></Item></BuildingList></ConstructionCategory>
+  </Values></Asset>
+  <Asset><Values><Standard><GUID>{EGYPT_POOL}</GUID></Standard>
+    <AssetPool><AssetList><Item><Asset>{EGYPT_CHAIN}</Asset></Item><Item><Asset>{EGYPT_PRESS}</Asset></Item></AssetList></AssetPool>
+  </Values></Asset>
 </AssetList>"""
 
 # Shape of Unguentarium 1.7's perfume chain views (1.6 has only 1556002102).
@@ -114,10 +135,16 @@ def apply_modops(doc, modops, only_guids=None):
             if condition_holds(doc, node, node.get("Condition")):
                 warnings += apply_modops(doc, node, only_guids)
             continue
+        if node.tag == "Asset":
+            if find_values(doc, node.findtext("Values/Standard/GUID")) is None:
+                doc.append(copy.deepcopy(node))
+            continue
         if node.tag != "ModOp":
             continue
         op = node
         kind = op_type(op)
+        if op.get(kind) == "/AssetList/Groups[last()]":  # loader workaround for Asset ModOps
+            continue
         guid, path = op_target(op, op.get(kind))
         if only_guids is not None and guid not in only_guids:
             continue
@@ -154,9 +181,9 @@ def inputs(doc, guid):
     return [i.findtext("Product") for i in find_values(doc, guid).findall("FactoryBase/FactoryInputs/Item")]
 
 
-def recipe(doc):
+def recipe(doc, press=OLIVE_PRESS):
     """Olive Press {Product: (Amount, StorageAmount)} per side, plus CycleTime."""
-    fb = find_values(doc, OLIVE_PRESS).find("FactoryBase")
+    fb = find_values(doc, press).find("FactoryBase")
     side = lambda tag: {i.findtext("Product"): (i.findtext("Amount"), i.findtext("StorageAmount"))
                         for i in fb.findall(f"{tag}/Item")}
     return {"in": side("FactoryInputs"), "out": side("FactoryOutputs"), "cycle": fb.findtext("CycleTime")}
@@ -173,6 +200,10 @@ def tier1(doc, guid):
 
 def our_modops():
     return ET.parse(ASSETS).getroot()
+
+
+def new_assets():
+    return {a.findtext("Values/Standard/GUID"): a for a in our_modops().findall("Asset")}
 
 
 def upstream_mods():
@@ -202,16 +233,34 @@ class StaticTests(unittest.TestCase):
         self.assertEqual(root.tag, "ModOps")
         self.assertTrue(list(root))
         for node in root:
-            self.assertIn(node.tag, ("ModOp", "Group"))
+            self.assertIn(node.tag, ("ModOp", "Group", "Asset"))
             if node.tag == "Group":
                 self.assertRegex(node.get("Condition", ""), r"^@\d+$", "groups only guard on an asset existing")
                 self.assertTrue(all(op.tag == "ModOp" for op in node))
         for op in root.iter("ModOp"):
-            self.assertIn("GUID", op.attrib, "use GUID-scoped ModOps only")
             op_type(op)
+            if op.get("Add") != "/AssetList/Groups[last()]":
+                self.assertIn("GUID", op.attrib, "use GUID-scoped ModOps only")
+
+    def test_new_assets(self):
+        assets = new_assets()
+        self.assertEqual(set(assets), {EGYPT_POTTER, EGYPT_POTTER_CHAIN})
+        for guid in assets:
+            self.assertTrue(2_001_000_000 <= int(guid) <= 2_001_009_999)
+        potter = assets[EGYPT_POTTER]
+        self.assertEqual(potter.findtext("BaseAssetGUID"), AMPHORA_WORKSHOP)
+        self.assertEqual(potter.findtext("Values/Building/AssociatedRegions"), "Egyptian")
+        self.assertEqual([i.findtext("Product") for i in potter.findall("Values/FactoryBase/FactoryInputs/Item")], [MUD, REEDS])
+        # Same list lengths as 3199 (vanilla): replace or patch-by-index give the same result.
+        self.assertEqual(len(potter.findall("Values/FactoryBase/FactoryInputs/Item")), 2)
+        self.assertEqual(len(potter.findall("Values/Maintenance/Maintenances/Item")), 2)
+        self.assertEqual(len(potter.findall("Values/Cost/Costs/Item")), 6)
+        chain = assets[EGYPT_POTTER_CHAIN]
+        self.assertEqual(chain.findtext("BaseAssetGUID"), "3300")
+        self.assertEqual(chain.findtext("Values/ProductionChain/Building"), EGYPT_POTTER)
 
     def test_patch_scope_is_exactly_the_expected_assets(self):
-        touched = {op.get("GUID") for op in our_modops().iter("ModOp")}
+        touched = {op.get("GUID") for op in our_modops().iter("ModOp")} - {None}
         self.assertEqual(touched, PATCHED_GUIDS)
         self.assertNotIn(PERFUMERY, touched)
         self.assertNotIn(LAMP_WORKSHOP, touched)
@@ -275,7 +324,7 @@ class PatchSimulationTests(unittest.TestCase):
         self.assertNotIn("3074", tier1(self.doc, "55972"))
         self.assertEqual(tier1(self.doc, "31806").count("3199"), 1)
         self.assertEqual(tier1(self.doc, "55972").count("55962"), 1)
-        for guid in (OLIVE_OIL, "2778", "55961", OLIVE_PRESS, "31806", "55972"):
+        for guid in (OLIVE_OIL, "2778", "55961", "151750", OLIVE_PRESS, "31806", "55972", EGYPT_PRESS, EGYPT_CHAIN):
             icons = find_values(self.doc, guid).findall("Standard/IconFilename")
             self.assertEqual([i.text for i in icons], [ICON])
         self.assertEqual([e.text for e in find_values(self.doc, OLIVE_OIL).findall("Text/OasisId")], [LINE_ID])
@@ -283,6 +332,16 @@ class PatchSimulationTests(unittest.TestCase):
             "FactoryBase/FactoryOutputs/Item")], [OLIVE_OIL], "output GUID must stay 2149")
         self.assertEqual(recipe(self.doc), {
             "in": {OLIVES: ("3", "9"), AMPHORAE: ("1", "3")}, "out": {OLIVE_OIL: ("3", "6")}, "cycle": "270"})
+        self.assertEqual(recipe(self.doc, EGYPT_PRESS), {
+            "in": {OLIVES: ("3", "9"), AMPHORAE: ("1", "3")}, "out": {OLIVE_OIL: ("3", "6")}, "cycle": "270"})
+        self.assertEqual(tier1(self.doc, EGYPT_CHAIN), ["152153", EGYPT_POTTER])
+        self.assertEqual([i.findtext("Building") for i in find_values(self.doc, EGYPT_CHAIN).findall(
+            f"ProductionChain/Tier1/Item[Building='{EGYPT_POTTER}']/Tier2/Item")], [MUD_DRIER, REED_FIELD])
+        menu = [i.findtext("Building") for i in find_values(self.doc, EGYPT_MENU).findall("ConstructionCategory/BuildingList/Item")]
+        self.assertEqual(menu, ["152949", EGYPT_CHAIN, EGYPT_POTTER_CHAIN])
+        pool = [i.findtext("Asset") for i in find_values(self.doc, EGYPT_POOL).findall("AssetPool/AssetList/Item")]
+        self.assertEqual(pool, [EGYPT_CHAIN, EGYPT_PRESS, EGYPT_POTTER_CHAIN, EGYPT_POTTER])
+        self.assertEqual(len([a for a in self.doc.iter("Asset") if a.findtext("Values/Standard/GUID") == EGYPT_POTTER]), 1)
         for guid in PERFUME_CHAINS:
             if find_values(self.doc, guid) is not None:
                 self.assertEqual(under_olive_press(self.doc, guid).count(AMPHORA_WORKSHOP), 1, guid)
