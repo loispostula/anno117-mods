@@ -37,7 +37,7 @@ mod.io upload runs when `MODIO_GAME_ID` is set and the mod has a `modio.json` wi
 
 Create the mod.io page manually first. `MODIO_TOKEN` must be an OAuth 2 access token with read+write scope from mod.io/me/access: an API key is read-only and cannot upload.
 
-Release flow: bump `Version` in `mods/<mod>/mod/modinfo.json`, commit, tag `<mod>/v<version>`, push the tag.
+Release flow: bump `Version` in `mods/<mod>/mod/modinfo.json`, add a `## <version>` section to `mods/<mod>/CHANGELOG.md` (CI fails without it; it becomes the GitHub release notes and the mod.io file changelog), commit, tag `<mod>/v<version>`, push the tag.
 
 Releases before the hub (`v*` tags) stay where they were: olive oil in this repository, traders in `loispostula/anno117-traders-all-goods`.
 

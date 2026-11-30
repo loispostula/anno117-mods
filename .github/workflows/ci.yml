@@ -53,10 +53,19 @@ jobs:
           echo "zip=$(basename "$zip")" >> "$GITHUB_OUTPUT"
           echo "version=$(jq -r .Version mod/modinfo.json)" >> "$GITHUB_OUTPUT"
           echo "modio_id=$(jq -r '.mod_id // empty' modio.json 2>/dev/null)" >> "$GITHUB_OUTPUT"
+      # Every version needs a "## X.Y.Z" section in CHANGELOG.md: it becomes the release notes
+      # and the mod.io file changelog.
+      - name: Changelog of this version
+        run: |
+          version=$(jq -r .Version mod/modinfo.json)
+          awk -v v="## $version" '$0 == v {f=1; next} /^## / {f=0} f' CHANGELOG.md > dist/changelog.md
+          grep -q '[^[:space:]]' dist/changelog.md || { echo "::error::CHANGELOG.md has no section ## $version"; exit 1; }
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.mod }}
-          path: mods/${{ matrix.mod }}/dist/*.zip
+          path: |
+            mods/${{ matrix.mod }}/dist/*.zip
+            mods/${{ matrix.mod }}/dist/changelog.md
           if-no-files-found: error
 
   # Matrix outputs are last-writer-wins; a tag run has exactly one mod, so they are that mod's.
@@ -85,7 +94,7 @@ jobs:
           if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             gh release upload "$GITHUB_REF_NAME" "$zip" --clobber --repo "$GITHUB_REPOSITORY"
           else
-            gh release create "$GITHUB_REF_NAME" "$zip" --repo "$GITHUB_REPOSITORY" --generate-notes --prerelease
+            gh release create "$GITHUB_REF_NAME" "$zip" --repo "$GITHUB_REPOSITORY" --notes-file dist/changelog.md --prerelease
           fi
       - name: Upload to mod.io
         if: vars.MODIO_GAME_ID != '' && needs.build.outputs.modio_id != ''
@@ -100,4 +109,5 @@ jobs:
           mod: ${{ needs.build.outputs.modio_id }}
           path: dist/${{ needs.build.outputs.zip }}
           version: ${{ needs.build.outputs.version }}
+          changelog-path: dist/changelog.md
           active: true
