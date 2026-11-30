@@ -1,5 +1,5 @@
 {
-  "Version": "0.3.1",
+  "Version": "0.4.0",
   "Anno": 8,
   "ModID": "traders-sell-all-goods-postula",
   "Difficulty": "easier",
@@ -32,8 +32,8 @@
     "French": "Les marchands PNJ vendent tous les produits finis"
   },
   "Description": {
-    "English": "Diana, Valeria, the Procurator, Manx, Heron, Valeria of Aegyptus and the pirates Caeso, Voada and Kandis sell every finished good of Latium, Albion and Aegyptus (50 goods residents consume), including the Prophecies of Ash and Dawn of the Delta goods. With Celtic Independence Overhaul: also Wicker Baskets and Ornamented Ponies. Raw and intermediate goods and building materials are not added. A trader only shows goods you have unlocked. Goods they already sold keep their vanilla stock; each added good refills 0.5 per minute up to 30.",
-    "French": "Diana, Valeria, le Procurateur, Manx, Héron, Valeria d'Aegyptus et les pirates Caeso, Voada et Kandis vendent tous les produits finis du Latium, d'Albion et d'Aegyptus (50 biens de consommation), y compris ceux de Prophecies of Ash et de Dawn of the Delta. Avec Celtic Independence Overhaul : aussi les paniers en osier et les poneys ornés. Les matières premières, produits intermédiaires et matériaux de construction ne sont pas ajoutés. Un marchand ne montre que les marchandises déjà débloquées. Les marchandises qu'ils vendaient déjà gardent leur stock d'origine ; chaque marchandise ajoutée se recharge de 0,5 par minute jusqu'à 30."
+    "English": "Diana, Valeria, the Procurator, Manx, Heron, Valeria of Aegyptus and the pirates Caeso, Voada and Kandis sell every finished good and construction material of Latium, Albion and Aegyptus (50 goods residents consume and 13 materials such as Concrete, Mosaics, Marble and Mud Bricks: 63 goods), including the Prophecies of Ash and Dawn of the Delta goods. With Celtic Independence Overhaul: also Wicker Baskets and Ornamented Ponies. Raw and intermediate goods are not added. A trader only shows goods you have unlocked. Goods they already sold keep their vanilla stock; each added good refills 0.5 per minute up to 30.",
+    "French": "Diana, Valeria, le Procurateur, Manx, Héron, Valeria d'Aegyptus et les pirates Caeso, Voada et Kandis vendent tous les produits finis et matériaux de construction du Latium, d'Albion et d'Aegyptus (50 biens de consommation et 13 matériaux comme le béton, les mosaïques, le marbre et les briques de boue : 63 marchandises), y compris ceux de Prophecies of Ash et de Dawn of the Delta. Avec Celtic Independence Overhaul : aussi les paniers en osier et les poneys ornés. Les matières premières et produits intermédiaires ne sont pas ajoutés. Un marchand ne montre que les marchandises déjà débloquées. Les marchandises qu'ils vendaient déjà gardent leur stock d'origine ; chaque marchandise ajoutée se recharge de 0,5 par minute jusqu'à 30."
   },
   "KnownIssues": [
     {

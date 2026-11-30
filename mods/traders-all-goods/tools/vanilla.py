@@ -42,8 +42,9 @@ def main(assets_path, texts_path):
     rows = []
     for guid, values in products:
         p = values.find("Product")
-        # Final products: the game's own "Needs" transport category (goods residents consume).
-        if p.findtext("TransportGoodsType") != "Needs":
+        # The game's own transport categories: "Needs" (goods residents consume) and "Material"
+        # (construction materials). Raw goods and intermediates are left out.
+        if p.findtext("TransportGoodsType") not in ("Needs", "Material"):
             continue
         if guid in EXCLUDED:
             continue
