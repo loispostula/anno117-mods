@@ -130,6 +130,15 @@
       </ProductionChain>
     </Values>
   </Asset>
+  <!--
+    Papyrus Stalks (Khayi) makes the Egyptian reed field (151997) harvest Papyrus Stalks (1556231000)
+    and leaves Aegyptus without reeds, so the Potter switches to them.
+  -->
+  <Group Condition="#papyrus-stalks-khayi">
+    <ModOp GUID="2001004200" Merge="FactoryBase/FactoryInputs/Item[Product='2103']">
+      <Product>1556231000</Product>
+    </ModOp>
+  </Group>
   <!-- Build menu: Scribes tier (152081). Unlocked with olive oil (pool 153254, 300 Scribes). -->
   <ModOp GUID="152081" Add="ConstructionCategory/BuildingList"
          Condition="!ConstructionCategory/BuildingList/Item[Building='2001004201']">

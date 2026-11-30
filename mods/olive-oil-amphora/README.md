@@ -31,7 +31,7 @@ Vanilla has no amphorae workshop in Aegyptus, so the mod adds one:
 - The Egyptian olive oil chain view `152951` shows the Potter under the press.
 - The amphora icon stays the same in every region: it is the same good (`31700`).
 
-Optional switch to the Papyrus Stalks mod (papyrus instead of reeds) is planned once its GUIDs are read from its files.
+With Papyrus Stalks (`papyrus-stalks-khayi` 1.0, optional, loads before) the Egyptian reed field harvests Papyrus Stalks (`1556231000`) and Aegyptus has no reeds left, so the Potter takes Papyrus Stalks instead (ModOps in a `#papyrus-stalks-khayi` group). GUIDs read from its `papyrus.include.xml`.
 
 ## Compatibility
 
@@ -39,6 +39,7 @@ Optional switch to the Papyrus Stalks mod (papyrus instead of reeds) is planned 
 |---|---|---|---|
 | Unguentarium – Roman Perfumery (khayi) | `unguentarium-khayi` | 1.6, 1.7 | Optional, loads before |
 | Roman Oil Lamp Maker (Koopas) | `roman-night-lamps-koopas` | 1.2.0 | Optional, loads before |
+| Papyrus Stalks (Khayi) | `papyrus-stalks-khayi` | 1.0 | Optional, loads before: the Egyptian Potter uses Papyrus Stalks |
 | Olive Oil Needs Glass (Taludas) | `taludas-oliveoilneedsglass` | 1.0.0 | **Incompatible** |
 
 - Both mods are optional: without them the Olive Press, the rename and the olive oil chain views work on vanilla alone. Their recipes are not patched. The only upstream assets touched are Unguentarium's perfume chain views (`1556002102`, and `1556002103` from 1.7), which get the Amphorae Workshop under the Olive Press. Display only, skipped when Unguentarium is absent.

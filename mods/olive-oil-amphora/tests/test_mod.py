@@ -127,13 +127,15 @@ def condition_holds(doc, op, cond):
     return bool(values is not None and select(values, path)) != negate
 
 
-def apply_modops(doc, modops, only_guids=None):
-    """Minimal ModOp interpreter for the subset used here (ModOp, Group). Returns loader-style warnings."""
+def apply_modops(doc, modops, only_guids=None, active_mods=()):
+    """Minimal ModOp interpreter for the subset used here (ModOp, Group, Asset). Returns loader-style warnings."""
     warnings = []
     for node in modops:
         if node.tag == "Group":
-            if condition_holds(doc, node, node.get("Condition")):
-                warnings += apply_modops(doc, node, only_guids)
+            cond = node.get("Condition")
+            holds = cond[1:] in active_mods if cond.startswith("#") else condition_holds(doc, node, cond)
+            if holds:
+                warnings += apply_modops(doc, node, only_guids, active_mods)
             continue
         if node.tag == "Asset":
             if find_values(doc, node.findtext("Values/Standard/GUID")) is None:
@@ -235,7 +237,8 @@ class StaticTests(unittest.TestCase):
         for node in root:
             self.assertIn(node.tag, ("ModOp", "Group", "Asset"))
             if node.tag == "Group":
-                self.assertRegex(node.get("Condition", ""), r"^@\d+$", "groups only guard on an asset existing")
+                self.assertRegex(node.get("Condition", ""), r"^(@\d+|#papyrus-stalks-khayi)$",
+                                 "groups guard on an asset existing or on Papyrus Stalks")
                 self.assertTrue(all(op.tag == "ModOp" for op in node))
         for op in root.iter("ModOp"):
             op_type(op)
@@ -260,7 +263,7 @@ class StaticTests(unittest.TestCase):
         self.assertEqual(chain.findtext("Values/ProductionChain/Building"), EGYPT_POTTER)
 
     def test_patch_scope_is_exactly_the_expected_assets(self):
-        touched = {op.get("GUID") for op in our_modops().iter("ModOp")} - {None}
+        touched = {op.get("GUID") for op in our_modops().iter("ModOp")} - {None} - set(new_assets())
         self.assertEqual(touched, PATCHED_GUIDS)
         self.assertNotIn(PERFUMERY, touched)
         self.assertNotIn(LAMP_WORKSHOP, touched)
@@ -275,7 +278,7 @@ class StaticTests(unittest.TestCase):
             self.assertTrue(info[key]["English"])
         deps = info["Dependencies"]
         self.assertEqual(deps["Require"], [])
-        self.assertEqual(deps["Optional"], ["unguentarium-khayi", "roman-night-lamps-koopas"])
+        self.assertEqual(deps["Optional"], ["unguentarium-khayi", "roman-night-lamps-koopas", "papyrus-stalks-khayi"])
         self.assertTrue(set(deps["Require"] + deps["Optional"]) <= set(deps["LoadAfter"]), "dependencies must load first")
         self.assertEqual(deps["Incompatible"], [TALUDAS])
         self.assertNotIn(TALUDAS, deps["Optional"] + deps["LoadAfter"])
@@ -364,6 +367,13 @@ class PatchSimulationTests(unittest.TestCase):
         self.doc = fixture()
         self.assertEqual(apply_modops(self.doc, our_modops()), [])
         self.assert_final_state()
+
+    def test_papyrus_stalks(self):
+        self.assertEqual(apply_modops(self.doc, our_modops(), active_mods={"papyrus-stalks-khayi"}), [])
+        potter = next(a for a in self.doc.iter("Asset") if a.findtext("Values/Standard/GUID") == EGYPT_POTTER)
+        self.assertEqual([i.findtext("Product") for i in potter.findall("Values/FactoryBase/FactoryInputs/Item")],
+                         [MUD, "1556231000"])
+        self.assertEqual(potter.findtext("Values/FactoryBase/FactoryInputs/Item[2]/StorageAmount"), "4")
 
     def test_idempotent(self):
         apply_modops(self.doc, our_modops())
