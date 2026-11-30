@@ -1,0 +1,44 @@
+<ModOps>
+  <ModOp Add="/TextExport/Texts[1]">
+    <Text>
+      <LineId>2001004305</LineId>
+      <Text>梅塔拉里乌斯</Text>
+    </Text>
+    <Text>
+      <LineId>2001004306</LineId>
+      <Text>佛迪纳</Text>
+    </Text>
+    <Text>
+      <LineId>2001004307</LineId>
+      <Text>梅塔拉里乌斯承租了拉丁姆的矿山。他在自己的岛上向任何付钱的总督出售煤炭、矿石和石材。</Text>
+    </Text>
+    <Text>
+      <LineId>2001004308</LineId>
+      <Text>梅塔拉里乌斯的港口</Text>
+    </Text>
+    <Text>
+      <LineId>2001004309</LineId>
+      <Text>梅塔拉里乌斯的灯塔</Text>
+    </Text>
+    <Text>
+      <LineId>2001004315</LineId>
+      <Text>戈班尼克斯</Text>
+    </Text>
+    <Text>
+      <LineId>2001004316</LineId>
+      <Text>敦戈班</Text>
+    </Text>
+    <Text>
+      <LineId>2001004317</LineId>
+      <Text>戈班尼克斯是来自山丘的铁匠之子，他与任何用银币付款的人交易阿尔比恩的矿石和石材。</Text>
+    </Text>
+    <Text>
+      <LineId>2001004318</LineId>
+      <Text>戈班尼克斯的港口</Text>
+    </Text>
+    <Text>
+      <LineId>2001004319</LineId>
+      <Text>戈班尼克斯的灯塔</Text>
+    </Text>
+  </ModOp>
+</ModOps>

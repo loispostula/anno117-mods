@@ -1,0 +1,542 @@
+{
+ "data/base/provinces/roman/templates/pool/roman_province_chain_01_easy/roman_province_chain_01_easy.a7tinfo": {
+  "index": 6,
+  "position": [
+   384,
+   88
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "4b11e653f205e00f18128e1b6579bca3ecd5e71373861a89543906544d272bb9",
+  "shipped_sha256": "9e666d8ab10588db5c5624665af2ef2b6a0f259a28cd80bca00704b0ab54cbd6"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_chain_01_medium/roman_province_chain_01_medium.a7tinfo": {
+  "index": 16,
+  "position": [
+   1440,
+   416
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "65df66541528a9cf04068e8dc93ef4992ad65a73c5670f6a2141f625ed6b9838",
+  "shipped_sha256": "1c7dcc0502e4256c2c624b94a1d89fab7dbbb47073d1995858cb3d1707f342c0"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_chain_01_hard/roman_province_chain_01_hard.a7tinfo": {
+  "index": 15,
+  "position": [
+   1440,
+   408
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "98839dbec35e1e06605cd2dd549ecbf740b87758de1fee0400082071a719b7e5",
+  "shipped_sha256": "a0fde65a279f686765d400e9f0f2807613d7aa582985cd5b7b0aaa5abf00b2c1"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_corners_01_easy/roman_province_corners_01_easy.a7tinfo": {
+  "index": 7,
+  "position": [
+   888,
+   1184
+  ],
+  "third_party_before": 2,
+  "elements": 23,
+  "archive": "provinces_roman.rda",
+  "vanilla_sha256": "85b6045e140f4576848bcc57d4e0ab596ecb80ce7e7245554ef8ee565638c64a",
+  "shipped_sha256": "f0c8c2b8c1fcc40e20f83ef7ba852721be5b68657b49b9475f244a5c3cfda1c9"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_corners_01_medium/roman_province_corners_01_medium.a7tinfo": {
+  "index": 16,
+  "position": [
+   1176,
+   896
+  ],
+  "third_party_before": 2,
+  "elements": 23,
+  "archive": "provinces_roman.rda",
+  "vanilla_sha256": "daf8a2fd051b77f568ce9c5b3a8eabb9708a1b3d9ab98be1ee78ecb2211393b8",
+  "shipped_sha256": "90c81d2e137e755f71ef333e1808cac82b1ba3a63913d91af1d01012e7387fcb"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_corners_01_hard/roman_province_corners_01_hard.a7tinfo": {
+  "index": 16,
+  "position": [
+   1176,
+   896
+  ],
+  "third_party_before": 2,
+  "elements": 23,
+  "archive": "provinces_roman.rda",
+  "vanilla_sha256": "901966acc71a8dc8b6d4da82dde03dad868830a515860fee11a9e19d141c8048",
+  "shipped_sha256": "eba54554b46e5f1565ba926acbd04c75a54c7b1a0924a24c874286108b420e43"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_default_01_easy/roman_province_default_01_easy.a7tinfo": {
+  "index": 5,
+  "position": [
+   928,
+   1760
+  ],
+  "third_party_before": 2,
+  "elements": 22,
+  "archive": "provinces_roman.rda",
+  "vanilla_sha256": "8e47687a781b8b7fbd10937ce9e0031180539797c782229e0d29d185e47afb64",
+  "shipped_sha256": "742b9282562cec389216895a4fa079a5654f5e440886ddc1a1be339cd62f23ff"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_default_01_medium/roman_province_default_01_medium.a7tinfo": {
+  "index": 18,
+  "position": [
+   912,
+   1752
+  ],
+  "third_party_before": 2,
+  "elements": 22,
+  "archive": "provinces_roman.rda",
+  "vanilla_sha256": "9aa6f547d58939021a311205521e6a2c8c04bc91f326abfed0ea8dc46905e61d",
+  "shipped_sha256": "381ab0a5a982c164f832d0ee89d640c2a35b2dfd31fd48763c858050a09dfebc"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_default_01_hard/roman_province_default_01_hard.a7tinfo": {
+  "index": 18,
+  "position": [
+   904,
+   1752
+  ],
+  "third_party_before": 2,
+  "elements": 22,
+  "archive": "provinces_roman.rda",
+  "vanilla_sha256": "fd51721c1e00755d59f3b1890a4c99c2b03ac6c785c2dcc0e0b86addf920bbd4",
+  "shipped_sha256": "95e52b509d1a12d1ea6ea0e2350056c95963b867bd8f8815bd761868591eeb74"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_donut_01_easy/roman_province_donut_01_easy.a7tinfo": {
+  "index": 20,
+  "position": [
+   1728,
+   1320
+  ],
+  "third_party_before": 2,
+  "elements": 22,
+  "archive": "provinces_roman.rda",
+  "vanilla_sha256": "ccd408bbbfcbd3b260abba9d6395f4c3732eab45637b31852e6c1edaec0792a7",
+  "shipped_sha256": "397c1a0ec8b305d3685c9cdd9e02311761ce0143c98cb3b1a681e824f6e83c4a"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_donut_01_medium/roman_province_donut_01_medium.a7tinfo": {
+  "index": 6,
+  "position": [
+   1728,
+   1320
+  ],
+  "third_party_before": 2,
+  "elements": 22,
+  "archive": "provinces_roman.rda",
+  "vanilla_sha256": "a49652ab38060335282e9a174e8bebe8bbe21c4029977c4e24a480136f667bd6",
+  "shipped_sha256": "a55e0f0a3425dd7c59883780f39e9b25daa01bec2f07157ce28000b7aa50c61d"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_donut_01_hard/roman_province_donut_01_hard.a7tinfo": {
+  "index": 6,
+  "position": [
+   1664,
+   1312
+  ],
+  "third_party_before": 2,
+  "elements": 22,
+  "archive": "provinces_roman.rda",
+  "vanilla_sha256": "dacee9277d4289f38654e1b178441093016b9a0619f0d9a14de5418ee5663c6d",
+  "shipped_sha256": "df32b07fb55337bfdfa07d8faacda5dac80492712e6dc0fc416e6a280d9cb881"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_rift_01_easy/roman_province_rift_01_easy.a7tinfo": {
+  "index": 19,
+  "position": [
+   824,
+   384
+  ],
+  "third_party_before": 2,
+  "elements": 23,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "0715d1668a3892a84467eebff9286322e4ee91546e9f552bc54315321fe5cde5",
+  "shipped_sha256": "0c8f215b75e15bff61e9fc3d0600ebf5e866d9ef210e48bc739c10794d042ef9"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_rift_01_medium/roman_province_rift_01_medium.a7tinfo": {
+  "index": 19,
+  "position": [
+   480,
+   1320
+  ],
+  "third_party_before": 2,
+  "elements": 23,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "b518edcf552bb5822bcfd17147299abfc877b5bd9fa6afb13a858e17b1aac8e6",
+  "shipped_sha256": "9bb5a2b56b00ef091034460fb2c4641931b46b02aa38de43126ffa8c2f252367"
+ },
+ "data/base/provinces/roman/templates/pool/roman_province_rift_01_hard/roman_province_rift_01_hard.a7tinfo": {
+  "index": 8,
+  "position": [
+   480,
+   1320
+  ],
+  "third_party_before": 2,
+  "elements": 23,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "2c7fa9e28f9c3771a7715b9156d5af726934249829f89463f0a197b74bc9d894",
+  "shipped_sha256": "7b1c08f8733bf96b3140a521d7f2abfc4970af3068a5945d28b473668daafb87"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_chain_01_easy_dlc01expanded/roman_province_chain_01_easy_dlc01expanded.a7tinfo": {
+  "index": 6,
+  "position": [
+   384,
+   88
+  ],
+  "third_party_before": 2,
+  "elements": 27,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "a3c929f56e4cce3593b1ae5ef3355b293801c14eefe7d54b21b1e5b8cd86880a",
+  "shipped_sha256": "c30b0d3373d3eb01727268b560f5d3394972acc75c51cfd884662b4e36924265"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_chain_01_medium_dlc01expanded/roman_province_chain_01_medium_dlc01expanded.a7tinfo": {
+  "index": 16,
+  "position": [
+   1440,
+   416
+  ],
+  "third_party_before": 2,
+  "elements": 27,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "8724e95a92fe92d20936c9bd87938be77a59dbd8ff8af7eb265db0f597d05fc4",
+  "shipped_sha256": "971a4304e289554607178c3affc71bcfec264857c79e5479d8158885723c37ff"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_chain_01_hard_dlc01expanded/roman_province_chain_01_hard_dlc01expanded.a7tinfo": {
+  "index": 15,
+  "position": [
+   1440,
+   408
+  ],
+  "third_party_before": 2,
+  "elements": 27,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "26fedb77f46a7127f940b59c963395b6efa1c7caccd444f1fa3c2fbaab2f742f",
+  "shipped_sha256": "c998cd03ba02342bd1eff9bd728a9a5d4973e99efb76f2f7bed7ed092a34c693"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_corners_01_easy_dlc01expanded/roman_province_corners_01_easy_dlc01expanded.a7tinfo": {
+  "index": 7,
+  "position": [
+   888,
+   1184
+  ],
+  "third_party_before": 2,
+  "elements": 30,
+  "archive": "dlc01_provinces.rda",
+  "vanilla_sha256": "cdbd11b2a735054f9cbff420fb7165f55954f83a49fbe14c01caa3b584966593",
+  "shipped_sha256": "f0151612428bceddb689ca361ad2d9e7c92ea04432b449f214d01611438e0f1f"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_corners_01_medium_dlc01expanded/roman_province_corners_01_medium_dlc01expanded.a7tinfo": {
+  "index": 16,
+  "position": [
+   1176,
+   896
+  ],
+  "third_party_before": 2,
+  "elements": 30,
+  "archive": "dlc01_provinces.rda",
+  "vanilla_sha256": "d6ad29ad7b51fe5b96ecbbfa0008f7bdae57759fd503461bf485743316a03505",
+  "shipped_sha256": "f49fb6f5fbc821e169a6a8de402c2d202283bffadb6ea52cb97d7eea33d353cb"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_corners_01_hard_dlc01expanded/roman_province_corners_01_hard_dlc01expanded.a7tinfo": {
+  "index": 16,
+  "position": [
+   1176,
+   896
+  ],
+  "third_party_before": 2,
+  "elements": 31,
+  "archive": "dlc01_provinces.rda",
+  "vanilla_sha256": "077929cda06734f827ec2de212dcd42d3e6d080079b3f8e2f5dc17e28c6049a1",
+  "shipped_sha256": "e07dd52718f0f13fbf8d2adf7806455ea355b91849258905d8055638fccfc1df"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_default_01_easy_dlc01expanded/roman_province_default_01_easy_dlc01expanded.a7tinfo": {
+  "index": 5,
+  "position": [
+   928,
+   1760
+  ],
+  "third_party_before": 2,
+  "elements": 28,
+  "archive": "dlc01_provinces.rda",
+  "vanilla_sha256": "5599a229b2191c66346a998354a10d7774cee1686586174c052c7ce205380852",
+  "shipped_sha256": "a77936c2c77c0993f9e4387e1ca2cf7743bc15346d2c1741bebd934572456571"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_default_01_medium_dlc01expanded/roman_province_default_01_medium_dlc01expanded.a7tinfo": {
+  "index": 18,
+  "position": [
+   912,
+   1752
+  ],
+  "third_party_before": 2,
+  "elements": 29,
+  "archive": "dlc01_provinces.rda",
+  "vanilla_sha256": "c85c0e5b79e488bfebe12ff61f8fcb91104fb7a1755a6e0ad9cbb9ef10578843",
+  "shipped_sha256": "8d12e1cc008e252cd65bf12c9a0cef8f2e0b86a939ad5c46d9722cc4d5e36a20"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_default_01_hard_dlc01expanded/roman_province_default_01_hard_dlc01expanded.a7tinfo": {
+  "index": 18,
+  "position": [
+   904,
+   1752
+  ],
+  "third_party_before": 2,
+  "elements": 29,
+  "archive": "dlc01_provinces.rda",
+  "vanilla_sha256": "e9b1fe18f462e6b513db037bf8c02af4e9be391e5e89644e3541b74f07b83f28",
+  "shipped_sha256": "4eadea049a284c358308cec6796028e68fe5e150366a8e87c1f61444c7722bde"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_donut_01_easy_dlc01expanded/roman_province_donut_01_easy_dlc01expanded.a7tinfo": {
+  "index": 20,
+  "position": [
+   1728,
+   1320
+  ],
+  "third_party_before": 2,
+  "elements": 29,
+  "archive": "dlc01_provinces.rda",
+  "vanilla_sha256": "e7628cc6f7f6925323a27a8dddfcde00140047be3a2e5c7facaf1f93b61c17e8",
+  "shipped_sha256": "f835025f30df65827912b037ac3b886a0e794524e9905d08d785c65864169be9"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_donut_01_medium_dlc01expanded/roman_province_donut_01_medium_dlc01expanded.a7tinfo": {
+  "index": 6,
+  "position": [
+   1728,
+   1320
+  ],
+  "third_party_before": 2,
+  "elements": 29,
+  "archive": "dlc01_provinces.rda",
+  "vanilla_sha256": "75f624de3a64e391fc208b5af9f81f7c65e46462184a3af8228e4b9e1cca98d6",
+  "shipped_sha256": "bfcd0d59c29f07e97f25398c765f668e8d1781fb489acbf02394ac12ed5a1eef"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_donut_01_hard_dlc01expanded/roman_province_donut_01_hard_dlc01expanded.a7tinfo": {
+  "index": 6,
+  "position": [
+   1664,
+   1312
+  ],
+  "third_party_before": 2,
+  "elements": 29,
+  "archive": "dlc01_provinces.rda",
+  "vanilla_sha256": "90172d9f5fc1bca88073977519621bbf9168c5e486c45a049a39ecab805cce33",
+  "shipped_sha256": "5b4ceb62e3ff181b8e5a8a30c906045cbd5180d61cedeacd0f4b3810caa07a8c"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_rift_01_easy_dlc01_expanded/roman_province_rift_01_easy_dlc01_expanded.a7tinfo": {
+  "index": 17,
+  "position": [
+   824,
+   384
+  ],
+  "third_party_before": 2,
+  "elements": 30,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "8fbc3fc9926d47fd8c07fbaf5cda6f8b131aebc06af1de5fccf683410a96c47d",
+  "shipped_sha256": "39ec738c036202d3ee46f64f1805d42a4c2ca84f999bcc4914e1853c499d3ab0"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_rift_01_medium_dlc01_expanded/roman_province_rift_01_medium_dlc01_expanded.a7tinfo": {
+  "index": 19,
+  "position": [
+   480,
+   1320
+  ],
+  "third_party_before": 2,
+  "elements": 30,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "19492ca4f0a163a53a562e52dc621cb8e57cc0fcf4a463bb86876214fd204de7",
+  "shipped_sha256": "99e694ea8a73d96db9d1fe7c634842e3db0850481b961756d43206be41ab4397"
+ },
+ "data/dlc01/provinces/roman/templates/pool/roman_province_rift_01_hard_dlc01_expanded/roman_province_rift_01_hard_dlc01_expanded.a7tinfo": {
+  "index": 8,
+  "position": [
+   480,
+   1320
+  ],
+  "third_party_before": 2,
+  "elements": 30,
+  "archive": "zz_patchfiles_210.rda",
+  "vanilla_sha256": "165054583709835256e2a066a7971f5d30e047c212d5be36e57004806feeb227",
+  "shipped_sha256": "6c1f2e7d76a49596289ded649ee79ff2204241a0e0d07ec581c70a985accfb72"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_chain_01_easy/celtic_province_chain_01_easy.a7tinfo": {
+  "index": 8,
+  "position": [
+   80,
+   336
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "zz_patchfiles_300.rda",
+  "vanilla_sha256": "a3dc30d4a87af0644c7f62b0c813330936a1dd09cdb97cd569d29b03577fdb3d",
+  "shipped_sha256": "b1c282b279bc11edad138d0f254f24cee61b947152fdf055b5ee01f893deabfe"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_chain_01_medium/celtic_province_chain_01_medium.a7tinfo": {
+  "index": 8,
+  "position": [
+   64,
+   344
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "zz_patchfiles_300.rda",
+  "vanilla_sha256": "5eca8f4e9fe159ece4392de29b84803b6046232ee109ae176d227f26aa6aba70",
+  "shipped_sha256": "52ea1d225bdcf0b1a99b945fb55d0a3a3b0a3fc4cd148967f28454a89126bf33"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_chain_01_hard/celtic_province_chain_01_hard.a7tinfo": {
+  "index": 18,
+  "position": [
+   56,
+   352
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "zz_patchfiles_300.rda",
+  "vanilla_sha256": "b5c3db9829801cf4c460ec4e44e3be358cd1e4323ed6d12dd3a3e38a502fd8bd",
+  "shipped_sha256": "b9b702176c710c2685cdac080bd4b99cedc7bc3b35a1b09e1aee91f28be4dadd"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_corners_01_easy/celtic_province_corners_01_easy.a7tinfo": {
+  "index": 15,
+  "position": [
+   888,
+   1184
+  ],
+  "third_party_before": 2,
+  "elements": 23,
+  "archive": "zz_patchfiles_300.rda",
+  "vanilla_sha256": "ed78d27297c159ab7a4de749e079c3874c6e536c0be9dfa6e6096f0305b1b0ea",
+  "shipped_sha256": "d9574c4993eb4cd7553a960316bec6a613173a994ee1b49a446c6c172a039ecc"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_corners_01_medium/celtic_province_corners_01_medium.a7tinfo": {
+  "index": 10,
+  "position": [
+   1176,
+   896
+  ],
+  "third_party_before": 2,
+  "elements": 23,
+  "archive": "zz_patchfiles_300.rda",
+  "vanilla_sha256": "5b9556bcfe36a1886206b447793d6e3ad9d52ff46505d7c89cbc7d2a43ee5290",
+  "shipped_sha256": "95744ad614b645df970d0f214804c65b0e31d9707a79e9d134ec850af16797fb"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_corners_01_hard/celtic_province_corners_01_hard.a7tinfo": {
+  "index": 11,
+  "position": [
+   1176,
+   896
+  ],
+  "third_party_before": 2,
+  "elements": 23,
+  "archive": "zz_patchfiles_300.rda",
+  "vanilla_sha256": "2f3fdf0c4cf4d6070fd58f5fbf2f849bba57086e51c43cb2fa56c78f541b705d",
+  "shipped_sha256": "ec9de8a935f2fd4385f15cfaaf40f254dafde0e9c3813c06a18a1c0b3180f655"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_default_01_easy/celtic_province_default_01_easy.a7tinfo": {
+  "index": 15,
+  "position": [
+   552,
+   1616
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "zz_patchfiles_300.rda",
+  "vanilla_sha256": "c0bc2fc71dcafcc4cb2f6f1891154d2701b439748a93c9257cee1938614c78e6",
+  "shipped_sha256": "f2a90daf74f258a1eb900345263cb85b08fce0486aea0d8d7e74affb38911fe6"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_default_01_medium/celtic_province_default_01_medium.a7tinfo": {
+  "index": 5,
+  "position": [
+   1528,
+   312
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "provinces_celtic.rda",
+  "vanilla_sha256": "d3e948461bec0bc24cad03c06984dad470c7443f7d2b046483216138fbc548e7",
+  "shipped_sha256": "b20bf4248fc44b5b752360d4c1c1ab38a70106b0d153fe28852f7aa31211e8ce"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_default_01_hard/celtic_province_default_01_hard.a7tinfo": {
+  "index": 2,
+  "position": [
+   1544,
+   336
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "provinces_celtic.rda",
+  "vanilla_sha256": "29a8e8406e3971b18950f4afab827256cd689937075700120d0feaf3e954c794",
+  "shipped_sha256": "326e64c7cdddb6c5a7e70ccdda00ad6f1b3bca2b987d43c5ccc897bf36025480"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_donut_01_easy/celtic_province_donut_01_easy.a7tinfo": {
+  "index": 12,
+  "position": [
+   1608,
+   40
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "provinces_celtic.rda",
+  "vanilla_sha256": "5fb914db7c211ba670908575fe5407eaecc23c1cbb65362bffb220ef46b85acc",
+  "shipped_sha256": "2ba5f50dff11c0f1a72463622b3eedc483987c046c2a2089c90f492627d925c7"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_donut_01_medium/celtic_province_donut_01_medium.a7tinfo": {
+  "index": 13,
+  "position": [
+   1632,
+   1536
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "provinces_celtic.rda",
+  "vanilla_sha256": "5e00b8545df7bfeb7cbc651922546f126943aa6656c68f390426787704c2f6d4",
+  "shipped_sha256": "abf6290826cc69899b1aaafe88b6bf1f18b7ef4ebff38949d51456e7dfd30615"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_donut_01_hard/celtic_province_donut_01_hard.a7tinfo": {
+  "index": 8,
+  "position": [
+   1640,
+   1496
+  ],
+  "third_party_before": 2,
+  "elements": 20,
+  "archive": "provinces_celtic.rda",
+  "vanilla_sha256": "6ef92adecf8d3d285fc3e32bc3aa50231b939b16ff918363dc8c631d3ac87e6a",
+  "shipped_sha256": "e8dca78c0bf240d968ebe3949d9ffe453a357451a0d810084e4f4938ae00d290"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_rift_01_easy/celtic_province_rift_01_easy.a7tinfo": {
+  "index": 19,
+  "position": [
+   480,
+   968
+  ],
+  "third_party_before": 2,
+  "elements": 21,
+  "archive": "provinces_celtic.rda",
+  "vanilla_sha256": "4565a8472a4ae98b109cfdf7003e5e582fec83019470394613d90934ba3d99c7",
+  "shipped_sha256": "8300cb24f43e4f21750bdda9442836f88364f21d47e562f574148d8d4648c8e5"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_rift_01_medium/celtic_province_rift_01_medium.a7tinfo": {
+  "index": 20,
+  "position": [
+   480,
+   976
+  ],
+  "third_party_before": 2,
+  "elements": 21,
+  "archive": "provinces_celtic.rda",
+  "vanilla_sha256": "aaaeee9a47855b1348cc93db12f3f7a7fed1b60c3295a3fa0e8ffee649a9f281",
+  "shipped_sha256": "876d59590f36624cc526b5c3054e3623dd9cbb4fe99c731ea53a5753d547bb99"
+ },
+ "data/base/provinces/celtic/templates/pool/celtic_province_rift_01_hard/celtic_province_rift_01_hard.a7tinfo": {
+  "index": 19,
+  "position": [
+   208,
+   864
+  ],
+  "third_party_before": 2,
+  "elements": 21,
+  "archive": "provinces_celtic.rda",
+  "vanilla_sha256": "362405c4afe81a51820bee26dc7c2f164eb3b55661cc0f4709c92491374ef0db",
+  "shipped_sha256": "62dbb8e2ec32132190deeae2c34fd8240fbdab6a5cab603de15c33e253fc7b15"
+ }
+}

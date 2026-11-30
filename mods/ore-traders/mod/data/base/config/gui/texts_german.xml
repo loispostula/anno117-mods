@@ -1,0 +1,44 @@
+<ModOps>
+  <ModOp Add="/TextExport/Texts[1]">
+    <Text>
+      <LineId>2001004305</LineId>
+      <Text>Metallarius</Text>
+    </Text>
+    <Text>
+      <LineId>2001004306</LineId>
+      <Text>Fodinae</Text>
+    </Text>
+    <Text>
+      <LineId>2001004307</LineId>
+      <Text>Metallarius pachtet die Minen Latiums. Von seiner Insel aus verkauft er Kohle, Erze und Stein an jeden Statthalter, der zahlt.</Text>
+    </Text>
+    <Text>
+      <LineId>2001004308</LineId>
+      <Text>Hafen von Metallarius</Text>
+    </Text>
+    <Text>
+      <LineId>2001004309</LineId>
+      <Text>Leuchtturm von Metallarius</Text>
+    </Text>
+    <Text>
+      <LineId>2001004315</LineId>
+      <Text>Gobannix</Text>
+    </Text>
+    <Text>
+      <LineId>2001004316</LineId>
+      <Text>Dun Gobann</Text>
+    </Text>
+    <Text>
+      <LineId>2001004317</LineId>
+      <Text>Gobannix, Sohn eines Schmieds aus den Hügeln, handelt mit Erzen und Stein aus Albion, mit jedem, der in Silber zahlt.</Text>
+    </Text>
+    <Text>
+      <LineId>2001004318</LineId>
+      <Text>Hafen von Gobannix</Text>
+    </Text>
+    <Text>
+      <LineId>2001004319</LineId>
+      <Text>Leuchtturm von Gobannix</Text>
+    </Text>
+  </ModOp>
+</ModOps>

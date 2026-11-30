@@ -1,0 +1,3336 @@
+{
+ "latium": {
+  "source": "data/base/provinces/roman/islands/3rdparty/roman_island_3rdparty_trader_01",
+  "source_a7m_archive": "zz_patchfiles_200.rda",
+  "source_a7m_sha256": "efa1a4e243cf194a7997a2c831404ecea55bb8020d1e6cdce57c5fa5785bfec2",
+  "gamedata_sha256": "c4815e50f1fd657e4a02e3a9f6c4c9b17d2cd6e43974861d38474a0d49eb6efa",
+  "rd3d_sha256": "1b1c9e6b9d3dc8f66e3717dd8ea763db7a3393b313680436b1fbf0b94705fe31",
+  "changes": [
+   "a7minfo SourceMap data\\base\\provinces\\roman\\islands\\3rdparty\\roman_island_3rdparty_trader_01\\roman_island_3rdparty_trader_01.a7me -> data\\ore-traders\\islands\\ore_traders_latium\\ore_traders_latium.a7me",
+   "area 0 GameObject: guid 33047 -> 2001004301",
+   "area 0 GameObject: guid 39476 -> 2001004302",
+   "area 0 GameObject: removed object guid 69186",
+   "area 0: OwnerProfile 32777 -> 2001004300 x20"
+  ],
+  "our_id_counts": {
+   "2001004300": 20,
+   "2001004301": 1,
+   "2001004302": 1
+  },
+  "files": {
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/activemapimage.png": {
+    "size": 311385,
+    "sha256": "ee13ee1268884f0f5b1d03885e786328e8f7207635d15c0e47c3dbf2eab54ce5"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/activemapimage_0.dds": {
+    "size": 841332,
+    "sha256": "f1e5620d5107cbad7987740f62dcfd957316286913a15ca677c8bbeea660678d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/gamemapimage.png": {
+    "size": 80278,
+    "sha256": "2b5cacefef89f882decfedad3fa722fb6517991659c871a13557b3941a8c6143"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/gamemapimage_0.dds": {
+    "size": 262340,
+    "sha256": "38a045cc4f36264305128870448f626ca95cc46f794ef89e63f9039297238876"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/mapimage.png": {
+    "size": 85692,
+    "sha256": "0074c772eddf52e6eda5ab214814f1e36390bdee435991efaa1666446a276fc5"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/mapimage_0.dds": {
+    "size": 349700,
+    "sha256": "c63f3617ccfbfcc2cd3970547742c1f6591881f94b3ea1c0c62126c5c01dcbcf"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/materialmaps/0/matalpha.dds": {
+    "size": 16777364,
+    "sha256": "a4dc2da1001e6a7fcf5344a04f247717663a3098d68aef2c69681823877c48f3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/materialmaps/0/matid.dds": {
+    "size": 4194452,
+    "sha256": "0b0484488aaebc58955936e606e9f69e2be7a3a22fbbbed5fa5fcda3a31c8983"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/materialmaps/1/matalpha.dds": {
+    "size": 4194452,
+    "sha256": "deb2c6d9462f6268d1a5e4865f2639b73e6c80cb70c94639fb78a69f27b5b1e9"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/materialmaps/1/matid.dds": {
+    "size": 1048724,
+    "sha256": "7909e6b9a1450bf76dd412fbf12264bec3e5faf468a2219708b004899911967b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/materialmaps/2/matalpha.dds": {
+    "size": 1048724,
+    "sha256": "af9cffc349baa065dfbc44af47dbc51e191b59297ad353e3b54b87953af7bb28"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/materialmaps/2/matid.dds": {
+    "size": 262292,
+    "sha256": "9c8b131f18207a7be644fed7e3e4562fff5c9c56fdaf502aac05dee04639f894"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/materialmaps/3/matalpha.dds": {
+    "size": 262292,
+    "sha256": "311ecdb9ba89fe7cb4cec590a95da34d705aebaee3191232ea3fef71870d2eef"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/materialmaps/3/matid.dds": {
+    "size": 65684,
+    "sha256": "bb2e195dd0fe1b8075430de2388c6b0df96029124fb00277227e34d5c8ce5645"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/0x0.tmc": {
+    "size": 65736,
+    "sha256": "c165a6952a01ea11cb6ee97b362e6a500216a1c9b0b8a883c1f381674dea40e3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/0x1.tmc": {
+    "size": 65736,
+    "sha256": "0aa8ceeb2f884ac4c6cf9d518040b8a867e9dcd627884721a463220cadc242a4"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/0x2.tmc": {
+    "size": 65736,
+    "sha256": "621adcd9bc23c8da271e7f0de6d0746ab09cb426b2238968c9d2de85c46270fe"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/0x3.tmc": {
+    "size": 65736,
+    "sha256": "d6202d1a0661777d6f7dff50f052c62d722d16344da782f5bcdfa7bd9c07a08c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/0x4.tmc": {
+    "size": 65736,
+    "sha256": "601de44f873cf927c9e859ded3f733ee70d21bf35ddc300663ee31fdef19bed7"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/0x5.tmc": {
+    "size": 65736,
+    "sha256": "755731d310b2252044950cc407df511fcd4785644865ad9af0efac2fc080c15f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/0x6.tmc": {
+    "size": 65736,
+    "sha256": "ce127660b25b11fa5286fe91bb3eea334ef454fdc3db9513101b40002da8d365"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/0x7.tmc": {
+    "size": 65736,
+    "sha256": "c3b2e9e6075857389a1a133b80c0e10903a6d1416337ded8a311cb472d6606a5"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/1x0.tmc": {
+    "size": 65736,
+    "sha256": "77bd42ac0a42d94c0f88ed4419088d968c5c5334fc01e609e9b797fb97116d76"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/1x1.tmc": {
+    "size": 65736,
+    "sha256": "237a1ef323f1d8ca662379c08d43921b002811e68535420df3f27ef308f016ac"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/1x2.tmc": {
+    "size": 65736,
+    "sha256": "0a793d9ceed106a77f5a7a82642bbf128a33f490febc4ddf649048072d59b779"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/1x3.tmc": {
+    "size": 65736,
+    "sha256": "ef3e2d42240f256717005823229b78058b62f91e603e6c09dc72647572e58afb"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/1x4.tmc": {
+    "size": 65736,
+    "sha256": "9eb9c17ef81799958a489b0a4d9a26726048bca2b9628e67d63c78cc53648c56"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/1x5.tmc": {
+    "size": 65736,
+    "sha256": "e91d2fa59e3513d262aa907891802ef0e6b2754bfeb63beb86fe98238ffe9cf4"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/1x6.tmc": {
+    "size": 65736,
+    "sha256": "ed82f29ffa75abf9a71a9a2420ed0d62b25259c1b0b0b60a7b2cb0217defec79"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/1x7.tmc": {
+    "size": 65736,
+    "sha256": "a9b5484dad9b72281188bdf754ba0a5cbdabf6ecd1988f5ee7003c8b22ab9327"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/2x0.tmc": {
+    "size": 65736,
+    "sha256": "6df34bdd5443aa6677e94ebfaa49e1e8e474e18a91dc3e4c34811b93fdddffc0"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/2x1.tmc": {
+    "size": 65736,
+    "sha256": "6b4984ca6b518bf03b04753a5c01b290f55bfd4abe283e8393ff0f1c16f677bf"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/2x2.tmc": {
+    "size": 65736,
+    "sha256": "d5465cdccf1c511249816c7819d9ea6245891fef742167ed814e343ed549d0de"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/2x3.tmc": {
+    "size": 65736,
+    "sha256": "7e6bdad88d7ff4faa278816398da5e9ec1c8b769cc458247ec35e0f87dfd8e98"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/2x4.tmc": {
+    "size": 65736,
+    "sha256": "a0a8530351d3923dfe72f494e50bd4afa5d883035944a08df2398c164e006850"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/2x5.tmc": {
+    "size": 65736,
+    "sha256": "4841ad5c127abde51ce8f42e656fce3fec19d71f5417f7d9fc7b3b6887c79c49"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/2x6.tmc": {
+    "size": 65736,
+    "sha256": "88f1f9080e59de1faaa84c8a98960c21ebc367c8fe16ccce78deadf86ee344fa"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/2x7.tmc": {
+    "size": 65736,
+    "sha256": "ca5d46c65477c17e54922c4f3f3a8e7dfb4b329b4649db24617fef22f38c4650"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/3x0.tmc": {
+    "size": 65736,
+    "sha256": "7ddb0526f99ff18a500f0a6b15fc37b7b19690a320daa4927af04caaf0d94a68"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/3x1.tmc": {
+    "size": 65736,
+    "sha256": "5e16d6dbe6bb3287c740afa56aabbcf83678fb2ba637fdb1d54479648976aa8a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/3x2.tmc": {
+    "size": 65736,
+    "sha256": "a25cbccf0d617233fa362a68e35a588741dcdff3c782c313189c07b39f16230c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/3x3.tmc": {
+    "size": 65736,
+    "sha256": "8fdea078ff2288cfb142ae63c32a9f885c035dce6ea8500233294d6a7bc4897c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/3x4.tmc": {
+    "size": 65736,
+    "sha256": "39ebf7ca4762533d2617ed14915a112c7fbd6d8fa7aa74a229e31f2e2bea3002"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/3x5.tmc": {
+    "size": 65736,
+    "sha256": "ffc20332e06941b8ab0409a5bc6d4a23a211b3dd5386bd2e9ab809acea90d694"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/3x6.tmc": {
+    "size": 65736,
+    "sha256": "7b6b6769104d1c7ecb4a4dcd3563ee370c3bbcb14e4506ee285f59a380a02b74"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/3x7.tmc": {
+    "size": 65736,
+    "sha256": "b3ac8b6b86d4d3f59c877da1cb8ceb40ebdf65c9c59039011b20fd0451f908ae"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/4x0.tmc": {
+    "size": 65736,
+    "sha256": "eecf7a3bad401730b13e06f76fcebded2810c6362b8b034ab186cb825bb64499"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/4x1.tmc": {
+    "size": 65736,
+    "sha256": "acc77b0cc11679512ba2959f848d66be27e4749ebb29e9048bc5e2de5ffb3ccc"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/4x2.tmc": {
+    "size": 65736,
+    "sha256": "2bb5a94c3ee2b82f91eca83408ba91e62eb4fe54987265581c3f325590e7ff9c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/4x3.tmc": {
+    "size": 65736,
+    "sha256": "717558cd821f35382fadbce902848bdd755c5e8a781aa3f7e4f3aa65f3e7ed1c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/4x4.tmc": {
+    "size": 65736,
+    "sha256": "a2106ee22d789b34289c0e1a93453238730a178335715d0d4ee9e30243da9bcd"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/4x5.tmc": {
+    "size": 65736,
+    "sha256": "b6617e7e346ccc2f2d993da9e3555d78183272848f674a2db81aec6aefcfa4bb"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/4x6.tmc": {
+    "size": 65736,
+    "sha256": "8b18f0005b133168c3d889fd0765236d781670496a29a2c35bda2cf72224f272"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/4x7.tmc": {
+    "size": 65736,
+    "sha256": "11d9a388e21f25e1db827bc6a24a85dab9fee0535b998cfc5a253a7003f1e113"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/5x0.tmc": {
+    "size": 65736,
+    "sha256": "2b90d9af6c9b0ac81579fc0adbbd3a0a2e7a43a9a15d151fbf5589053edf137f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/5x1.tmc": {
+    "size": 65736,
+    "sha256": "d12886d4428afbd7c7e18f6d2f1247931014c3d42a6278b11d7b647d997ccd9e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/5x2.tmc": {
+    "size": 65736,
+    "sha256": "f5f1833e422868a8fba8eddaac387bb34a4de15d7eb9a627c01600d3ffd17ae8"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/5x3.tmc": {
+    "size": 65736,
+    "sha256": "319f85661443784d1bdc01ac4926348730cdd05985c3ca90b4a2867bf21987e1"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/5x4.tmc": {
+    "size": 65736,
+    "sha256": "8331385a36c50a8d8aee1c51a547e2ace3bddd965cb11141118c35df6761fcbc"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/5x5.tmc": {
+    "size": 65736,
+    "sha256": "7b526e81fa9c0eeba1c640392492744502075cc45937e64798a5d1bff5bebac9"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/5x6.tmc": {
+    "size": 65736,
+    "sha256": "308069a14efa38d8c1cf94ecb6f1348f711986e58d242ec95d18bff54cea7831"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/5x7.tmc": {
+    "size": 65736,
+    "sha256": "1ba32ddf31b5de079780ccb2a669f07ef84fce520b0087c0521570a20d713a4c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/6x0.tmc": {
+    "size": 65736,
+    "sha256": "77420263abb42850b4f0e3373066530f801e92e5616ae54d2b9929f9b03f844f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/6x1.tmc": {
+    "size": 65736,
+    "sha256": "2fe3169fa74adc476efd898d8b74c3f00698970cee2f02c2ad3d211d2f44f0d1"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/6x2.tmc": {
+    "size": 65736,
+    "sha256": "b57b82a5f9a1a43f461b3897e4756fb5e2066ca27f56db47a7dd2ab15554cb32"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/6x3.tmc": {
+    "size": 65736,
+    "sha256": "fb1159f57e6ac59376800f10bdc38de3a40689a8f37e8bb2d10bbcb439c595e9"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/6x4.tmc": {
+    "size": 65736,
+    "sha256": "ac961fd49a356b230ebea07e40685e598fd6a8418e3665f40337439d1e5ab533"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/6x5.tmc": {
+    "size": 65736,
+    "sha256": "fb4064025ab9b4e20e48f11e247dd151debf7e6040751728e2427f01932fd748"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/6x6.tmc": {
+    "size": 65736,
+    "sha256": "24c9ddcaed0b3f9553a3b2ad444e97201cfaee7a4c6c4a85e33936d9e7439280"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/6x7.tmc": {
+    "size": 65736,
+    "sha256": "6c6efa47576380d7bb3ddf78e7f6c32532e8c7564de89f8dc48e4927cdfb6b2c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/7x0.tmc": {
+    "size": 65736,
+    "sha256": "cf7d5ef7844e2ff7341479f9b73ddf8a3481ae712619550214d3e6f14fcac3fd"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/7x1.tmc": {
+    "size": 65736,
+    "sha256": "c33d3a1ea874dc9e919eb21e4c673a3fac2919de015fadb6837be39b7ba84b2d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/7x2.tmc": {
+    "size": 65736,
+    "sha256": "80511f05bbb6cc442c7b6e1bb7c30e60fc9f0ee59cb80ef7693c462a07029887"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/7x3.tmc": {
+    "size": 65736,
+    "sha256": "2646600690221b23f481fa22e8d57d1ea3bb916d0f9e31f99c551a45e025f651"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/7x4.tmc": {
+    "size": 65736,
+    "sha256": "5e7dee01fd5bb2316d61ffd1bd3c8b3cefdb26cf9794f4d17679da0e8331c4ba"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/7x5.tmc": {
+    "size": 65736,
+    "sha256": "a3e65e12b398a1b8e7c9fed26181eaacc7ec7434a1d710b48071eb582fe050b9"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/7x6.tmc": {
+    "size": 65736,
+    "sha256": "60bee51ccc647b147432d55682bbb8bc1995bf011649cb8d5ba63ddd72a27407"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/0/7x7.tmc": {
+    "size": 65736,
+    "sha256": "412204172d4d128b03d0885a194d4f29306b8dccd39dea7d398694c9848a8b48"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/0x0.tmc": {
+    "size": 65736,
+    "sha256": "e7b686be27221a875658ebb600638cc111c24424101d6788a07a0ab11dc1f325"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/0x1.tmc": {
+    "size": 65736,
+    "sha256": "818fff6fc486e20a720a6a4303ecb2d44969e05d5e1fa7aa0a5b89b953729839"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/0x2.tmc": {
+    "size": 65736,
+    "sha256": "4b747b7fbd74445cae59be3994a3a485af0341808f6f0225a35a21669b6cb87c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/0x3.tmc": {
+    "size": 65736,
+    "sha256": "726e96c2b7b4e6c658698f985ff6a2517f25627db4eac72560eccf9bf21358e9"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/1x0.tmc": {
+    "size": 65736,
+    "sha256": "d89f261018696e5bd90a4a7373bbc4fa3fada1555341ff9de1b4d580ffab6c33"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/1x1.tmc": {
+    "size": 65736,
+    "sha256": "a40e426aaa7ee171de55861d1ddca45eedd4940b844ba043a09c2655781b3e0d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/1x2.tmc": {
+    "size": 65736,
+    "sha256": "92cfd85cc617069a490c0cb144166cf3be89eb4ec400e66e107ab323b454cf11"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/1x3.tmc": {
+    "size": 65736,
+    "sha256": "c17211c0dc1d60c9c70f71e263619f74656cf5620dfb439e4cd880fc286e9352"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/2x0.tmc": {
+    "size": 65736,
+    "sha256": "f58ecdd92c9c87e413f51685f765809771c75508d6aee97fc61d606caa280b8f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/2x1.tmc": {
+    "size": 65736,
+    "sha256": "8ec0924f8039006e659ea2b7e069b3521a3dcaae6e7c11fa0e79bc4e3322b200"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/2x2.tmc": {
+    "size": 65736,
+    "sha256": "e6c8cf6e25250d35bbaa7d198e570fa1c122e324d4e487d6a0e67e81086e7e48"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/2x3.tmc": {
+    "size": 65736,
+    "sha256": "2238682355b30e7a968ebc802d1e8242f468f702cbdb796a9337584c8e7729be"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/3x0.tmc": {
+    "size": 65736,
+    "sha256": "f5ca72cd2106c2a5cb5d30035611b1c07f6d46a32446bbb005bfe69c479c81cf"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/3x1.tmc": {
+    "size": 65736,
+    "sha256": "6e9563764eedc4f989628393b84a826e26df2d5668f99cc79f8fb0fd1748f42c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/3x2.tmc": {
+    "size": 65736,
+    "sha256": "e005e86ba7fa91dc8aa7578077a931f6cd5c130ef3d6584a17b348b62f78fd32"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/1/3x3.tmc": {
+    "size": 65736,
+    "sha256": "536af33e145f1219ec0aa07714d91d81aa321d732e4f91a6c8d38b466a9b04c3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/2/0x0.tmc": {
+    "size": 385712,
+    "sha256": "e5ff8c0289dc1053ce87c0b4a8c7894e16733f1231bc98a041349c9600f8e6d1"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/2/0x1.tmc": {
+    "size": 534816,
+    "sha256": "73e4f1e0e4c6a0b12c4cf22ccf66296bf6245c22579e8a20fe43a6f69c8c301b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/2/1x0.tmc": {
+    "size": 683352,
+    "sha256": "d00d3e528437264250ed057c2488a61fa185302658c7abc8f9d97d0843fba08b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/2/1x1.tmc": {
+    "size": 578248,
+    "sha256": "ce8c18f4145cf20ba373594762d11ce69e572e6d4a883a6c96f4ce747fc4458d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/3/0x0.tmc": {
+    "size": 896768,
+    "sha256": "5acab7c9630c803fc6a13658478579018b13e39a3b82a1c51fa5fd1cc25446a5"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/4/0x0.tmc": {
+    "size": 572280,
+    "sha256": "3090bdb8c645fa2961aea0316431ad8e06b221a2dfbc85967d8738a52e161d62"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/5/0x0.tmc": {
+    "size": 453760,
+    "sha256": "02615165d0afddf6cbe76a63a638dddb993fc1a00310a6f103ba80bf26831a6a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/6/0x0.tmc": {
+    "size": 309008,
+    "sha256": "26bfc31724460e491497d47f5a092e8ef8fc94cf352e2d62291f627f37bc08c2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/7/0x0.tmc": {
+    "size": 198176,
+    "sha256": "2d66b5ab30deaa4a45bde27e283bd8f55e5e2a41a8c9b2ce5361bcdeed2f2e53"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/meshes/8/0x0.tmc": {
+    "size": 154824,
+    "sha256": "5d17af0e59ae5c6af18debfc38c4a6f70e11cfa2384287c37e044a55aa00ae95"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/10x4.ctt": {
+    "size": 16853,
+    "sha256": "02253cab24b1ee959b778a8d6f9e0a75c1eb0eac49892c78f304d96131ad2217"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/10x5.ctt": {
+    "size": 8935,
+    "sha256": "b5b60cba55a74ec885fbc9c2ad0237884ddb35f52e9496d7174c5c1e6c83452c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/10x7.ctt": {
+    "size": 19204,
+    "sha256": "7b2c82b4fea87b4299062bdcc832d061ac7b6e293d7c859969ca7b1bb87890c9"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/10x8.ctt": {
+    "size": 16741,
+    "sha256": "c07dcf1a976126ec26f6701a37eadfc5398fd11eb146306cbe85db0a4ee98d39"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/10x9.ctt": {
+    "size": 20625,
+    "sha256": "7a95baf248426bc772fa92868b2137f77c7c0fb1d0c49e229a4bcc87204b0178"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/11x6.ctt": {
+    "size": 20796,
+    "sha256": "ad1af96a9fe25d68cbced9873649d3db2f30e694983e16bfd88c0b718faca5f2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/12x6.ctt": {
+    "size": 15339,
+    "sha256": "c7cceeb95c2eda9fb1561f07c1dec1ae3fe843c562facbcb3bed668d95b865a7"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/2x12.ctt": {
+    "size": 13418,
+    "sha256": "807d7aacc1f569a7be888053d91a19250b8d86828cfefabcf15385cb5897a19a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/4x10.ctt": {
+    "size": 13299,
+    "sha256": "4b1097f514ce04ab903b02915baef596fe57ed0d3afade265ff2e36ebfc04039"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/5x10.ctt": {
+    "size": 22247,
+    "sha256": "7ebbabc40ce8482313309e3a686e11b6f4bba6fb033e82d8e672d7a5db91121c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/5x11.ctt": {
+    "size": 12140,
+    "sha256": "3938d535fec7df7a1701cb37d0dd39f0245e8eddebed49853d6026b77ed8b585"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/5x7.ctt": {
+    "size": 22004,
+    "sha256": "61517f518cecfb54e4473badbcfc589164ecfeaa669b9a276466195049acc31a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/5x8.ctt": {
+    "size": 19203,
+    "sha256": "0e9af1c3e6668f65a208be0b94c715712ad21eae12821047bde53ab7824271bb"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/5x9.ctt": {
+    "size": 23206,
+    "sha256": "7afe81e846faf5e13914c47d1ea6013a6b6df16fecd8120635222bc6c1ee83cf"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/6x10.ctt": {
+    "size": 19648,
+    "sha256": "e4c342543e120c6b5c24457e50e49205d956910f44d0967537068db9b665ccaf"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/6x6.ctt": {
+    "size": 8969,
+    "sha256": "304a19301253436b4bf097f858fed504d872684ac2ea4806a2b0470bdec2463e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/6x8.ctt": {
+    "size": 19448,
+    "sha256": "749bac2e91813e3c3cdc8ff7f39012d20d8ce40172ad819fe25069fefb205721"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/7x10.ctt": {
+    "size": 16346,
+    "sha256": "41e72c7876c4fbe7cbee3c03a5379944fbaeaef24af9e1953b8717ad51d0a408"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/7x7.ctt": {
+    "size": 30981,
+    "sha256": "0a49850e5910f414d4aea3d732aea3b6cd89be3ffa69512a713662ce03675771"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/7x9.ctt": {
+    "size": 38373,
+    "sha256": "6df4cd20b8736039b2f0fcb033ddd299706336f4740ebe7c1b21fcc0e2f83979"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/8x10.ctt": {
+    "size": 19599,
+    "sha256": "a800bdbfcc12e1dbecd52e2868cdb1315cfd7360012576c642cff27b7c852cb1"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/9x4.ctt": {
+    "size": 16039,
+    "sha256": "97463f3404886177443b65697dfe2816ca48dff16c139432334cf64286cfa10b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/9x5.ctt": {
+    "size": 17081,
+    "sha256": "fdae129b5a9bcee4f6270b273f81dc09eeb644c3480c365219c2c99d867f17de"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/0/9x8.ctt": {
+    "size": 27567,
+    "sha256": "4ef55de7e8962ef38a4001daa0a3902aa0568d2ed01410ca17b13adaa5aad685"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/0x2.ctt": {
+    "size": 12049,
+    "sha256": "84f4923c596f62901bbb2d33e223e514760f1c50ccbcf25306dbcaa2f3dc0b6d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/0x3.ctt": {
+    "size": 13486,
+    "sha256": "e8fde0be2d74295ad00d689c995f47c7ee61370349c66489da351d5274b398d0"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/0x6.ctt": {
+    "size": 14612,
+    "sha256": "5619f480a382269aadecb7b4ff8139b24b2d1426a399fb0b451dc258d652a16b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/1x2.ctt": {
+    "size": 15922,
+    "sha256": "ad2775d784179af559e35fc04a22624b2c89c030ce23229eb69958c65f9c4971"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/1x3.ctt": {
+    "size": 15146,
+    "sha256": "f6bd4c4331f3a35a754ffd6eb1ba1cd238fafd2b662037ac91adb8b42c2f072c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/1x4.ctt": {
+    "size": 13301,
+    "sha256": "a26140453059dfff6cc055c9b51924fbc1fe81e449fc3a9b7ba8cc1cac8213f3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/1x5.ctt": {
+    "size": 17332,
+    "sha256": "c4323ecbb57f5a464b000d70ef0e8f6165bc17e31283c0b23888e6b1c36cae10"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/1x6.ctt": {
+    "size": 19508,
+    "sha256": "7bbd8cb190aa157fa6a6aed2e641f57b625bb30f28a83c6d9965741234472510"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/2x1.ctt": {
+    "size": 17364,
+    "sha256": "4c14cca01df5294defcd7beb3ee4b5b4dfd692110663f23a1942254ed2468dc8"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/2x2.ctt": {
+    "size": 21963,
+    "sha256": "1e13cbb42801141da90dd1208da8aaa2351b76bf5e866ffcff014fa661f0e549"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/2x3.ctt": {
+    "size": 28536,
+    "sha256": "5d74da015bd04bd3f2bcaf5eec5c374276abab3026a110a1cb3428c74777a181"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/2x4.ctt": {
+    "size": 35618,
+    "sha256": "ccb6637f1a08c707d12278538010c3d44c0ba4700ca1101de49813802ed6efe2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/2x5.ctt": {
+    "size": 30889,
+    "sha256": "006b351b01d3356963ceedef4e9c995d58d818387df124bff882badf637edb44"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/2x6.ctt": {
+    "size": 16878,
+    "sha256": "16481dd587ff3db5dcf1fcef0321944403c9248e7c6ad6823df1486747ce4317"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/3x1.ctt": {
+    "size": 16644,
+    "sha256": "3635914467a94385e70d7c480ffdc25209fdffd7cc74ee89878fb3f9583a1ce3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/3x3.ctt": {
+    "size": 38941,
+    "sha256": "26fe667fc9df0b5f5eb8bbb6642d3d99d58fc798facb9882593309e79e495de1"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/3x4.ctt": {
+    "size": 60273,
+    "sha256": "51dbc648556dec20b1f230de2e918771a73c059dcc492cce1fde0520a508a264"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/3x5.ctt": {
+    "size": 31224,
+    "sha256": "c362577c52eaf09cdff08a7c2a3a215d5ed5e2e010d65e2da21361ea6bc889f5"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/3x6.ctt": {
+    "size": 19912,
+    "sha256": "935e344f4008c18251f8a151d6d2a5a446446af155fdef9f0253aa05e341c45e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/3x7.ctt": {
+    "size": 16883,
+    "sha256": "5934387e35e9e0e02dbc954d08de482d4fd41cbdbe89da87883b1111b22bbbb5"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/4x0.ctt": {
+    "size": 14788,
+    "sha256": "4f04296d87054950c35c23f70e22d5eab120a0fd7744de61a34fd34de0a5de9e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/4x1.ctt": {
+    "size": 14435,
+    "sha256": "1640ddd705dca20a5fa4db3bcfd350f9fa59892d9914873e6b54c15b45471062"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/4x2.ctt": {
+    "size": 34263,
+    "sha256": "cc4361d0b17982c75202a54627f3787f9683f16e01c791b2a5f22fe58bf61bc0"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/4x3.ctt": {
+    "size": 41775,
+    "sha256": "0aff451fa1ce75ecfb1ca53762895071621c4151de6cf4c30fdf56e49dfc8abe"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/4x4.ctt": {
+    "size": 52320,
+    "sha256": "169c77f0a701508ed757bc000510dc0c7ce2fb3aef5dffba9c6f5331b85040f1"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/4x5.ctt": {
+    "size": 30440,
+    "sha256": "b07ebdf785349fd158a01fd77f581959d3843e8fdfdc117a0ebe542ebbbc53f2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/4x7.ctt": {
+    "size": 12692,
+    "sha256": "d25dc94ff366b6d6fd74bbe76290dc943e78ab6627f2107dae471f8358921fd1"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/5x0.ctt": {
+    "size": 13552,
+    "sha256": "bd3e2fcba45231c2d16191eb047f07aceac337ec9f914c6bde31460e4f1e957b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/5x2.ctt": {
+    "size": 24142,
+    "sha256": "46c8cbf7f54df76233fc68b2aba1a60dafc3377f3dcfa3487b332aaa9a12fa62"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/5x3.ctt": {
+    "size": 39380,
+    "sha256": "74d9dc0a3cd1886f92c7a32ba3a8e63f4ded4fe51d2d50e67851b6cfc822e02d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/5x4.ctt": {
+    "size": 29907,
+    "sha256": "5d7d9e64fc91db3efb95154bd22f550c4abe0eb91ea260bd1a8c9452e31d97aa"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/5x5.ctt": {
+    "size": 17255,
+    "sha256": "4d0f90a6fb2a2406d29ab99468a58c642fd449328fb5576bc5d11216b7db5ed2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/5x6.ctt": {
+    "size": 15240,
+    "sha256": "e75afd2d19d8b18e50c1216c1dac8c2785134dcfb069ea67bbc774c0c96b129a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/5x7.ctt": {
+    "size": 18469,
+    "sha256": "e2e81b314dd61836b88a7226f242300cfbc101a348803a9625d58b79fe6a5389"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/6x1.ctt": {
+    "size": 17622,
+    "sha256": "9d58d9c2a933c3c643f14962a136bb85fdb75f525eb225db7a08cbebff2dcf4c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/6x2.ctt": {
+    "size": 20219,
+    "sha256": "46a9fffff29043ad31ada53e77f84a7b49461a1ae33180b462df6b4967ad314f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/6x3.ctt": {
+    "size": 20336,
+    "sha256": "300334a0b3efac8c46f8cd5908bee7c4a32e12d723d6938129b18a87a6a9422f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/6x4.ctt": {
+    "size": 13951,
+    "sha256": "a3f3a1b75800708c5585306af7f97f10ad1e010e26ff07a95c0efa34493abcfb"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/6x5.ctt": {
+    "size": 13632,
+    "sha256": "b1e0c5a1143f1cc6c528d0d2d822367fc60275b4b1c0057b519cd10a391dda00"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/6x6.ctt": {
+    "size": 13235,
+    "sha256": "8b424bad90bdbd873592002ef5d229e28b41b9fd3764c1a43a108523ab9094d7"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/6x7.ctt": {
+    "size": 9864,
+    "sha256": "efb1fad020dfec614b02abbdcb80974157e466a44bbea561ffe0bba47e83d8cb"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/7x0.ctt": {
+    "size": 12106,
+    "sha256": "ec633a09c0127854aa572cdaf639ccb85c0eb5087f5ae41dea1b49996d54ca2a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/7x2.ctt": {
+    "size": 15631,
+    "sha256": "d687fc2cd7554f602357ddead4f889a8cd086a108f1416bf6c45abc0747f0eee"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/7x3.ctt": {
+    "size": 13327,
+    "sha256": "fad36f08ee5dec51a3dd79e45dcf7d77766d6e66f594b5e84923c3a010951ed4"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/7x4.ctt": {
+    "size": 11664,
+    "sha256": "243dd8576381f0822206a878879eae5ec65ba0c8e1b9adeb23048a235fba9193"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/1/7x5.ctt": {
+    "size": 13983,
+    "sha256": "14d250263c371792eb86894d923b495fd2592164e88873d71657b3bd4edce9f1"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/0x0.ctt": {
+    "size": 18601,
+    "sha256": "2a10ebc39547f3e676a17ee4f44c3057c21b0685605044c3239ebb0150518687"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/0x1.ctt": {
+    "size": 25479,
+    "sha256": "1fdc81e05132cf2467741f572bdae2625f5252e6a4d057eb37a8556552eb3234"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/0x2.ctt": {
+    "size": 26109,
+    "sha256": "3d080ab064294d77d0292c1028a5bdecbba3babab39c670c406faacb2b31eef6"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/0x3.ctt": {
+    "size": 25937,
+    "sha256": "40ef35176daf663dc0d0ba453b872120dfe9479a83f305e89cac735f6188b7df"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/1x0.ctt": {
+    "size": 24397,
+    "sha256": "1388a4487df15b53f8bf6c65dfd5c4a3f20e05b122e9b093e6d9e06311aad4aa"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/1x1.ctt": {
+    "size": 56801,
+    "sha256": "0a25102688ef586c80f9ce7615c8ff455e4bf78ed920813c00c4841ecf1fa067"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/1x2.ctt": {
+    "size": 88687,
+    "sha256": "83637177f7afb2a951094b2e486c08d3d13719e121db4cc8b1af8b45d96e960f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/1x3.ctt": {
+    "size": 33341,
+    "sha256": "485c06eb330b7ec42dfdefe21dc1b79ce8aa0fdabbae41e33878431b3adb8cd4"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/2x0.ctt": {
+    "size": 24338,
+    "sha256": "f037a8919af4af943fa9e6f810bef9fb727733d7d5579ca4f79bd5d3248a2479"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/2x1.ctt": {
+    "size": 77992,
+    "sha256": "38ae52bd3adde77e8a5a30cd6e18f7b4ba92e7d41ad4a3ea2c29132e9db8c535"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/2x2.ctt": {
+    "size": 68023,
+    "sha256": "1cbb2c8c3fab5d5c09295e9ed54f0052aac28bae93eb66cf8e6b109bf561b75b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/2x3.ctt": {
+    "size": 26684,
+    "sha256": "179063ef50ada9af6903c97f3263448e571c8d47ef47eb082cae3e90bfbdb72c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/3x0.ctt": {
+    "size": 24789,
+    "sha256": "e744b21f152692df026233e988d17fe777b52bfadb19e056b70639fdc511b937"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/3x1.ctt": {
+    "size": 32611,
+    "sha256": "441aad4f2d948fbf88eb638282213cb99bf129099a5eff9c9255150803c0016d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/3x2.ctt": {
+    "size": 23501,
+    "sha256": "9224ea629fe6098fcec7ae35cb08720722c2cb95324952bd0b18db2f61b9a3f8"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/2/3x3.ctt": {
+    "size": 15995,
+    "sha256": "b8c3196fdd721c04c3ddeb6aea9a59af83f21fa90f5a7865bca7889ea78284f7"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/3/0x0.ctt": {
+    "size": 69136,
+    "sha256": "8d098063f38d725577fb2753e571b45014e658c5a325b7505635c653ebc132a3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/3/0x1.ctt": {
+    "size": 93631,
+    "sha256": "da7fb2af1ad09568deb80a5f05dc63bbcc061246eea8bc1034277f89f4b8a309"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/3/1x0.ctt": {
+    "size": 87450,
+    "sha256": "947e994b6a3e95c1ef763e3204d43b0e77bc89ff374c0f7af0b5c55079209a7c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/3/1x1.ctt": {
+    "size": 74393,
+    "sha256": "6c40ffc74192d7034397f71b065e648be0299d9fb699e1ab266a3043672e1dd1"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/normalmaps/4/0x0.ctt": {
+    "size": 149085,
+    "sha256": "f8b533f9be1bf3e803f6e619770bb3d986b05da6d90de19ebc5cb6f5c822c694"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/provincemapimage.png": {
+    "size": 47933,
+    "sha256": "99c8bc42ec90bd2b2f64bfa793a48db0aa6eb00045b4c55ab107ad119469711c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/provincemapimage_0.dds": {
+    "size": 262340,
+    "sha256": "c35f6b8952bbe287b51ed21b584395812e78204619c788c9d7454c3aa519910f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x10.dds": {
+    "size": 131200,
+    "sha256": "7488f0ad5e63a5453727c127f02a44a4f27bc03a0dba9e7400cbfbd526c67450"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x11.dds": {
+    "size": 131200,
+    "sha256": "a0c456e74751d5b1895fc952b4b06bdd7b5a32e9d108ae8be99bc5cdd5806fb4"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x12.dds": {
+    "size": 131200,
+    "sha256": "9500cab15558fcd901fa030062e28195f512456e0ebdf4ace75395425d1613f6"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x2.dds": {
+    "size": 131200,
+    "sha256": "20d83475cb71ad34b07bc7b573dc508e85e3f27f24ef9b5df2a363edce329bb3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x3.dds": {
+    "size": 131200,
+    "sha256": "4ee4a4a05f59514b3640d9b6404922758f09ecd4ab515b82d9774723dbf25ebc"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x4.dds": {
+    "size": 131200,
+    "sha256": "09617c607fa9c7f86f1f57051152b09fd60ad77e8393be3c7c6c0e77c0146a5c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x5.dds": {
+    "size": 131200,
+    "sha256": "99aa996fd693d32ff26e98cc1b300441d5080b19ad0bba54712e9f17e3de19b3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x6.dds": {
+    "size": 131200,
+    "sha256": "11fdba6c88d3301f3347a2fe55ac8f971dae4511261a5ad2de07e12a51b45e41"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x7.dds": {
+    "size": 131200,
+    "sha256": "d7cace569903ce7b450bb78d50705ee58f6268043c128280003261a37e3ad507"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x8.dds": {
+    "size": 131200,
+    "sha256": "3e00e9e2fa65b61a440d9f278b12d77c3348f00c0fc5fae6e61433876a67407f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/10x9.dds": {
+    "size": 131200,
+    "sha256": "6896d6f2c16316f1b5444c11b79067867398068331c2685549f6a653669e04ad"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x10.dds": {
+    "size": 131200,
+    "sha256": "317aa5a8abc380557c29906c51c3977b7aec8c853673eabd68b8e1c7a70b182d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x11.dds": {
+    "size": 131200,
+    "sha256": "9c387994b6d3caa2cee8b9af115de77ad1ac89ba497aebcff893f9b6121ed5ce"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x12.dds": {
+    "size": 131200,
+    "sha256": "77a1e46023cae391abc4bb2343229684cc0e4d8f4f850144557ac8e56e056b29"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x2.dds": {
+    "size": 131200,
+    "sha256": "68fab92af53db9ac59ca6c90a60708eaddad3e5d96f629c840131af1363e31db"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x3.dds": {
+    "size": 131200,
+    "sha256": "dd86387d027944c2a7be093c209e43cda7d61ac24639976b34538a769a1d52fd"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x4.dds": {
+    "size": 131200,
+    "sha256": "4fa48f1cad774bf3622b6cc05a1c66107314e7ff05a32bf63c9e5db43d27580b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x5.dds": {
+    "size": 131200,
+    "sha256": "e7b6b1cebf9617d482aa83a83eb6533165c32b465175c662d69af796cb006c3b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x6.dds": {
+    "size": 131200,
+    "sha256": "07591a186bb566962810c43cdfaf052c81e36c5da196170909d86a8b63b902ee"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x7.dds": {
+    "size": 131200,
+    "sha256": "28f7cab8bc579ea9967fe3a63291beb11438c47f0ca2777a9a088d6422b513d0"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x8.dds": {
+    "size": 131200,
+    "sha256": "78724256c004f46ec3a6af617409decc95e62c06b4f101b01c579a216100f5e2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/11x9.dds": {
+    "size": 131200,
+    "sha256": "15ce176b437b1f68a5d2ba8c4a5fbe0490e3e5b87509dfb3121aff63a85a8a52"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x10.dds": {
+    "size": 131200,
+    "sha256": "832793b9f79a9a8847747b13bee03cb685e5dc282a117f9357c5e7b3496a3913"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x11.dds": {
+    "size": 131200,
+    "sha256": "eab953b6da1f4b2070c524a0405edb6527b8990f438e01eb429c8af8d9a17b7d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x12.dds": {
+    "size": 131200,
+    "sha256": "7ba090a2aa8d408f9a7dba6e2ef85f0f4682782ecbd37d0527b4442659d22a20"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x2.dds": {
+    "size": 131200,
+    "sha256": "0469ee3cb0e9e53a5910d45803b7cd7a1e2e6a85255e5fcd329526baa6d54b6c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x3.dds": {
+    "size": 131200,
+    "sha256": "9c759adc027920eb09be3ca7502e303b9546b682419e2f5ee2311c041c0d2b1c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x4.dds": {
+    "size": 131200,
+    "sha256": "a8212e9a574a4eb4142a550a4554f4a920c3b28d5a4af7ac31df2dbcec59be39"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x5.dds": {
+    "size": 131200,
+    "sha256": "a1f835e0dd146f9a2b188a4c599ba033f5f9c3dd3d00d6a82f57b792d77320b0"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x6.dds": {
+    "size": 131200,
+    "sha256": "27f616be52fa8d3a4bdcce703e650664d598df296cfb6bc905a515664bf89d82"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x7.dds": {
+    "size": 131200,
+    "sha256": "47eeee171e5590fc0e5c34862d368348ec4c4c0cca4694e398a0bf4b22c1dab5"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x8.dds": {
+    "size": 131200,
+    "sha256": "e70bbf25984a05be8c8850933ceaecb2bc96270544808c9fd30418368052f776"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/12x9.dds": {
+    "size": 131200,
+    "sha256": "8166a80c77a5c441e404c5d9c75289a5c4a2beb11a919be7a44b7287f805423f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/13x10.dds": {
+    "size": 131200,
+    "sha256": "205cbe3933512de9dcc25fae2c9e47acb0635a043afa0e802589cf35cdced52e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/13x11.dds": {
+    "size": 131200,
+    "sha256": "c86de49b4bf22d891cc81e3193e6b09da5679376cc11a1a592f4180bc3ed6d35"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/13x3.dds": {
+    "size": 131200,
+    "sha256": "ff9cff0803bcec8e843696acd1171330a15ff4057e52b46c1197b5b1fa803c29"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/13x4.dds": {
+    "size": 131200,
+    "sha256": "ee0b1ce806b77abfd4d9cc1f0511e074c2456db475718a7129bd6bfe43fefb7f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/13x5.dds": {
+    "size": 131200,
+    "sha256": "96656a33140afa39e90b8bd392958576a111bf9b7a1235411364c962fc2a2df6"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/13x6.dds": {
+    "size": 131200,
+    "sha256": "bd3417b0f5f436d3731e43c4fcd408ac1365101029b0019f680afada48a5574d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/13x7.dds": {
+    "size": 131200,
+    "sha256": "f3b4ba1ced9c6f24c377370126a4b83b37ecd072f73436ae1000b2afe026f75a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/13x8.dds": {
+    "size": 131200,
+    "sha256": "7a3e6361ef36916a90d0e5bd989a0acdd773547133e207d940aafba8441156c4"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/13x9.dds": {
+    "size": 131200,
+    "sha256": "5485a1760c6bf1877d8e8288e64ae0940acf3bbcf776819f7ac8825886fdc1ba"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/14x10.dds": {
+    "size": 131200,
+    "sha256": "16d024445d513a33308de93a79d0d56dda242b55b78b2dae169a0453e5aaffbe"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/14x11.dds": {
+    "size": 131200,
+    "sha256": "f9ebeb75b2f120a1479f94ac33e0dc4ef52b460796c3250eeba27b122c40b172"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/14x3.dds": {
+    "size": 131200,
+    "sha256": "97c042350685b1e00821ac9a9dfc31e46d255c2f57704fa4823f9363b86d84d8"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/14x4.dds": {
+    "size": 131200,
+    "sha256": "5533c73ffcb149747949a2264a494e403337e8bb0d9ccfca299112bfa303bd59"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/14x5.dds": {
+    "size": 131200,
+    "sha256": "76e1cef9d717d1a9df045ad08a096568eede6b630c08a218fe16c8357a7da96f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/14x6.dds": {
+    "size": 131200,
+    "sha256": "03411df6609309a724c28c3588215c2729c1abf74dc5b013e7ddc310c5915011"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/14x7.dds": {
+    "size": 131200,
+    "sha256": "83b34243b46dc4032c25f2f4208d5a2bc7f9af7e9ff4f9bd25e3ba04d7d3e028"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/14x8.dds": {
+    "size": 131200,
+    "sha256": "5f4b414628bbdc1e8843e86623356b3c6a52e8bd35ec62c60749f5ebc0507297"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/14x9.dds": {
+    "size": 131200,
+    "sha256": "dcc29bf76e550f7946bfe2e742f8c841b9a44994a875f625104314fbfbfc8f91"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/15x10.dds": {
+    "size": 131200,
+    "sha256": "13cd522d1cac0329cff1ae183fb77fd0537ec373a3fe4032a06eca05a59cd16f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/15x11.dds": {
+    "size": 131200,
+    "sha256": "1d04632e046bb599fdc8c3d4734d6385c083c705ba2ce8d5493dc5f8ed95ab72"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/15x5.dds": {
+    "size": 131200,
+    "sha256": "d22e48d21a9d818bac2c19f38ed8edc0da35ebf90989e09f99de7d368dac8acb"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/15x6.dds": {
+    "size": 131200,
+    "sha256": "e6e342a5f12173b0ff279a2a9c4803cdde889cd6aafa46b3e9795ad5f72ecdd2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/15x7.dds": {
+    "size": 131200,
+    "sha256": "554bac468f821d21fabf08c91b923f0080a7af43ecf82237e6b4fca2c325413d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/15x8.dds": {
+    "size": 131200,
+    "sha256": "d546a741ccf58ceac501793057f9e6e94b7592c7609a65172eb54b63d775dc97"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/15x9.dds": {
+    "size": 131200,
+    "sha256": "ff5f8ad31f35fcc295950972da0c68dc72b3846201921288c60dbc9918b1587e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/2x10.dds": {
+    "size": 131200,
+    "sha256": "cbf0a31b15bf91dfb5d70585114909ac9c41765e31bb60c6d21bd2af80bbb29f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/2x11.dds": {
+    "size": 131200,
+    "sha256": "a3924354aa910ce8f1cd8dc95f275433e8f9714dacb09888866b648c359c7d1f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/2x7.dds": {
+    "size": 131200,
+    "sha256": "2cafab328db14caf4e5a95883ae190665f9b54e0c3cf6dab36eaa9ba76bcdd60"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/2x8.dds": {
+    "size": 131200,
+    "sha256": "2fb9ee73546154cdcbc0fa172c93aaaef2dc06820f1c7c080f3b5cc5398bd999"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/2x9.dds": {
+    "size": 131200,
+    "sha256": "315110f7cb9b89137b953e3d15a7538bb4db9400bd963b7d9690de0104acd960"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/3x10.dds": {
+    "size": 131200,
+    "sha256": "7487a65510f84bce145caeb05e4bf378bd77d4c69f949ccd1d26b13b67446600"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/3x11.dds": {
+    "size": 131200,
+    "sha256": "d560f490f146400b36a2887a3f309026591ce916f54f87a7587fc70b453702e3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/3x12.dds": {
+    "size": 131200,
+    "sha256": "b7a5c5a6d16861599e9a6e13326d54f983cbf5a8e9306e542dedc7985d124a61"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/3x5.dds": {
+    "size": 131200,
+    "sha256": "3fafc7f68aae51687902f822cf7f42166d7f890c4c9988fb8f4a47ce87dd2f31"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/3x6.dds": {
+    "size": 131200,
+    "sha256": "c8df31aee1880b9d3a00dde0f20916a9684fd19bafbc6f59b62297035c977c96"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/3x7.dds": {
+    "size": 131200,
+    "sha256": "e6849e650ad0ff2b06883f190e54e2252adf9f1870a94334e7c5683c5a4d742d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/3x8.dds": {
+    "size": 131200,
+    "sha256": "c6dc0a8f4aa0a1c301f3c2f8054da07f36eccbd2c8033d6be6d2ff9a3ad6da93"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/3x9.dds": {
+    "size": 131200,
+    "sha256": "c342f706fc949ee41994fc5ca8a37d6f016c06f37d9d1e7052f82546e7e8f343"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/4x10.dds": {
+    "size": 131200,
+    "sha256": "97e96031ea10852c52211636ca43bfd34fcc51beb14ac10206e2f6db04b7494e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/4x11.dds": {
+    "size": 131200,
+    "sha256": "c8d91d9764f291d102f50043ed2668cd79f05bed38ed158a6efdb4cd4b5aab21"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/4x12.dds": {
+    "size": 131200,
+    "sha256": "edf41b0317c7d3e0e8d255fdff15e7893e17d73b59f96db1a776427b23896746"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/4x4.dds": {
+    "size": 131200,
+    "sha256": "0bc1fdb388291fd6e0d8751127e0c7c05df6410acee6be6c85e7b4fa560fe68d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/4x5.dds": {
+    "size": 131200,
+    "sha256": "3b4150ea01c80876f2a66ecf182d0d5e3f29c7b3e817f4d6c33b6176181d2e89"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/4x6.dds": {
+    "size": 131200,
+    "sha256": "efa5d2472ce0ad5c94e7856284a05fc8297f9b379b2ccc937ddfd464b823b7d3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/4x7.dds": {
+    "size": 131200,
+    "sha256": "5e5c375d58c3478c265d4b944b4e0f9dc8d1c3f89cd2fd8772725533d56e1855"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/4x8.dds": {
+    "size": 131200,
+    "sha256": "ed9328485dad8f614c8f290a4443d09b2b90a36cf7c292ca7e7558f0c926ccb0"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/4x9.dds": {
+    "size": 131200,
+    "sha256": "16ce536a4fc69006b25cfb1b2b1a184576053f8cbd07bd57ef3dcf5ae43e27ba"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/5x10.dds": {
+    "size": 131200,
+    "sha256": "6b4dd8e16ad87a06242cb9f488529b53963c35f4b0b32a60e57c4636bbdd5087"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/5x11.dds": {
+    "size": 131200,
+    "sha256": "7efdd88e51e97f33888f741905b02b846797963e1871f5e6dcb6fbe0e64cdbb3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/5x12.dds": {
+    "size": 131200,
+    "sha256": "42f2f63ac90364d459d2eece129507c814bb22ca5623b7fecbee45f65b51e067"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/5x3.dds": {
+    "size": 131200,
+    "sha256": "54936d1808cc41f92a811ed0f1d2b7f3e2f9a1fdf86c7807afecadb87be55524"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/5x4.dds": {
+    "size": 131200,
+    "sha256": "8d7b598a5a7d3412ccede2801bf64e6a77ecc0d03c7912337d2161c2dc19c273"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/5x5.dds": {
+    "size": 131200,
+    "sha256": "47eb03c6c3cda84bba425bbbfb551ef81b4dff3152ea6e448c92184dec5eff28"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/5x6.dds": {
+    "size": 131200,
+    "sha256": "267271c8962253d20142454afb36d70e0274d35d300dd5e8905d8e19f5f8ca10"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/5x7.dds": {
+    "size": 131200,
+    "sha256": "a092ad9c22e2182b96cfe420e6dee310f7195e2def9e65eac87babdcd5fee5bd"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/5x8.dds": {
+    "size": 131200,
+    "sha256": "107e38187f1acc2005b7862072c5fb9b6d1d01b60f8ee7bf32ac6b70aee44980"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/5x9.dds": {
+    "size": 131200,
+    "sha256": "dc53f46892e8f3109e0cea9f8574508d8e399bf8a8b6309193db8457bce5b716"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/6x10.dds": {
+    "size": 131200,
+    "sha256": "0a10f8d5f944d7e4bba98c91ef5fcd4d5e6609a31afc7420eb8d64a4ab828ad4"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/6x11.dds": {
+    "size": 131200,
+    "sha256": "70e5f3610c83cd485810700320c89bf030435d9014d3f62085a4789acc676cc2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/6x12.dds": {
+    "size": 131200,
+    "sha256": "4508c02e1ef5db97cfc23090835881cbbff7ad8d372c2dde693d0967deb6cc11"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/6x3.dds": {
+    "size": 131200,
+    "sha256": "e453af6860a6a17f08d29f3fb32dd6074ff1bd1f57e6526431ea26442e111263"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/6x4.dds": {
+    "size": 131200,
+    "sha256": "c38564c70e4ef1ab8b4dae7ea9cfb54be0830449de3e8365a58f2f6fbf33413c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/6x5.dds": {
+    "size": 131200,
+    "sha256": "19c835c8e68b796a0948520beb8dec9d093f26e612befe9b6763781d624ce5df"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/6x6.dds": {
+    "size": 131200,
+    "sha256": "cf8d1a5cb0e57f2c5dd7e59d196c71254bac1ea7370a0df7d518f7e3cf85b76e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/6x7.dds": {
+    "size": 131200,
+    "sha256": "1ade3329f08461610aaf22fb5da0b1cd9e75e7bc5620074f5801e68f3a107504"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/6x8.dds": {
+    "size": 131200,
+    "sha256": "c4602722394dc43cdad8a974b97d8d1f4689d21132ff29a188d8db3d9ed94105"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/6x9.dds": {
+    "size": 131200,
+    "sha256": "8ea38a724898a011aae16be96b9c66b77ea95c9fb93da553ae9066923f66860f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x10.dds": {
+    "size": 131200,
+    "sha256": "c5496a94aa587fef1f4c58ae382a2daeaa7d8de4e2e15f1595d6735d0a7d2c25"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x11.dds": {
+    "size": 131200,
+    "sha256": "afdb50d0f53872dc99a7f27737e7cccf91b1e2f9d2a9a9c41c8af1b703b83972"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x12.dds": {
+    "size": 131200,
+    "sha256": "28c009273e8a49dc7265fa10407a603a6a51339e2d4413e80de19cc700514b86"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x2.dds": {
+    "size": 131200,
+    "sha256": "5c4191f4e22ca5c3e3889de35f5fd8bb061d4c952337233089873d32334256e1"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x3.dds": {
+    "size": 131200,
+    "sha256": "6e2b45e131378bc4f22f981694b90aff5c7e978b1d58143f1d8e5141ce601a8a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x4.dds": {
+    "size": 131200,
+    "sha256": "5517b7fbc4938aed739b031595920dbfe7055bf76e6cbdc0776a5b8270b2f956"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x5.dds": {
+    "size": 131200,
+    "sha256": "d40c10bc10471919a828bd30dcc192f53dc69ccedca6b0acf8f26979601742e0"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x6.dds": {
+    "size": 131200,
+    "sha256": "c5f92d40d224c3b066750d4126531d6c0efe14a41903ff03aafd1bb4b0cec240"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x7.dds": {
+    "size": 131200,
+    "sha256": "a783a6065f1291db435a017a8fbfbc40aab468992962377d0c93e928955dc43b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x8.dds": {
+    "size": 131200,
+    "sha256": "8b7a88e1a5dcd9aabecaa151dfa5efc550045c2af0db027319e6650a81894a7b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/7x9.dds": {
+    "size": 131200,
+    "sha256": "aa32280ed357e571e5b3b1b790133919e368950b8b98a88a54d4570d4560c329"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x10.dds": {
+    "size": 131200,
+    "sha256": "f16d0758bbb8c694919d88b137997c161d453dbde60f397433d273e6864a9cd7"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x11.dds": {
+    "size": 131200,
+    "sha256": "4a832ef2e4302557e774e6f41c87a990d29022ea596251fec42d05dd711f936f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x12.dds": {
+    "size": 131200,
+    "sha256": "756aebd5a791b4ae84beddfb64742f90d4d143953bec91f6db8b2a5f7839281d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x2.dds": {
+    "size": 131200,
+    "sha256": "99fff9d7af56c008b456260f790a1d903b7b068f90d17aacc77705730d383444"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x3.dds": {
+    "size": 131200,
+    "sha256": "36d10a55b25930f526cc4885f271e7bb74e2a7c9a2f30e7c845e190278e93980"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x4.dds": {
+    "size": 131200,
+    "sha256": "c8d2c78d6d6dfa21fcb0717c81e2069e875f74b507510ad0aa712903a788ae1d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x5.dds": {
+    "size": 131200,
+    "sha256": "71a6fc40bd4567334b1c6bd4cccce518d78317cb1d823d53d740a99a276c011e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x6.dds": {
+    "size": 131200,
+    "sha256": "06956e3d1aade9fc4f7caac3758143449952a2650db97d1545b8e33c94f74b5d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x7.dds": {
+    "size": 131200,
+    "sha256": "2e5706a2ff730c1706ca274315a287ff299c946e384052e248995f2811dbb284"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x8.dds": {
+    "size": 131200,
+    "sha256": "8423dc119617f50eaa0dbd7e51e424682b1032ef8d14517c859a31f21f20dc85"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/8x9.dds": {
+    "size": 131200,
+    "sha256": "1e7691fe98050ebe934c6ce760bbd39ec8bb205511ac6d58a6366f8450bc6bda"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x10.dds": {
+    "size": 131200,
+    "sha256": "fe3d11298ee98d6067bb2d8533a3fe21d9dbccd3bf08baa3da4562eeff1bd572"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x11.dds": {
+    "size": 131200,
+    "sha256": "0601d1c57b047bfb1b3c684dfd22f7160ae1c17ca301926d8ed25a72f0968b25"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x12.dds": {
+    "size": 131200,
+    "sha256": "d41594041b62f9680f4ebe5e1391768473295beea5c407ac272d8809fe1aa2e0"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x2.dds": {
+    "size": 131200,
+    "sha256": "4dc36642b355176316b77d0203a7aeaba9aa884ae8c693d4038c5c24f5b8d9b3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x3.dds": {
+    "size": 131200,
+    "sha256": "4ce085ad48aedb783b7cf30c1d0d9bd3559bbdfa9cb56525380b7a7966826d06"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x4.dds": {
+    "size": 131200,
+    "sha256": "9160b78e34ac5cb6f89a3d6e1889a001f4813396a3f626d12c0c88bdbc9efafc"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x5.dds": {
+    "size": 131200,
+    "sha256": "a03430da72a33c2d52ca4c60df2a688ee82c8b545319a191214714312795c1c5"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x6.dds": {
+    "size": 131200,
+    "sha256": "63656c254b3afdf5d2573110b287847d019fea4f5d43af77b4aba1e5aabd5239"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x7.dds": {
+    "size": 131200,
+    "sha256": "edee71e0022b196d516550e37b7a9388d0aeaea3afb6378da4a172582bda3ff7"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x8.dds": {
+    "size": 131200,
+    "sha256": "f8590ab26638d4049d99f28a4ea05708f8788268e817737017587ba3336206e2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/0/9x9.dds": {
+    "size": 131200,
+    "sha256": "7f2fec0788f0ffd6a1f742b7c5aafab766147fb3829c6ae21599aa7dec8001e2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/1x2.dds": {
+    "size": 131200,
+    "sha256": "65cd4f02c6f6589b8d3f5f1864fbcc2dab0472e8d093c34757137b39531fc268"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/1x3.dds": {
+    "size": 131200,
+    "sha256": "6904a9470a57e90d9023dd7acf2422d592b2a70c95b83bcdfe6b7d032e6bd4f7"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/1x4.dds": {
+    "size": 131200,
+    "sha256": "4a86451ad62b7774b025e6ee6ac88ca169610f38177980a4e2c0f70ad84b03ef"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/1x5.dds": {
+    "size": 131200,
+    "sha256": "f00267975d72cb7ba8c9587e2cc9797416ca9d225eabd39dca6bfab2ff461a74"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/1x6.dds": {
+    "size": 131200,
+    "sha256": "d1427a81cfcb5c3ede5bef444e1a2e2a2dfc569562c5bdcabff5f727d5355156"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/2x1.dds": {
+    "size": 131200,
+    "sha256": "3d556fd997affb9f138540e53712d5cb5d1e2186a89439c456f563ee9e51130b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/2x2.dds": {
+    "size": 131200,
+    "sha256": "92757aa40a87aae92d4caea0a6493d835452538146c96bcd3df742e462eac9da"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/2x3.dds": {
+    "size": 131200,
+    "sha256": "92f73de405e669a96932ecb516857fb955af0935d4063d47b19dad048b74d742"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/2x4.dds": {
+    "size": 131200,
+    "sha256": "5b3d562e7e5855fc66a3d923ed285770ab1484b969cdc5bccd559aedab4418ac"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/2x5.dds": {
+    "size": 131200,
+    "sha256": "905527756930a9f2388e6cae2d3c22618f1910432668e546e3a7e58ce13f0390"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/2x6.dds": {
+    "size": 131200,
+    "sha256": "411fa2214ad07da93bd04c0690b18d55efb85791959e1ddc44819f0ae9ab8c99"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/3x1.dds": {
+    "size": 131200,
+    "sha256": "6c3c4d2becd427a9da29fa3dcd4c60ec7717d5f14d73e3d0ffbe3506ae9e919d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/3x2.dds": {
+    "size": 131200,
+    "sha256": "200bff5dda0ce305edfefe1e187fcf6a083303e690859c46f4ca324803917b04"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/3x3.dds": {
+    "size": 131200,
+    "sha256": "a73528f040161219ec1d55598f9aff80370352ba47e2dd920054513b5c19fe64"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/3x4.dds": {
+    "size": 131200,
+    "sha256": "2557cd5c61bf79bc2e54f4d50b0f330a260097ee9d67841c1f5839c9678e9e9a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/3x5.dds": {
+    "size": 131200,
+    "sha256": "8d42a352ae33ca6a14dd3a2943d7e040dd1cc612261ce641c3ffd9c0181713a2"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/3x6.dds": {
+    "size": 131200,
+    "sha256": "f8aad8a007320bd534cdf302e6bafc94e7ec8195695aa45559769af20092c6df"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/4x1.dds": {
+    "size": 131200,
+    "sha256": "5cabc2cc1c42767c3ace350d9e468d4535b827d66c72967405bd12aaa69609aa"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/4x2.dds": {
+    "size": 131200,
+    "sha256": "15afcc343c5b25e0eccd96a28fe4cd05f9c6cd13e494343234944e2345e27f2c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/4x3.dds": {
+    "size": 131200,
+    "sha256": "956a29ea648c1939df8508ed5070635fe0915ddd9083f51218d504307611f31a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/4x4.dds": {
+    "size": 131200,
+    "sha256": "2b00e87ee03139a49cceb39df3ce94a3e73aab6170d6fab6d74e4e7cea0f5f5f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/4x5.dds": {
+    "size": 131200,
+    "sha256": "83b22eeff92a30386669d4b44127d0924118df4b4789d4246b723e391fad4aab"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/4x6.dds": {
+    "size": 131200,
+    "sha256": "34480c4c32fc52f16d5175b32ac9399ca4f3baba7f7e14cdcc4398223d9404cd"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/5x1.dds": {
+    "size": 131200,
+    "sha256": "7d0d3f6a9b47651605de32f0be8f1ed0ba13796bd94aa78cbdf13a009c4c3dca"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/5x2.dds": {
+    "size": 131200,
+    "sha256": "413c8b2d44892ff0f0574ec08b1350685e22f0e13ed10e7367bfe7b0a8032b41"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/5x3.dds": {
+    "size": 131200,
+    "sha256": "29a9c08d8113fc6b5df588040622339652b13124c6c80db101cfd8c6a131f42d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/5x4.dds": {
+    "size": 131200,
+    "sha256": "f22683bf257267313771a1f8ca42676a2b43d1d9e9100d9c21b17ee01145efe4"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/5x5.dds": {
+    "size": 131200,
+    "sha256": "ec51cf51eff3904b3a341ebcef29f944a9b07a1674c328180e7ae88bae09847e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/5x6.dds": {
+    "size": 131200,
+    "sha256": "734d403c638e0ff141fcc906773ac733859f322231e18aeaeed2bf1c34a179ae"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/6x1.dds": {
+    "size": 131200,
+    "sha256": "1d066c930dfabe431dfeafa06c8d943cad1912492ddd070ae7e0ea22437037e0"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/6x2.dds": {
+    "size": 131200,
+    "sha256": "625f2c591808f1ae8f61ca48c3bd2b85ca5aedddb58c82c21d94dfbfc82d5128"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/6x3.dds": {
+    "size": 131200,
+    "sha256": "8847656b3e1ff933a658e94169cce9a0fc91785ae8b59248a8cab5ab7fa18593"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/6x4.dds": {
+    "size": 131200,
+    "sha256": "28a1d0a85ff8108e26fddecb5b15cc7c448b56ea9f797dc6255f7728cf2bf4e8"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/6x5.dds": {
+    "size": 131200,
+    "sha256": "69e620719dde8b35d3cb1373cd564ff6da324e7cc3f08dadb267dc6ccaa9b8c5"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/6x6.dds": {
+    "size": 131200,
+    "sha256": "291ce1f9bd210c4c8609a49bb5f03171a1d55e4d0089735135bebd14acb11be4"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/7x1.dds": {
+    "size": 131200,
+    "sha256": "f2bc8018002bb76200b6bc3d60fddb4d083ff50baabeeadca9d65fde85a5959f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/7x2.dds": {
+    "size": 131200,
+    "sha256": "55df940decaa17046199337c7ceed882a24e7929daf0ebe2708892d46e250a37"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/7x3.dds": {
+    "size": 131200,
+    "sha256": "68e59f6591bc57c46602d9e714fed4a3edc09405a777a188b7292921d0dda06d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/7x4.dds": {
+    "size": 131200,
+    "sha256": "41a03d950463495e2a3c42091d54c90f834f39370d7fe1682d156d807f57679b"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/1/7x5.dds": {
+    "size": 131200,
+    "sha256": "335764031e80523cf0b4f7285b5e789ad7c39e33c04ff12ffa5b14df29528f36"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/0x1.dds": {
+    "size": 131200,
+    "sha256": "ec1d590868b7030ded9c4aae5502cfbbe6b188443c885ed974bbe1464fb445b6"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/0x2.dds": {
+    "size": 131200,
+    "sha256": "30cc027786366394f94776178fa699f0ce41ccae1c5748af29452392d43d650a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/0x3.dds": {
+    "size": 131200,
+    "sha256": "2073c89e1d70dd1be08990d724fb5c9a1ee8c6046118d7143d80855a77e2538f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/1x0.dds": {
+    "size": 131200,
+    "sha256": "539d013071f1264e67f1b9eec15c371990227e74c57fccfafb534adec68b5271"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/1x1.dds": {
+    "size": 131200,
+    "sha256": "a5e527d6f866791f04492b503b5ecb83ccd64c354dd70661de3d9d136045fa96"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/1x2.dds": {
+    "size": 131200,
+    "sha256": "9ac40ed8a27e8172e0b446de1e64a5997be0def4007846ea1e510887b9149209"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/1x3.dds": {
+    "size": 131200,
+    "sha256": "17a10c2a2e8b4d7eb611fd92f3446cdd4681a63a51ffaf4ab9e17e8b92dc0552"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/2x0.dds": {
+    "size": 131200,
+    "sha256": "9a3fc49a225cb4d46702163ed7248a69d326510dde8cea2ce0a7c02c0ef783ab"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/2x1.dds": {
+    "size": 131200,
+    "sha256": "17257c7879779c0bd8b52716a8bd8b09ca40778bcd97c60124ffe7a1df00c83e"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/2x2.dds": {
+    "size": 131200,
+    "sha256": "7692f9bb18970e7901115b3126605beaa5123196151eeccfb38c8aeba2654d62"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/2x3.dds": {
+    "size": 131200,
+    "sha256": "ca1a5aa19e5b4809890261f41967b23309cd7d0355aba50faabc834ed0c7742f"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/3x0.dds": {
+    "size": 131200,
+    "sha256": "f6a58b73f41ff8ab9c74dd0e57076a932be2001792edec1c825e473f83b8d01d"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/3x1.dds": {
+    "size": 131200,
+    "sha256": "3941ecf7cdf43d18d884bbb44c2fca62717976bc9fdfdba621625b47a3b31950"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/3x2.dds": {
+    "size": 131200,
+    "sha256": "b5bc764b22b0fc5b16e29ade0c7cbcc0562dd2f7b30abb3ffbb67ea8c3a59509"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/2/3x3.dds": {
+    "size": 131200,
+    "sha256": "5e86f6af799f8c1eb09c634bf60c59b87d35300ac0167ef04276daf39174bdec"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/3/0x0.dds": {
+    "size": 131200,
+    "sha256": "59fed81e750702364e0ab68434b5a5deb0a603afd065d016768c195f59758495"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/3/0x1.dds": {
+    "size": 131200,
+    "sha256": "e3dc561a10fda6b066e898f35882409e2514f10927e6923d86aee09e12640734"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/3/1x0.dds": {
+    "size": 131200,
+    "sha256": "7f2c008de3e9e27935bc2cc6476baa56bfd0d83e346528e00a1fad9a4417691a"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/3/1x1.dds": {
+    "size": 131200,
+    "sha256": "d0e75f54bf98f74b4526cb03c77b103e27bab0d0fd9aa859022cca3239541c89"
+   },
+   "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/tintmaps/4/0x0.dds": {
+    "size": 131200,
+    "sha256": "9ce18b23573444442d7dab8bf48152a00596217dcf920585ac04d0c2a48d094c"
+   },
+   "data/ore-traders/islands/ore_traders_latium/ore_traders_latium.a7m": {
+    "size": 1784509,
+    "sha256": "1cff921e229ce49599a7fc5a6b282ed4c1d5d93f0619cf20c627ec9b33a109b3"
+   },
+   "data/ore-traders/islands/ore_traders_latium/ore_traders_latium.a7me": {
+    "size": 786,
+    "sha256": "bacfbc3ecdc31853bc5cd48b7ef74961e011e2af1cfd2e1b735f25ef3cc29e84"
+   },
+   "data/ore-traders/islands/ore_traders_latium/ore_traders_latium.a7minfo": {
+    "size": 1304,
+    "sha256": "23d4ba1657879e171b5d0c1b00c13aecd315b28581259fbd23c03f017417969d"
+   }
+  }
+ },
+ "albion": {
+  "source": "data/base/provinces/celtic/islands/3rdparty/celtic_island_3rdparty_trader_01",
+  "source_a7m_archive": "zz_patchfiles_300.rda",
+  "source_a7m_sha256": "70eb6263d08052bb3b8227ea575d76ad9cba2f50f18cc4dd841a31698356ac4c",
+  "gamedata_sha256": "9998641e704fad2738e297afeac339136cece6261940cd9f894ee765ad919923",
+  "rd3d_sha256": "7c9ec137ef7bdfbf4520d56427876cef934397467bbf47b50f3cb09fa93ffcc3",
+  "changes": [
+   "a7minfo SourceMap data\\base\\provinces\\celtic\\islands\\3rdparty\\celtic_island_3rdparty_trader_01\\celtic_island_3rdparty_trader_01.a7me -> data\\ore-traders\\islands\\ore_traders_albion\\ore_traders_albion.a7me",
+   "area 0: OwnerProfile 27124 -> 2001004310 x167",
+   "area 1 GameObject: guid 37203 -> 2001004311",
+   "area 1 GameObject: guid 39478 -> 2001004312",
+   "area 1: OwnerProfile 27124 -> 2001004310 x18"
+  ],
+  "our_id_counts": {
+   "2001004310": 185,
+   "2001004311": 1,
+   "2001004312": 1
+  },
+  "files": {
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/activemapimage.png": {
+    "size": 149031,
+    "sha256": "c94df0e570ee35a1f6d641b96744453e134692429da2d05c208eb88febf073e2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/activemapimage_0.dds": {
+    "size": 196804,
+    "sha256": "0f1443ce3429e82267e72c049ed1e99390761407a84bd6742f9117cd5679bf78"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/gamemapimage.png": {
+    "size": 75688,
+    "sha256": "6ca4b98d36489fc695f1c8e4cb49566aa927c8a01e3fe10b0d9fa4b606842c65"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/gamemapimage_0.dds": {
+    "size": 267844,
+    "sha256": "7791f1dd9d3803896597ca5bd0c924d35a0e7739ebf7e22bdaaba9af67b2521f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/mapimage.png": {
+    "size": 187729,
+    "sha256": "abb3b423aea744cc2a8d516172eb36b7117b61df030da3563311ba9501effc8e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/mapimage_0.dds": {
+    "size": 349700,
+    "sha256": "ee739348ead53ccd2b7c2896b523583e29054899ee4c42c6af2c65b9403ff39b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/materialmaps/0/matalpha.dds": {
+    "size": 9437332,
+    "sha256": "178967b931fbb79bb1f541007ac9df949b7e270dcf702ae39ff1cfb0311b5042"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/materialmaps/0/matid.dds": {
+    "size": 2359444,
+    "sha256": "f95cbd42cedd4872042950af79d16dd1be32529935ae595132f32e9c1a2cb605"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/materialmaps/1/matalpha.dds": {
+    "size": 2359444,
+    "sha256": "d7c4b6ee560a10d7f4bf720f848b4c554f1ec1589ef62317674dbed931a986cd"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/materialmaps/1/matid.dds": {
+    "size": 589972,
+    "sha256": "759f567ff07e56df540af7f22e10cece222b167ce33695bd99b0415baed3c5e2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/materialmaps/2/matalpha.dds": {
+    "size": 589972,
+    "sha256": "76594459eb07295f34fc2538a01210f5bb82c94f09a6665248b33d5daae20136"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/materialmaps/2/matid.dds": {
+    "size": 147604,
+    "sha256": "db57ebb5f46ceab4365e5942a48a646c1814ce860c138e9ea20851c9293e1934"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/materialmaps/3/matalpha.dds": {
+    "size": 147604,
+    "sha256": "2707a07434b95246dc2144632984d8e87556dc106826cabce08bdc893041b1e9"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/materialmaps/3/matid.dds": {
+    "size": 37012,
+    "sha256": "39a32dddf61a542a3923e266fcb4a6ea29a234ce932c5b789e57607951e7e45f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/0x0.tmc": {
+    "size": 65736,
+    "sha256": "fa834bdd873cc0d5d4106752eb1ea0acfd49ad9624e3333ef2c2c51ee0f4936d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/0x1.tmc": {
+    "size": 65736,
+    "sha256": "6ebf165de69335463560581160b313446a4e4849b0dd58b6b53e5e474c082363"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/0x2.tmc": {
+    "size": 65736,
+    "sha256": "bb0095841b4a3cbba1210eee31a05492b0790b05e28a0b2adb53b47fff2924a3"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/0x3.tmc": {
+    "size": 65736,
+    "sha256": "42cc3893fee51223e17ca3c7d755445607b41ce1da69987724125beaeb73bb27"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/0x4.tmc": {
+    "size": 65736,
+    "sha256": "4047bf35587c03400a9f5d796aaaf4952df8fc7a082debd424e4a1f4122c70f6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/0x5.tmc": {
+    "size": 65736,
+    "sha256": "35ac57c390a351b9c51ae4ae78e8138bc2f2e7158710cd93b1614a7869f4db44"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/1x0.tmc": {
+    "size": 65736,
+    "sha256": "4e13b132869a98cbec78f93914c1663bcd9a6b4a5013a49d4fbb11bed2cb6cf7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/1x1.tmc": {
+    "size": 65736,
+    "sha256": "fcbb2d19bc337babe018daed82321ec99c01a46f717969ba3d14fb404a80eece"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/1x2.tmc": {
+    "size": 65736,
+    "sha256": "8a3ae590b53015a4688c05a8f4d19634ee72a73ae64dc7ce8fbcf2afde93baee"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/1x3.tmc": {
+    "size": 65736,
+    "sha256": "8aba2d20b8349b08512f62bf97d6db6da1c92396a53dd772e56130d557963e4e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/1x4.tmc": {
+    "size": 65736,
+    "sha256": "b525099232804d0c4b6ae95bee75f77468fd94a464d63712a4343fa2eb36c3c5"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/1x5.tmc": {
+    "size": 65736,
+    "sha256": "c229ef2317d2eac865157c886703ece66a51dab75bce4f372cb5cbf4fdedaaa3"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/2x0.tmc": {
+    "size": 65736,
+    "sha256": "73ba903d785d7f4477d32337bd814a258f485679341e7f490e1eb228efb98712"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/2x1.tmc": {
+    "size": 65736,
+    "sha256": "d8fcd86427403545691e2cae820be98f5cdf4f5dcf9553a846555435fa6d3c0a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/2x2.tmc": {
+    "size": 65736,
+    "sha256": "81383635c029fca5e6a83fd1eb049ac649f9def2a205e445cd9bd2b22ee8fadb"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/2x3.tmc": {
+    "size": 65736,
+    "sha256": "39ab3d27fad399c7555de213d07a2a292fbc7584631dd462325fa6ecc714bde0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/2x4.tmc": {
+    "size": 65736,
+    "sha256": "961d122e49faa3ceaea99e553c747a20d9ab59cdaccbb42c3c21fce78cea064b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/2x5.tmc": {
+    "size": 65736,
+    "sha256": "a29ebd32ce17545c572bbca0ad9f5c443bdb41668768d36c2e4e965673f54cdc"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/3x0.tmc": {
+    "size": 65736,
+    "sha256": "fec2aef506770e8e5be8d1379b55bbeff727331d58bdcb28728e3ccfe3b27ad0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/3x1.tmc": {
+    "size": 65736,
+    "sha256": "4fc8df7caac8b92bdb2cb42117180b22e4297a614b5215fa7836885749c7c284"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/3x2.tmc": {
+    "size": 65736,
+    "sha256": "a0bbc4c1b15c8c889be1cbae8eaa2dce4b0dbfc33dd92c93de8dfc96b4b18f5c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/3x3.tmc": {
+    "size": 65736,
+    "sha256": "c2e3a7d7ae610286f8c5764650bfca5532774c20248d2bdcd25d07df83857dda"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/3x4.tmc": {
+    "size": 65736,
+    "sha256": "63a9decca50fe742e645c1c2f72b40d5763bb4438af3f23257fff08b4eb62ecc"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/3x5.tmc": {
+    "size": 65736,
+    "sha256": "31e59723850350e1ec8f55efc7bc0c775c31ccb3d6c48c4fa64d29777c6ffeb4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/4x0.tmc": {
+    "size": 65736,
+    "sha256": "5f5a4232b626e42e06a731f8f67cd1f73d1d9d3ddfbb93489a9581d44caeae8b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/4x1.tmc": {
+    "size": 65736,
+    "sha256": "52f4716dd3b036fb881a7480edf68164c1ab084733329c1f1175402067d54d6e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/4x2.tmc": {
+    "size": 65736,
+    "sha256": "f265189eb597bcc9b0ae9b896c6a7483478a68faab7368fedee8da315a2e31b1"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/4x3.tmc": {
+    "size": 65736,
+    "sha256": "2100daefb3df6a8bbb5bf65647f48b8ec0eadbecc48b97fb2e880756b3a21378"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/4x4.tmc": {
+    "size": 65736,
+    "sha256": "864ab86c559169faf9f58b5dfd34d1bc8729e7b3ac19dbfabd0636d384a98934"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/4x5.tmc": {
+    "size": 65736,
+    "sha256": "cd0aa72c50e71d8a7f110edbc42e69996ed048782ec6fa9dbc30fcf0db10f55f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/5x0.tmc": {
+    "size": 65736,
+    "sha256": "be79918a8c27bd122d3ec9a0bc867625450dc1e4fba16fd889e480ad8c773693"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/5x1.tmc": {
+    "size": 65736,
+    "sha256": "9175a1b31057ff9194323b960963f00b074a582fd7f098bcda6d728326ae3b14"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/5x2.tmc": {
+    "size": 65736,
+    "sha256": "efd9645badc5481e352ae466c9b8d4fd19ebe75286c376b392cc2073c71a13d9"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/5x3.tmc": {
+    "size": 65736,
+    "sha256": "9ba72d2718a5521c33148e28bcb7fa4ce3bc1287fb90cf11a3a710c23fc65455"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/5x4.tmc": {
+    "size": 65736,
+    "sha256": "b8c3d8ef9d8471800e96bcc784ea99137d73211a5e4b06306ed21bb1b3924fab"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/0/5x5.tmc": {
+    "size": 65736,
+    "sha256": "016f6ec46fa29f6e3e8531ea51062739b6cffdd0b8a859c1e95bda25ee1babca"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/1/0x0.tmc": {
+    "size": 65736,
+    "sha256": "011106f9a10a5bed28bb9dd3f24b2c4ab3b2708876e956d8ec7b4b3c08d5e3c7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/1/0x1.tmc": {
+    "size": 65736,
+    "sha256": "7a1f8a81ef0c92d7a534d181d62a140aad2ff529df968fd48ebee8338e7f2348"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/1/0x2.tmc": {
+    "size": 65736,
+    "sha256": "7ae6bc59a42231363d4df650f4053afbf4c6eafdbc93c211f91c5e8b26567fb2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/1/1x0.tmc": {
+    "size": 65736,
+    "sha256": "27674de33ce0f9c51cca23ba474ac0b56b4467e2de1dd1e897f2df9ea1129bfc"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/1/1x1.tmc": {
+    "size": 65736,
+    "sha256": "bac521bd49fe58bab94f7cd2dd9dcfa3b3af06b2b4408da30e50e7ad4330acbd"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/1/1x2.tmc": {
+    "size": 65736,
+    "sha256": "3f037e1f69a0cf825d3ed2ff2f9a4b79beddee1ecad5dd98d90a285d241e75c5"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/1/2x0.tmc": {
+    "size": 65736,
+    "sha256": "1afa24108c67f43c5a5228206910a1d2bf6eeb4c06113778dfbc6a6da96d1d7d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/1/2x1.tmc": {
+    "size": 65736,
+    "sha256": "d7f3fc248e2f2575af1b047f7ecbe95ea9c43192cfdc9eaf6ab5260dae52c0d7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/1/2x2.tmc": {
+    "size": 65736,
+    "sha256": "c1e8fe0b20bc436b041605d52609606c2a26c4a25e1494bbfd170c16020bde99"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/2/0x0.tmc": {
+    "size": 1086032,
+    "sha256": "033a1670f5b69c62c46c26b5cc23b487153a6c543a79ff7c7ea282e580be9dfc"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/2/0x1.tmc": {
+    "size": 483856,
+    "sha256": "b0cd8919dbb8282de0e9e506076f9f5c134717ac8853b3151ad46733308abba9"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/2/1x0.tmc": {
+    "size": 636424,
+    "sha256": "df1ffe18909a6e42af4ba4b363337bf4a379ccdf84bc6072a3e3d919f457deba"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/2/1x1.tmc": {
+    "size": 353632,
+    "sha256": "2cf1bf9f107858877923131c572e3986e6c8ba53ba69aec77f50a613834449f5"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/3/0x0.tmc": {
+    "size": 1098800,
+    "sha256": "6681a382208a8244ae7aac67e102e31bbf678c9ca105f3df2a97f101d1286d44"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/4/0x0.tmc": {
+    "size": 697952,
+    "sha256": "6f7cb3e4d8c4c8cfd7e7a330df46fb2ba7c7bd0ce1ba2f52c3fa6d8e55a4768a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/5/0x0.tmc": {
+    "size": 550096,
+    "sha256": "ac3e1bbd2126bba5bf78ec6fdf85e1292c29d2e7da183fd2b0949e94c77979f2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/6/0x0.tmc": {
+    "size": 356608,
+    "sha256": "5265116ed5e64a7314f33831c1b3f80761bb96fa39e5924b23678c4c7c690b4f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/7/0x0.tmc": {
+    "size": 211128,
+    "sha256": "4d945aeb1714fb66347ebd8d451b82447841cf1dc965861317e22012f768fe0d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/meshes/8/0x0.tmc": {
+    "size": 158888,
+    "sha256": "42c57f05bf98e4f1d2d4d0a2f4929cbe6b47c888d4c39515405eabaa53ab8d8c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/0x0.ctt": {
+    "size": 24886,
+    "sha256": "5281f1ff94cc186b004b4ba8d3371a88d7e3825d56ab996d45f4eff2b959a4d1"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/0x1.ctt": {
+    "size": 25026,
+    "sha256": "643a5ef718680315b0210ea63aee30ba4aba49b87dc154afe0809664b8c1c272"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/0x11.ctt": {
+    "size": 23342,
+    "sha256": "6fe1f848c25deabaf30816a7ae81f409b9f0ba3a54c3b7514d271d180c84d866"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/0x2.ctt": {
+    "size": 17096,
+    "sha256": "e5f7583a26faedc1bf022cb0206ea09c0300b0b56b5e2f22f2ec64dc593497c6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/0x3.ctt": {
+    "size": 31806,
+    "sha256": "d66a79d01a443a8289733fb5afb6535dd2b4508a731eabba3dea247411f0010d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/0x4.ctt": {
+    "size": 33524,
+    "sha256": "2c44e59bd92a023a38d13d5e15c57b3b37ac4e0a3117942f3b823a2bc3463fb0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/0x5.ctt": {
+    "size": 12780,
+    "sha256": "ba985dbccfc34a0b53b986cdae8334a02e13034b822706eb07fabf5481347570"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x0.ctt": {
+    "size": 26195,
+    "sha256": "74781afa6f58a3eb04bbabd7210f711e11392db4110b39d6ad18caee4155d1df"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x1.ctt": {
+    "size": 21196,
+    "sha256": "681bf1697c95439ac25c2fcb94ae3b23bf7fc1ad8147f23a800477984ce4ce96"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x10.ctt": {
+    "size": 31703,
+    "sha256": "67508c77a6c0b30d925800c839ea79ca3fc92cb0de1e6543f3aaf299001ee796"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x11.ctt": {
+    "size": 22949,
+    "sha256": "682c44bba3e741ca3de3e41cdfb9ce86738771db595d9e7d0edaf89a99ebb536"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x3.ctt": {
+    "size": 22775,
+    "sha256": "f21afdaf2bc9500bb0d90d8a1cdee23182a4f74d87870cb5e23a4c89e4925cae"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x4.ctt": {
+    "size": 21764,
+    "sha256": "45497067ccd49ab87a11c34f561491cb03f65737744d2dfe068aa8ad9e3d163d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x5.ctt": {
+    "size": 29529,
+    "sha256": "600589d664093a5dfea9ef4e8f0cddce40f083a00db0a0a85249b1a1ec6173a6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x6.ctt": {
+    "size": 32782,
+    "sha256": "e7894d35692cc32bdef5173a744bf220b6ff01028c3763327843fde36ac53c41"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x7.ctt": {
+    "size": 37145,
+    "sha256": "695f44184b21484c8fcee347ad5ffb7f778c414a9ec3379e66889875ce3fb422"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x8.ctt": {
+    "size": 35530,
+    "sha256": "70f62bec3b77803ff5751d9ecca6a78a267425c4259fd5c5a8aea6e3e574b5a2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/10x9.ctt": {
+    "size": 25838,
+    "sha256": "343b33c74f2083e9c8381669789f8250c9177a5ba01fcb9c4c917bd0d6a99cc9"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x0.ctt": {
+    "size": 30681,
+    "sha256": "02c2d749d76e0abc2bbf20ca48a2bdd3608ca0938986185e2256443b705ae085"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x1.ctt": {
+    "size": 24463,
+    "sha256": "59ca8ff4878a7c76f74d2a91d076b9e8a4c3c1b00b8f2e78fcf272d366c0c45d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x10.ctt": {
+    "size": 23060,
+    "sha256": "90e09cc721bf805c749a8f3393643fd848dcd0558a607a70bbdcd93a9535a16c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x11.ctt": {
+    "size": 23924,
+    "sha256": "3f0df02443129096f64f24715983cdf723eee74dd76bbbbedad3ab6d6c59afc3"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x2.ctt": {
+    "size": 27148,
+    "sha256": "516ef3237005cfee984574b18c147d926c42086aaa017babd51922b6b11b1d96"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x3.ctt": {
+    "size": 27960,
+    "sha256": "a9117f2d1e4cdef574db826bbfc9f395bf19541aa8d1d6076aa83dbaa7742e42"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x4.ctt": {
+    "size": 20199,
+    "sha256": "de24a0d9e5ce0c95a5645fc11e533ef4b019029c2f3ba9dad58e622c27982b19"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x5.ctt": {
+    "size": 22781,
+    "sha256": "94926e81d357d4c8f648d3b1e9e9123db19de3863f8b70ca944c3e76bfec4498"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x6.ctt": {
+    "size": 21762,
+    "sha256": "a6050ac566ed22cf3524009bd905dea223e1c541a382fff43da075716381f8e6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x8.ctt": {
+    "size": 26322,
+    "sha256": "3f0bc9600639f36286b609ca22cdf1a3b361b38ed6ab29c01bdc3f38627cc701"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/11x9.ctt": {
+    "size": 26073,
+    "sha256": "7e56fda3d9bd57d61e4fdfd95c55069756528800bb2a53040e713cd8b43bca62"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/1x0.ctt": {
+    "size": 22834,
+    "sha256": "f50dcbd53fd01702f6d24c7ce87d775d67d4741ffa251c74a732815b16e92517"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/1x1.ctt": {
+    "size": 21704,
+    "sha256": "cee7dc0a0f6ebe7f241abc8c40fbdee33262dc55ef573e16cfaa7689dd3dfc8f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/1x2.ctt": {
+    "size": 20830,
+    "sha256": "4adb14a9a78ea3a7b795a74a3ad0a04b9eff264c0c04c626ad354978b540ae75"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/1x3.ctt": {
+    "size": 24668,
+    "sha256": "27f543a377a0f3e79478e240d44827d3ab3e0bd328c3be5b6abc517ddc943b95"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/1x4.ctt": {
+    "size": 37070,
+    "sha256": "422ea00cd5250d2b96ff53f153e46e71d56ee42e66e89ac78dd9ed5c8f22090e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/2x0.ctt": {
+    "size": 21659,
+    "sha256": "3de1e69174896c4b9f70af3defe547e942596a9f44655ed06235aef420cbf556"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/2x1.ctt": {
+    "size": 21775,
+    "sha256": "ceac713f70e069059ad48b4e56c66d016a557488725f96777315d621b4c133c6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/2x11.ctt": {
+    "size": 20554,
+    "sha256": "d749fb004fcd09d25b34f1609a7c6ddc6c8dda3fc940b395e59d4c79a3069b4b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/2x3.ctt": {
+    "size": 18575,
+    "sha256": "068bf2cafdfedf109cbcf45b8f7e14a0badd10619fe87f78b2ad9e438378d22b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/2x4.ctt": {
+    "size": 33428,
+    "sha256": "1d6cde01ebbcfd5a9f752750d1721fd7568ec64b620686192a6a8ce5e568ffe4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/2x5.ctt": {
+    "size": 14272,
+    "sha256": "b76238c2143bb519c2377efcb5a51943801785403dc50b6a3c7eb64a30b27e2b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/2x7.ctt": {
+    "size": 14359,
+    "sha256": "38fe415e6d60f21a3f3cdcd29fa427afd02d70e581b01b187c5b682b955e740c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/3x0.ctt": {
+    "size": 27079,
+    "sha256": "1d0d92723a16c68cee14830f0be2d8589d3c14a26e26a99ec14b0ae335ae787c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/3x1.ctt": {
+    "size": 24289,
+    "sha256": "77eefea3205a434b6bb7a512394566887a239d2dd4fd22c310135cb032b991e1"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/3x11.ctt": {
+    "size": 22828,
+    "sha256": "5bc140de61803bc44f569d3de087d7bc317fab5469a17a10465844ecd442f110"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/3x2.ctt": {
+    "size": 22362,
+    "sha256": "757b22891009711fed1fcb476060f83d4c067050844d5a9bbce335ca41f3b90b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/3x3.ctt": {
+    "size": 15272,
+    "sha256": "824e0915ecd4e0577292f791eb3242d37c53c4ae10a18bde196434ac3b5741e4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/3x4.ctt": {
+    "size": 27480,
+    "sha256": "a8ff89cb4ba91ebd8af50482a7b51a9c5c2adb1851fce15b76aa8d029d02aff6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/3x5.ctt": {
+    "size": 23398,
+    "sha256": "1e265094466ee45fe5367959da086c6c8c2ba418280807ed54a964d41d0b869a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/3x8.ctt": {
+    "size": 20319,
+    "sha256": "011e779eaaf45e9533858ab7b2f490a2f56c2539bdf5ca8054d2ac31fa7bf7c4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x0.ctt": {
+    "size": 18080,
+    "sha256": "7b59f669c99010085fb0134abf717ecae86412377c26908301c6d1b7d41dd14f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x1.ctt": {
+    "size": 22696,
+    "sha256": "0cd6f2a2758253c564393720a539e795c3d2a1f42ac5e85ebd26f62e93f6ba45"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x10.ctt": {
+    "size": 19241,
+    "sha256": "eb2ba40ac9b649c1fba10f9138380260a5e147dacb628d8fb6c29733ebbd4392"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x11.ctt": {
+    "size": 26511,
+    "sha256": "147a587c969927220d3efdcc8fc6c3942c17c16291ba0590f81852f749985a41"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x2.ctt": {
+    "size": 18644,
+    "sha256": "344969942bdf82b904814542e37845fea574317342d7ea7d7f53e3b9066e105c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x3.ctt": {
+    "size": 14738,
+    "sha256": "fa85e6a789c7582d18ee00e77255a6f041803b382e9df7f535110e3de27abd3a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x4.ctt": {
+    "size": 18613,
+    "sha256": "8ed52cda0eb49eb1be05593a1a3571cbfa39c9502de6143de247715083d15230"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x5.ctt": {
+    "size": 17240,
+    "sha256": "9ef2d9154bc7ae5b60819ee8dcc389b9156ee9815ef30019542818a03877482e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x6.ctt": {
+    "size": 16963,
+    "sha256": "ebf68ace47f00c0a6a8b079f958715bf4a429d051ce1ab706aac1bd95b70b4f2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x7.ctt": {
+    "size": 24594,
+    "sha256": "8ac00d0c6bff99083ae1aa4cc20c055e8bfab109f3309b4939c40f8745f1a3df"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/4x8.ctt": {
+    "size": 16689,
+    "sha256": "9e9d1d7ca8bcf76459de403822e09badeae9bbcff4effe23f74c1074a315844d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x0.ctt": {
+    "size": 21688,
+    "sha256": "1a057dd2a56a22d56e37f2c1a1f45ec9c3e9012132e78ec10c8fd0d58e20d9da"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x1.ctt": {
+    "size": 26747,
+    "sha256": "2095912015b8c63bce0a68601f2bf6ae50b49602f56161d312a24048adb0a4e5"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x10.ctt": {
+    "size": 20626,
+    "sha256": "1d167f24504d46b5b844b2c8946bbca101be2dd960cce71e513b1ccb62f0ec01"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x11.ctt": {
+    "size": 21818,
+    "sha256": "714f83f66bc63a92dc7db4cb37facc0bde944d100dc0b5d54a653aab9116b3dc"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x2.ctt": {
+    "size": 21351,
+    "sha256": "17051563f5a2f10ad463eaf93114073f28f340fb284dd3ec44c3f3847cab6d6c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x3.ctt": {
+    "size": 13960,
+    "sha256": "db8756d08e97a47190c4a6d3fe72bfc51e92221c32b6048e29694db416dc216e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x4.ctt": {
+    "size": 17920,
+    "sha256": "5b5495307fe9e764f8b1c425fb89b58988c080f92ffc8ddc65f80170214d8490"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x5.ctt": {
+    "size": 14018,
+    "sha256": "987a02c2f2593e674a773aeb2dbc32a933f03f4dc60b61ccdc265165f30bd4b2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x6.ctt": {
+    "size": 14463,
+    "sha256": "3f47bd687283f022e5297432b03a0859cbde7c15ea243586e84fecbd1a36b89b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x7.ctt": {
+    "size": 11872,
+    "sha256": "7ee2ef140e2acfd555ab13532fd00d7abaf116858ba6506b60536fd502e74bd4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/5x9.ctt": {
+    "size": 11945,
+    "sha256": "92b86276bf76e154a29031aea42eecce5a50c4cfab8b899873b617ba20f218b6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/6x0.ctt": {
+    "size": 21342,
+    "sha256": "62ae6ba8c4c6a86bf4c57a811f17819ba9c97e2155fd882825ebab2acd4d8fb9"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/6x1.ctt": {
+    "size": 23468,
+    "sha256": "d99229f27db34a5f91df8119635ba744c25bb23ba1e842d732fe65b8d783d796"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/6x10.ctt": {
+    "size": 17652,
+    "sha256": "78e3d98bbd013f71a40683fb90e2d8dd772161282ed05cafb5da15d72c666d57"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/6x11.ctt": {
+    "size": 22575,
+    "sha256": "9f3b3e16e755305a1e545857e83b95b2dd88c53a15b1caa374e665b7febb202c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/6x2.ctt": {
+    "size": 22179,
+    "sha256": "7729414d64c797c7a0592a63dc05c496e8c1591cf47100369673c1f8120be2da"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/6x3.ctt": {
+    "size": 22848,
+    "sha256": "7341418174c67d48b29e6e598a59ceaae55de72529a786483c0a4c44c2e3b7fe"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/6x4.ctt": {
+    "size": 18977,
+    "sha256": "44249ff832f3f40183851f1e3692027eca9b15cfaf449ef1ed3252290fdda4b7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/6x5.ctt": {
+    "size": 11000,
+    "sha256": "25582b3fb219b6fdc19055b322905123334a13421d0f3a5bd6951afae4c5ab9f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/6x7.ctt": {
+    "size": 18067,
+    "sha256": "a3fa2a4f083e527122f94871b60c5d80577b5bbfdccb7d92dc2439e3256121fb"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/6x9.ctt": {
+    "size": 11808,
+    "sha256": "b95a77c90a70b4ab1218d7eafeef8d6defaee73c388c734462de402ebe420b0a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/7x0.ctt": {
+    "size": 26687,
+    "sha256": "815be769df9ffd1e7f1330876d9bb07e1f93d5de79af1211ec29402f5008e7ab"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/7x10.ctt": {
+    "size": 21228,
+    "sha256": "afaddeb000f3a77d1e98f508ce9b696becce65f113392d5f2e8b6bfc23905119"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/7x2.ctt": {
+    "size": 25940,
+    "sha256": "791c98c71499e802773ed0cdbbb5a6750f083257da64d14eedad75dcc9e41aa9"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/7x3.ctt": {
+    "size": 36868,
+    "sha256": "95b30f82859ac26e09be0959300da1bff9b6fcfb56316af30b4ed1a577328bc7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/7x4.ctt": {
+    "size": 34083,
+    "sha256": "777406060ecf070ab5de633fc2d8e4a02ac83342f90329cfdb90d6fb611ee74c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/7x5.ctt": {
+    "size": 29171,
+    "sha256": "1a818c97b0645542445efcb6a83b4fbe0c67e544c51d805009fb103664a40273"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/7x6.ctt": {
+    "size": 8894,
+    "sha256": "310828c5661fc232a7d9f2b5c88d37e2eb50dcee182cb271e023407bc84575f1"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/7x7.ctt": {
+    "size": 22903,
+    "sha256": "4aae05c6b699d9a475c82cebda20d4ba25e2a5a3c26e4e269ea79011599a74a4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/7x8.ctt": {
+    "size": 17839,
+    "sha256": "c8b112f7036343467de2cefd8b4f7202628826e40247577c299820001342a9d2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x0.ctt": {
+    "size": 23555,
+    "sha256": "55517c55d6e66962fd82c7e01dfbe00352668628e787399d81b716471f050e72"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x1.ctt": {
+    "size": 21546,
+    "sha256": "b39f0c7e6ec352e6f0a43fa9e30fa2f29ee0c6b93b2f519917c0c67dac8d7982"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x10.ctt": {
+    "size": 22425,
+    "sha256": "c36b6aa22beda91511e2e251d0f1a73bdeb80f96e4fc61c2eed216c4a572a203"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x2.ctt": {
+    "size": 25844,
+    "sha256": "7f6d59de9a9b70b1933325d8cdcadfb595ec84bf3f0afb100583c7af69979829"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x3.ctt": {
+    "size": 29061,
+    "sha256": "6155048ba6ffbebe4d8d4cbe4e47961f0d6c1ef9ab87f61cd9adba204492f919"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x4.ctt": {
+    "size": 44739,
+    "sha256": "c4d20b9bac010a07393ef93c75c38f366035c79e62ed6fc26bf144ad2ea08e0b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x5.ctt": {
+    "size": 27498,
+    "sha256": "e0161f4799246de069967afe8db80cc82d5c171c27cd12c2db7bc7b2417874fd"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x6.ctt": {
+    "size": 40268,
+    "sha256": "49aa5073fb99625fe236bfec57ea53c075585b42b929bd5f475af3b6da078314"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x7.ctt": {
+    "size": 20509,
+    "sha256": "18230e875c82bf399cad5b068771425254ae38122727d83bfe9bd0be26169829"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x8.ctt": {
+    "size": 28707,
+    "sha256": "8f7e021ab17c9725a27d4b90eca4384d985cd2ba86b234c719fa7cc15d700048"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/8x9.ctt": {
+    "size": 45350,
+    "sha256": "44339cb5d693910a5d56d15664ce931218547228680deca0fd2e43e0d7501626"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x0.ctt": {
+    "size": 24200,
+    "sha256": "754b016846c9e8d21293d59a2b3622af43122cdf0795e8785a753382bf841106"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x1.ctt": {
+    "size": 21041,
+    "sha256": "2c79cfcea402932af522111072cf454e741c3dcf5e42029882645adb957f9d9a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x10.ctt": {
+    "size": 41760,
+    "sha256": "7c034009a77e9f954dd24fc7c4df18ad784338803fc3f147d97b690418ab39bf"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x2.ctt": {
+    "size": 22943,
+    "sha256": "66409084c77e19bbf86f4c9aaa9273b60fa37111adbc8160cab0e94841fb094c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x3.ctt": {
+    "size": 18573,
+    "sha256": "f13768fb41911da9098d452217cdcbc916b3c121d4c9f4ff454fa4ddf324653a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x4.ctt": {
+    "size": 25582,
+    "sha256": "81fb5b86f5922a58d20ed01cc3fe4e75006ed95cfe3ac6671de9e3cb1507cbbd"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x5.ctt": {
+    "size": 46125,
+    "sha256": "958324516416430aa406ee63d4264fa56dea5a7315abfe0800cce6e4ad58a0af"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x6.ctt": {
+    "size": 35994,
+    "sha256": "216929f9afa09d157ad0b70c75cfd9d01b4710bdab62852420c7a1941e8d1edd"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x7.ctt": {
+    "size": 31477,
+    "sha256": "3ce2ce838ced56c8114a37361630b9eb28a0dc49afc3243aca3d69ef669b72e4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x8.ctt": {
+    "size": 16368,
+    "sha256": "21be706143b3f452740c053f536dc50ebb0c37572ec946d2b0c5c56438979725"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/0/9x9.ctt": {
+    "size": 36596,
+    "sha256": "b41314b183addf44e74e3a85de606d87690df755e217c4c8fe45247fd18f8d45"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/0x0.ctt": {
+    "size": 66691,
+    "sha256": "900058b8091da7c312e870b0477942908e03f7c13ed1d0a56372fa7fd7f1aa36"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/0x1.ctt": {
+    "size": 55729,
+    "sha256": "948d04a8d14f2d60d4beceab965966c42baafdd8f41035b1cc4658bdea5a2b99"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/0x2.ctt": {
+    "size": 52678,
+    "sha256": "d8315b3d3da2cda4bdf074ff80f05e4f1f975057d6be49d14f805b6cc79f01de"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/0x3.ctt": {
+    "size": 15436,
+    "sha256": "fe221653164bdb2f1263e11cca98d721d8d0cc74b729e5ea74a9a22f49c90c93"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/0x4.ctt": {
+    "size": 15187,
+    "sha256": "d03be5b8f9730c5e56ccd0d0f57c07b981eb979af638ac6592193e6d0688d659"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/0x5.ctt": {
+    "size": 42895,
+    "sha256": "d3454c35cb8b3338780a0b2b36bef226fb57ee8b8a3035d7202246c2bfece884"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/1x0.ctt": {
+    "size": 63677,
+    "sha256": "5e10fa11dab88f92e41f799340530a36b97be403d304d5febb1573e4b0799769"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/1x1.ctt": {
+    "size": 45185,
+    "sha256": "c4e15da667da2336353934c6ba3e9a1d9f4157905e5b30817a89b0fe759fa926"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/1x2.ctt": {
+    "size": 50381,
+    "sha256": "ac8d1ab13a18f28247983bb577cf4ff48e2805ddccd61634603b5e0cceb1d96f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/1x3.ctt": {
+    "size": 26729,
+    "sha256": "590ed68f8c98a1a34bba79fdcc38b8964928031fc0882cf9f86e561392c7bf53"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/1x4.ctt": {
+    "size": 24953,
+    "sha256": "5b7d42f14a405cb93f271a3d988a2b425c066dbaf8dd5eaf5bf5def37ff942e6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/1x5.ctt": {
+    "size": 46467,
+    "sha256": "759f1345047141b08e7f6a81bfce793036692195f4a7e19badc7f300652e5eb6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/2x0.ctt": {
+    "size": 58807,
+    "sha256": "303834925e7e19beebdd39e05334870c45ac0fec8c8c72ddebf74c4404983e1a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/2x1.ctt": {
+    "size": 40869,
+    "sha256": "43d104d3a3008eecb1c0a1bc5763a0ccb723cedfd3c3bea980f8df9e902c0cb7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/2x2.ctt": {
+    "size": 37115,
+    "sha256": "e36c0adbbf792df8b7b64a68a21d3d91357a4c90bf45a75dbfa8db4968238206"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/2x3.ctt": {
+    "size": 32623,
+    "sha256": "2d3b00e8b4ed3c9c91bf2c2ba12e90222368409bd6919bbcec0c46dc44a288e0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/2x4.ctt": {
+    "size": 21592,
+    "sha256": "06c3434bbf6fe32b5093d85df4834a5cd9d0baa58dbf8bb0f2a6321c024c50df"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/2x5.ctt": {
+    "size": 60104,
+    "sha256": "fd5c8fe4132e4e1770efbbfceccee363b7e3209119358bd101b96770f316a29d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/3x0.ctt": {
+    "size": 64034,
+    "sha256": "5bdea28f2fde945a7ac091061d86f06df1f005b7d4b7c20ff5253c66d121e058"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/3x1.ctt": {
+    "size": 72418,
+    "sha256": "2301a8315dc97b77883d44d4fb1356aeb0834756a04975361e9aa4cc6db6137d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/3x2.ctt": {
+    "size": 57495,
+    "sha256": "efa511586172406ef44bf58c6623c237f3b9623f1564f368b9cef2fbc31be238"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/3x3.ctt": {
+    "size": 31159,
+    "sha256": "03ff9467fa57d02181f766c6738b338a976f7de3af71bed9a8379fa185b197a8"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/3x4.ctt": {
+    "size": 24550,
+    "sha256": "bfa8b5eaee5f82781a5dce489cd6a70a32a9e547d2bff381178fd754fe6eba0e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/3x5.ctt": {
+    "size": 52252,
+    "sha256": "2f3f4ccaec114f8ebad6925ecb49fd737b70fb1cadebb7d3075f8a1fa116750d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/4x0.ctt": {
+    "size": 60475,
+    "sha256": "6b6d8d1b56f1334b91cc6b560fb89f764dd8b39140f69f13a7ad7f4fb5ec7e99"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/4x1.ctt": {
+    "size": 66323,
+    "sha256": "d1af1b5e1cbfe905d49ece8917c2a914230595279041c294cd6900fc03938978"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/4x2.ctt": {
+    "size": 97046,
+    "sha256": "db6992fc525a055d1197d31161232e265d8926726e3575fae01f33c289ce386c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/4x3.ctt": {
+    "size": 74542,
+    "sha256": "3472406f92b449a338990dd8622f7d4f70ffcc609cd727bad573910562150d85"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/4x4.ctt": {
+    "size": 67268,
+    "sha256": "0f3c57e06961b4b5f0bd62ca7607eb60445bbb7c761369a7685545563234133b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/4x5.ctt": {
+    "size": 63112,
+    "sha256": "fe8275d785efef251c3ed2e71ac181107a6a68b18b0e9e3e113f27292a364f75"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/5x0.ctt": {
+    "size": 68240,
+    "sha256": "1ab8fa50a087b7e63d9d3a49c067ccea7eb7a45f8e12c68cbf1957eec9a1f11d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/5x1.ctt": {
+    "size": 61190,
+    "sha256": "6b8f35917304460dbade2d8c530611ef38a9b7e539132d87670f1de5ae7efea4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/5x2.ctt": {
+    "size": 65426,
+    "sha256": "fa4bf407bb1573e0838eff5ce9d408b2311666339169e7f005c543079f7f577c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/5x3.ctt": {
+    "size": 74357,
+    "sha256": "53b57d6d35c2de8fb0deec3d567ee7e5ece4e539e0544c4fe7739a921315973a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/5x4.ctt": {
+    "size": 77527,
+    "sha256": "5e5c7c004be06239b8d954e4adbbfa4b4a366566a496442f0d84e0225da5a855"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/1/5x5.ctt": {
+    "size": 68076,
+    "sha256": "cd24b54f9846e138c73e797292a8e80d7f3b02278286baad76f549cadf120e60"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/2/0x0.ctt": {
+    "size": 127500,
+    "sha256": "b3d760f4c3213fc900bfc8f187b13a7eab344780f7695616eefd1e9fcdf96fd6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/2/0x1.ctt": {
+    "size": 71260,
+    "sha256": "dda46dc4978af3682f47c317295bde0ecc4b17cfc8971d99a23b11249dae95e7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/2/0x2.ctt": {
+    "size": 74274,
+    "sha256": "ddfa689832a549b033882a64a9f23d7b25bd1e8de1526e7d5152b3f46f5258b3"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/2/1x0.ctt": {
+    "size": 130930,
+    "sha256": "c7454465a4a19c7a8d0b96477638f280b44bf9f2cfbf066a46d50e26518357be"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/2/1x1.ctt": {
+    "size": 84381,
+    "sha256": "8780483843757b3b83908358112b4ac8ffddfdfc0713d4c321054e044bbec219"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/2/1x2.ctt": {
+    "size": 88330,
+    "sha256": "d9b2ae77e5c02995a32f303774f455ae1570b10426f6a163b64453df0fd6d596"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/2/2x0.ctt": {
+    "size": 142340,
+    "sha256": "1ba4c450230c457a3d93191093762c5806911c47f2ab46a718c74a255449f453"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/2/2x1.ctt": {
+    "size": 159903,
+    "sha256": "59437b2345c9e07c87c3e28fb51dec54cce19fac81cc2ded0e4ab804bf3f10c7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/2/2x2.ctt": {
+    "size": 143062,
+    "sha256": "80fe8ad8414e98dd5fb4c3e704d0dc769dce01cdbd440c4cd0e6f044c09f0595"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/3/0x0.ctt": {
+    "size": 164896,
+    "sha256": "ef672cdd25677f94d4313926a8b18e0f88423363bb7f9986339cbf0207c28b10"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/3/0x1.ctt": {
+    "size": 72580,
+    "sha256": "c8d0d61ce61fe138e8e3da125240bf8692b8b14f20919f5c852f09378e612370"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/3/1x0.ctt": {
+    "size": 122237,
+    "sha256": "45c2fc814035a8bf62ceacb48dc61b52dda5f3270364a6826b3157a30e917b6f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/3/1x1.ctt": {
+    "size": 63666,
+    "sha256": "1dc0cf97571cd409655fa6d2508b1c0679c58a40d8d4ef4df5fda109c17b2633"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/normalmaps/4/0x0.ctt": {
+    "size": 137084,
+    "sha256": "3b67c497766971958f5b36234d018adce1187c0dff5cd5a6d95ad4eb2c0b5c2e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/provincemapimage.png": {
+    "size": 53085,
+    "sha256": "88184894a3eadc764fb799738b0f8ec92437a51de8eeb88b83b09b44efee8447"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/provincemapimage_0.dds": {
+    "size": 267844,
+    "sha256": "e10d18e270367b69d8704ddd3cf3fd941a558e569468adce157f013641e93bdc"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x0.dds": {
+    "size": 131200,
+    "sha256": "ef120cb4b2761274a9017ad3c7ba5ab96f4b23f0d979bbc3d18441fb0ae8e8e6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x1.dds": {
+    "size": 131200,
+    "sha256": "faaf3640aeb49caa4caf34452a1645ede374371a66276913b4f3eeb677efe7ca"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x10.dds": {
+    "size": 131200,
+    "sha256": "26ff2695ba0983ddf8b1b4adffcbd10a13798146f647573abfe8d07ec36a1123"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x11.dds": {
+    "size": 131200,
+    "sha256": "f9cc57e676bf752f07cac117e48576caae1ff4be26f7f2f70a098f643c450c5c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x2.dds": {
+    "size": 131200,
+    "sha256": "2b8ec9a3dedc8cd5995de3be92ad9400d8982acf1347cefb0e181b5edb827f6b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x3.dds": {
+    "size": 131200,
+    "sha256": "0677d640b8b1b8d3433aacecd9f47324e0f46eaf25cc70c58c6997d3c6184f42"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x4.dds": {
+    "size": 131200,
+    "sha256": "8b16c90261bf5fa747c1c77e9634ec60f1f3c8461853c38e9cf8ebce3c56c150"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x5.dds": {
+    "size": 131200,
+    "sha256": "1f20c4e0551fe4ca62a3a8ceb40be658b2ab002fd82bd5d8aab80da9193b7d75"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x6.dds": {
+    "size": 131200,
+    "sha256": "acc0daec0a057b9ac5828005e2c22312a2489cd781b07e2e4a97d9b58f371339"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x7.dds": {
+    "size": 131200,
+    "sha256": "438dcffde30513f587f294c65ffd11309686a44d77f259f1cac12b9d4324fa97"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x8.dds": {
+    "size": 131200,
+    "sha256": "41d5c5600def6f3605be959d981d5dacb7608216adf36d3da1f0973849fbb89f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/0x9.dds": {
+    "size": 131200,
+    "sha256": "e8a322d6241d7f2312339cfe0ef7e408d9785e6e902302179f5ce75a39973c3b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x0.dds": {
+    "size": 131200,
+    "sha256": "a3d948e9e38490735d6496006f4968a136e2a218093840e932c358f9861c6abd"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x1.dds": {
+    "size": 131200,
+    "sha256": "cbb9602d15c1d9f242315564ea34d378a8fe21ee197d088df8c34870c17734e3"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x10.dds": {
+    "size": 131200,
+    "sha256": "cb152a383c70e803b6a0ef94e8526c2a884388b91f7b18b52f56dcb92300ae33"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x11.dds": {
+    "size": 131200,
+    "sha256": "67262e889817fb4f8fc59ee11810832c1fb774cc01c3f7b393e27e974f71e735"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x2.dds": {
+    "size": 131200,
+    "sha256": "b8303e19ddbcc165a91938ca3f286658601873d262a0348a98b213f3612acb18"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x3.dds": {
+    "size": 131200,
+    "sha256": "0da96fb77ffc1cf5f367a2211699cadee3ce76baa491aae3680b6c7d7835774f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x4.dds": {
+    "size": 131200,
+    "sha256": "bd5b0166050ef157e5987fb3f5bffb418ee667983adc814cbd4e2f6256e716d9"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x5.dds": {
+    "size": 131200,
+    "sha256": "0e5b270b0685eef5728f2d45714c754bb8220f32620e6184825667d02aa3e56e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x6.dds": {
+    "size": 131200,
+    "sha256": "b5f7e355307bee62d4eb35fa2edabe1ca98f533666e8cb454fd49e6bcf87d4d5"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x7.dds": {
+    "size": 131200,
+    "sha256": "8d8e762915cf8f5e6398d7d46beb744e5a7931c70af71cc33a6f101a35cf369e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x8.dds": {
+    "size": 131200,
+    "sha256": "5e88dc8353afe9f4dece93ce795914474d3860be7cce34805f37cc54a3d9c2bb"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/10x9.dds": {
+    "size": 131200,
+    "sha256": "ac401174c55f8176001a11e36a02153e7cf453d9af02fb6347695b3348bc07b4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x0.dds": {
+    "size": 131200,
+    "sha256": "33637f53c52d1c1949c6f5540f0609aecf5b3032034d34558b4dd2db49bd9c98"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x1.dds": {
+    "size": 131200,
+    "sha256": "ea96318f22689b83e187bbcce062d49efcecf10db9e213235518da4fa9475d6b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x10.dds": {
+    "size": 131200,
+    "sha256": "4c292d26f3191c7a1b2733d734934404843681974a1f9c95eb38f9903d4958bc"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x11.dds": {
+    "size": 131200,
+    "sha256": "a6ad863a380db5ba28ade3c336ed983b7db472f54090376d46e6102a9add4374"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x2.dds": {
+    "size": 131200,
+    "sha256": "6fe7799a46535c635fee876b3b459b475efc331009570920ba4a429786fa476a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x3.dds": {
+    "size": 131200,
+    "sha256": "d641ce8f8551698b2c5c921f5aa2fa03d9c343a3960ec9dc87512523a4fbd2d0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x4.dds": {
+    "size": 131200,
+    "sha256": "24018626e3173d68387e35d782e553139d8533da147c4eb033837e67ba6566ba"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x5.dds": {
+    "size": 131200,
+    "sha256": "4721cf957a4c87e581f30755c6ad46ef2d154cd4dd08517e776ac9400683d189"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x6.dds": {
+    "size": 131200,
+    "sha256": "a09a6ddcfe8d787e530a28b73c551f5a0acf1f99760f2327648918c8a831f59e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x7.dds": {
+    "size": 131200,
+    "sha256": "c78a5ff3a0eec33fee890ad595e77f0b970abdc484852259466ed85a2898dd3b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x8.dds": {
+    "size": 131200,
+    "sha256": "eed715bdb3c3bbfbd7df68be0b10d19a5f580b8d2cecd1cfd521a6eb3ce1bb2e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/11x9.dds": {
+    "size": 131200,
+    "sha256": "a981ea7d04076cfdec99d18b98a97a23da20512c6cc38db7237bc158f99a6f09"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x0.dds": {
+    "size": 131200,
+    "sha256": "298ef343d74cafaa34ba72789eb33d84c78a65092449872072c1a51ed33cf6e3"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x1.dds": {
+    "size": 131200,
+    "sha256": "1a3f87972873c57688c9e2db06aba02d743b8aaaa39ed5eb6f953357e3ec81c9"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x10.dds": {
+    "size": 131200,
+    "sha256": "ef8640015e500299fe4364ea55b1266b68613f6ea6c09f735f5b8cb0ad5f3360"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x11.dds": {
+    "size": 131200,
+    "sha256": "23e315b094dec17e9f76a6c67001b3bddf455eabed64257890568789f8631f98"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x2.dds": {
+    "size": 131200,
+    "sha256": "5de01a82f26a09c9afa9e56140c4fbf54b8f9d5cfa4f708400beef17b0e09913"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x3.dds": {
+    "size": 131200,
+    "sha256": "be602782d245e3aa1483fdcf8b3dedc7584ae08f5ea852b26b86d6f4ce8a64f7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x4.dds": {
+    "size": 131200,
+    "sha256": "c44720bd09cfa03a527fdc8fdbc21beaf07bd65ed2fa208af236135b7260eff6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x5.dds": {
+    "size": 131200,
+    "sha256": "8645aebb4e0afd9a0e8ca5b3a2856966b3ab28a9e7f0c1e0b681288328b01c1a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x6.dds": {
+    "size": 131200,
+    "sha256": "cf6c025309fdee6c1f66e5201ea5da88dc32691f79fc7613c517d8d6d681862c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x7.dds": {
+    "size": 131200,
+    "sha256": "065a5547916596e59ae916164fbb081170d53c4e0a6357a943a634641533855a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x8.dds": {
+    "size": 131200,
+    "sha256": "393cc95a5d5c2bfd670fc9ba4a131c31d36d26bd2b8920f75644ac82107a5cf3"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/1x9.dds": {
+    "size": 131200,
+    "sha256": "aef2b18b8c5003ef9b8b6033fea02f2f292e62b6e9493b8ffdf883d7f06bdce0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x0.dds": {
+    "size": 131200,
+    "sha256": "1837834cf220c4f43ddc1f8a3c646bfd91774f6d81ac42ba09877f590889fe1b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x1.dds": {
+    "size": 131200,
+    "sha256": "5a83b8a13852dfb25afc611a3fd6502fbc95526f5fa68df080f3a3ae3e4ef019"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x10.dds": {
+    "size": 131200,
+    "sha256": "bca3d2fd1bd837e28b9b7f136b7036f611a56dc8a2ca0edf7efa9261a943bcef"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x11.dds": {
+    "size": 131200,
+    "sha256": "6a698fdce159e6fbad731adc06c54423d94e9bf55b202e8abde82979f74c0af5"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x2.dds": {
+    "size": 131200,
+    "sha256": "bacaab8de95b5df65a9cc5f7423c19a324e339b84d0069476fd54604f39d9d47"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x3.dds": {
+    "size": 131200,
+    "sha256": "05707bcda0fef8ef855ce3e3605822ed6407861a71f2913b266e26d90dc2ac96"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x4.dds": {
+    "size": 131200,
+    "sha256": "42255c49e25fa23d2f934057e6bcd623d22ce5c1652bc190e66f97fbed7b167a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x5.dds": {
+    "size": 131200,
+    "sha256": "dc7b8aad8e67a98bb5eb9f55c8a328abd62a1c7091203ceaba1aec20a3ed6e00"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x6.dds": {
+    "size": 131200,
+    "sha256": "3b13a857c4caf53d3f0b4fc2c1f4d121a0cab1cab822d5b8d369e3aaac21405b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x7.dds": {
+    "size": 131200,
+    "sha256": "dcda6ce2e6985abc933efa5e6670aad19b2f84a61f1ee352c40322a3bd90a7f0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x8.dds": {
+    "size": 131200,
+    "sha256": "6fa338e3ec5c85f572971a17da65256e3f101ceef34d64170a92cd027fdba499"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/2x9.dds": {
+    "size": 131200,
+    "sha256": "473420d74997ab68daed34a60736a99507ff82259c829c310e48b3565f7b499e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x0.dds": {
+    "size": 131200,
+    "sha256": "8ae09a7edbc58c932540b58f2a359bacd2e89aaf4ecf6535e528f7b69cda71e8"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x1.dds": {
+    "size": 131200,
+    "sha256": "e318ab2ae5b55c54c528180e8c76d30421d898b892e19884e97e8db51aa6b64a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x10.dds": {
+    "size": 131200,
+    "sha256": "fc45cf3427bce0866d817898e504f79b3896e788fd85623192e947aab66c84b2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x11.dds": {
+    "size": 131200,
+    "sha256": "044eccbb30d80ffcfbf6f75b31e308e20f44c39502430ffb65acc0ad3582f85d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x2.dds": {
+    "size": 131200,
+    "sha256": "67b0a491ffe6df77ebbe60aef11fbfc43cdf37457e659721f99a18d5bb733d1c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x3.dds": {
+    "size": 131200,
+    "sha256": "265b9950b30e883ff353f2dbac07c4ee0a4b9825c87559f25e0b6867511bba37"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x4.dds": {
+    "size": 131200,
+    "sha256": "54fe4fc74733e9781c9ddc20ffda5d8b7938e2df62fff35865608958b167bb61"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x5.dds": {
+    "size": 131200,
+    "sha256": "386cf2d6953b86e5181a80b858a6f56a583675f0e844afd64e9d59478ee18f86"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x6.dds": {
+    "size": 131200,
+    "sha256": "d692002b656fa5926975aca2c93fdf3c5777b56c22195e2a6831a5d937086968"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x7.dds": {
+    "size": 131200,
+    "sha256": "164737f67d307ad53494941d137a1f7a868d365e8cba5d3604aa227d6c97f7e2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x8.dds": {
+    "size": 131200,
+    "sha256": "a3cebc56c62e239ddd37343a1f6a67ce326a93f1cf02d39273cb2ae27e6422bd"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/3x9.dds": {
+    "size": 131200,
+    "sha256": "431dc14ecbb238a8d0776d65f695ade5adac5e3d06e44ea6749337fafc7c0e9c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x0.dds": {
+    "size": 131200,
+    "sha256": "d5661c4cb72733a409650df5ee07f7da911db84cde2f322f2a47fde121d8c711"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x1.dds": {
+    "size": 131200,
+    "sha256": "c04e75c1ba44fa0d6ed21f443537d777f35c705cdf82a5601b6e44e44ffaf19b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x10.dds": {
+    "size": 131200,
+    "sha256": "f7f4dc979e058a0c12418ed7e3c9e79e373d083fab14ab118d43bd30f4e61918"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x11.dds": {
+    "size": 131200,
+    "sha256": "477775eeb7927ca3ff293413e3eef75780e7303a6b9aeb4114dbf3d616a7efae"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x2.dds": {
+    "size": 131200,
+    "sha256": "1b37c9096d7b2f0b7ab28e4589f37a70cc0bf3c490cc887ac4612bdbca087a64"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x3.dds": {
+    "size": 131200,
+    "sha256": "532edb115e140fe025e08ca51fbd5ac93bbb37d8c1870b8210791a1dd2ce59c0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x4.dds": {
+    "size": 131200,
+    "sha256": "b6c4ae9cbd62bf81f6931bee25b896ba3ca1216bdf6d59b364dc5812e29e7620"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x5.dds": {
+    "size": 131200,
+    "sha256": "817af45aaff60948d96ade216cf8a40ad72d30e35058a3ded08dccb1214e8405"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x6.dds": {
+    "size": 131200,
+    "sha256": "bdb5e64624e4b51969b183c692e7e7bb90ffc5579e70629ebb299b21418464ba"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x7.dds": {
+    "size": 131200,
+    "sha256": "3687ba25b10588d3ce2bf92cea600d6a5d497b72c210f5600db92876861b081f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x8.dds": {
+    "size": 131200,
+    "sha256": "cd868a4ce935e626144649ee7051a680e0068d657867caf947382f8a6a72ab1d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/4x9.dds": {
+    "size": 131200,
+    "sha256": "46ecc9e84b6af67c87fe13bafbe90ecf00b5ed6079f5e0f01de2b8a064cdd9e3"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x0.dds": {
+    "size": 131200,
+    "sha256": "ad0ec83fdaaaeac062158beaead8b48141fd8311dc39f5a3322d47fb2a8ba606"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x1.dds": {
+    "size": 131200,
+    "sha256": "ad95892ebe9767e3ca38a64c25ca8abaa9707dd43d0566434c3a5c86c27c1d49"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x10.dds": {
+    "size": 131200,
+    "sha256": "192d83924c4f4d941f2f1d7acc0f316df6b96ecaa3628ebd37a9068964b80de4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x11.dds": {
+    "size": 131200,
+    "sha256": "c6f773e2c0cb84d5759c3baa2d2907f7e6c4ad50b820ba0f32b77e69e90ac220"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x2.dds": {
+    "size": 131200,
+    "sha256": "0d154db792d365c3b557bf3f5a54a891807d2ab2c580cb3e5c2fcf31656cf0ba"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x3.dds": {
+    "size": 131200,
+    "sha256": "85717599b1915e93a4bd863b8a83afcaa4f633569fa981be572a00937f6af903"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x4.dds": {
+    "size": 131200,
+    "sha256": "dd957c61e9440bf2a8020bb71b9c6e160a7e9dad3b96c6f3b1bf3a0b816a7f32"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x5.dds": {
+    "size": 131200,
+    "sha256": "578c6f46a7fb313360e4f49fc570d888e7db40b161d113a5a190740d275dc512"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x6.dds": {
+    "size": 131200,
+    "sha256": "3065b67823478ef0426f89a42a186aedab05e304b96c7d316946937453d15822"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x7.dds": {
+    "size": 131200,
+    "sha256": "d637a3830d77bb28cfb00aeecd54051d63e3abbf9e5a2a60b16f31b2d55e6d48"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x8.dds": {
+    "size": 131200,
+    "sha256": "aecd6f7cd6796b29a68b4c637991572c4242826bbe1f25c0988c722956fb20f4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/5x9.dds": {
+    "size": 131200,
+    "sha256": "d45e7588911a2bb9fd1449a7b30f949c903152da51a7f072afaf1e85b0c38ce7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x0.dds": {
+    "size": 131200,
+    "sha256": "194f928d21364d8454e4b79727060acc8cc5b89dbd88fc05a402e8b3b6e5ba07"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x1.dds": {
+    "size": 131200,
+    "sha256": "675544b73d4d028f6112e627031b0d7fb8b9a62f86880bcd347d076c78f2b514"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x10.dds": {
+    "size": 131200,
+    "sha256": "514f7d254d1bb119989dcab78f90f2f57e487e8b944fee06eddef8591fff441d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x11.dds": {
+    "size": 131200,
+    "sha256": "afb4b6e1f657a90903770c604a1ed8a98b3e422f6368428ee2895107868cef7d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x2.dds": {
+    "size": 131200,
+    "sha256": "8d5d063cda14136eeda57f9e2c4883ebe268a6329b0c7605c4cd5a54117f808b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x3.dds": {
+    "size": 131200,
+    "sha256": "cac507c7de2b5b1d1f76320a13ccc6bcb4f4f7bcf8e45bdafeb699d223fb7266"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x4.dds": {
+    "size": 131200,
+    "sha256": "0d562e5bafb8bd6ddce49421f48a4ddbe9c5566f358a0d206bf608890bb31d98"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x5.dds": {
+    "size": 131200,
+    "sha256": "1541b8e33c8a88484791bfb755aa5dc0871bf9c35b3c4a624cca9501f1795edd"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x6.dds": {
+    "size": 131200,
+    "sha256": "8000e1c049a30233392e5d9371cf2b10f25c80ba2b8b662d0e941466b60ebc2a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x7.dds": {
+    "size": 131200,
+    "sha256": "c6d5b5ed32c175bb4777c6b1fb6b60289b96de1d560d6ef74f2cce150da8614b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x8.dds": {
+    "size": 131200,
+    "sha256": "1e2a9968006ae0a5c502b6a0ea1523314c1a4860fdbb77c2f66cb08152f7fa18"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/6x9.dds": {
+    "size": 131200,
+    "sha256": "4bc444d6c053b489d74de950f348b98bdaeee3529ff521e2faf9e656026b95df"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x0.dds": {
+    "size": 131200,
+    "sha256": "a2c5d61e690b80e3092fff94fded1604a9187d2591fd8a06599f816128f0eb8d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x1.dds": {
+    "size": 131200,
+    "sha256": "a695b96cadabf5570befd80a47f64d01ad69ebd6f82ff4a0f13fbefefb2da7fa"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x10.dds": {
+    "size": 131200,
+    "sha256": "306d75346fc9ba81f5f0e7aeb5b29491c31d2e2b09d05e591662ccdeb38156d1"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x11.dds": {
+    "size": 131200,
+    "sha256": "c5e32297e3fb5e75e318963a9538e83cc157fb776269b81ce55ccb6efa5be737"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x2.dds": {
+    "size": 131200,
+    "sha256": "e7815886a28f5cdb155f39bdd4e55cd10543e93f9b95a40a23fa509c269f0c21"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x3.dds": {
+    "size": 131200,
+    "sha256": "d3ad8b9b0d1bf06cbfd7d4a5da422ae6ae5caccc5d7b5a5cbf1b314ae71ab606"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x4.dds": {
+    "size": 131200,
+    "sha256": "53ec167e12a5bf9fa7c488cd35b8c9ef4a09f72090a53b8bb0590f88dfdc9d02"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x5.dds": {
+    "size": 131200,
+    "sha256": "4f4e4782b73bd33429dfb93b1ef8e18a5f4cd3f5f748a849f4416cf049bbe42a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x6.dds": {
+    "size": 131200,
+    "sha256": "960beb9974e0838a028726a4aa8c6b3300049d459e8009b356be9686ac9efce2"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x7.dds": {
+    "size": 131200,
+    "sha256": "5459ba77df24919440dac1c0be2d445d7dcd673ba53a96bca13cd17d3c3dead0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x8.dds": {
+    "size": 131200,
+    "sha256": "46ab1b72d6c1211df9c52d28179ee8f24af89f850dc631439eae8d68393f1bb8"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/7x9.dds": {
+    "size": 131200,
+    "sha256": "83a4d19e7bc15a4e93be2805341146f6bd7649c973dc06d9e4892356138acaa9"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x0.dds": {
+    "size": 131200,
+    "sha256": "120d459c8f6620c054ad6ba83602d0c320023b9ba50a61f7da1d1e040fe1b6e7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x1.dds": {
+    "size": 131200,
+    "sha256": "45e6113a6c8886489433a4252c04b2f1abfb83ef70a94f62f176396de29c2d81"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x10.dds": {
+    "size": 131200,
+    "sha256": "5b0e988d02ca637a3d5555e7b4e4b2ad9645b31e029491b9de5b591ac18a33f0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x11.dds": {
+    "size": 131200,
+    "sha256": "ac3d3cfb0b5ec53acf967dbd1f99ff37d7c00fce061fe2b29f9f7e20a7907de5"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x2.dds": {
+    "size": 131200,
+    "sha256": "8d798de6c4df2a4fd315f3c13711dbc27f282fb893d28687dba7cc9d684f3eb0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x3.dds": {
+    "size": 131200,
+    "sha256": "7e5d75c66c129d39ab8e1f9d7890bc1ada1682ddf75c3c9840ce7f3aed8f1628"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x4.dds": {
+    "size": 131200,
+    "sha256": "3c2160e2978cfb94e0037557764f584c78596cab326b9721fe879523128595d5"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x5.dds": {
+    "size": 131200,
+    "sha256": "53b38b981fe7ae508d7a1cd0dc8a0b67464ee050ea5b34b2eed6720e95a9063a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x6.dds": {
+    "size": 131200,
+    "sha256": "fe6a146c33493038c5ab9d8d023fd347f56e395acc1105e1c0f99ae869142805"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x7.dds": {
+    "size": 131200,
+    "sha256": "8100c935f869f34ad7bd16b53455b1396ec50f1ad952372dd766bb7f24abe5d4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x8.dds": {
+    "size": 131200,
+    "sha256": "f779049bdc5b1752a8ae0db5d9dc97b956b6bfd6a83f3207b0e4fe5396736ad7"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/8x9.dds": {
+    "size": 131200,
+    "sha256": "248b5270ef39ef033dc03dcdf424db7c96af8bc8bde3b3b933c40041a5fcb396"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x0.dds": {
+    "size": 131200,
+    "sha256": "d07cd2ece40c1f3e84040444a17d634e7bf852be6545c36363e18dfc7c988408"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x1.dds": {
+    "size": 131200,
+    "sha256": "171181fabae806f371be9aa80dd3c12b260f0350aec6c0ec3287625e355a6e01"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x10.dds": {
+    "size": 131200,
+    "sha256": "035a561bd52efece3510a5ef42e2a2fe60475e2e00347f4f619d302afa24ac1f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x11.dds": {
+    "size": 131200,
+    "sha256": "cfe215e6cad5b701ad80a9e85b8da7b8a5bae8a33f7e6b441de9b980ea5dd023"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x2.dds": {
+    "size": 131200,
+    "sha256": "add60bf7c71035aa0ea248ed75f165a811e6f4047faef1f0a2888da1400ccd8f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x3.dds": {
+    "size": 131200,
+    "sha256": "7b72bc559f2268d811b2c06da356bc74f56c313ae8fd40de569216b841e86f91"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x4.dds": {
+    "size": 131200,
+    "sha256": "acdb0014c1818ce3ca9c8f98f0aeec1dd5e4e796643d5f49f38d9e3d92ca4a13"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x5.dds": {
+    "size": 131200,
+    "sha256": "2dafaf45ee1ff380b756f0b789ff834314c91b47d0a7c015d964eb2f63b53337"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x6.dds": {
+    "size": 131200,
+    "sha256": "e6bf1eeccd087afd5eb474b1c3c85fabdc5b9a63facfe2949b9b94817c794a70"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x7.dds": {
+    "size": 131200,
+    "sha256": "667e1b24d01dee921eb47847baaf84858bbc12eded562263cf6c64136816c256"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x8.dds": {
+    "size": 131200,
+    "sha256": "8a35801fe5e8ee97b80d76b04b221d1146d9b20101ecc1a041cba3e7be6e23c6"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/0/9x9.dds": {
+    "size": 131200,
+    "sha256": "2888d5d6b8b4c83a21dc20cc299315ce5bb51a2676b73ddcfd6e65f20bb3813b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/0x0.dds": {
+    "size": 131200,
+    "sha256": "d90ecfd13f949ac5d86e51b3b0a66b630b4b726734f8722c41589db9b1ff2a8e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/0x1.dds": {
+    "size": 131200,
+    "sha256": "5f0cecacb293094aa356b4eced8c12999f02036a375f2507d196be8826d24416"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/0x2.dds": {
+    "size": 131200,
+    "sha256": "f49a3fdb0334ec9d172cd364fd0bf4bcee000c8bb36960ee49b745d9d690c390"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/0x3.dds": {
+    "size": 131200,
+    "sha256": "78e3d8b69cefb27be582899f72d615e8cdb835b373f3b932cb3f059e9e445a11"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/0x4.dds": {
+    "size": 131200,
+    "sha256": "e2d509f682ce3c112eecbd58e8c9a8d5288ca8222b6478f42715fe3c05836dea"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/0x5.dds": {
+    "size": 131200,
+    "sha256": "e8f62a5aa265b610e1f0d91e78fa306b05ab589acae949976f47cdfca6f42cdc"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/1x0.dds": {
+    "size": 131200,
+    "sha256": "2c5c2cbd79ad01ce167a68ce8317d72ee187691933bc61830e70042e30a5133e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/1x1.dds": {
+    "size": 131200,
+    "sha256": "bedf8fc129e105b5fd690f8b59d2053cdfa427a73aae5b3595aa10d6367af768"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/1x2.dds": {
+    "size": 131200,
+    "sha256": "6e920aa2955a4468d39221b39d9f77862c30c6f80893be81e7b75ec30048c0d1"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/1x3.dds": {
+    "size": 131200,
+    "sha256": "e62be856813a05d2190d3c9ef1e9afcb0baf35b15ecfbe7cd9a2137b95469450"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/1x4.dds": {
+    "size": 131200,
+    "sha256": "27c4ce5add397f3e6c2f87febc4f601bfbea878a941ea2ea8a9953022ebe2530"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/1x5.dds": {
+    "size": 131200,
+    "sha256": "7d5eaee710c997ae223300c2ef741236fbc703438eba39483607a4c5c679865a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/2x0.dds": {
+    "size": 131200,
+    "sha256": "b486fb86cba11f18e303ffb3a2550bbf23446f48fdad082aa5a001b0764b11d8"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/2x1.dds": {
+    "size": 131200,
+    "sha256": "991ec504d293604aa5626f6de0050513609f314e0099d34105f52e5d033ebc06"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/2x2.dds": {
+    "size": 131200,
+    "sha256": "20922e063a2c246ed8324e2086be92291ba49c66e5ce55795641680f587ab669"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/2x3.dds": {
+    "size": 131200,
+    "sha256": "980be0119a4f91caff6e2ce16c23dc66a1aaab80640580614c4ccbda2900e24a"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/2x4.dds": {
+    "size": 131200,
+    "sha256": "e0056ef27bb61309c65b3531ea6eb0532c984307312cfadbd7533ffbb761fd3f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/2x5.dds": {
+    "size": 131200,
+    "sha256": "fb032a093bda931de3cbca3cb97d8c5be5aecf48c1bb4056a1bb331a0bbdb64c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/3x0.dds": {
+    "size": 131200,
+    "sha256": "1f836c53f9bb51433f0a170e5f7e02d6329e0e6ca1bab589f49eb9e1f482bea0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/3x1.dds": {
+    "size": 131200,
+    "sha256": "6f6fecad60593be4eacbe3962477c1d8f90e3eb145ad85fd985a1b509662441b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/3x2.dds": {
+    "size": 131200,
+    "sha256": "c99dabcd7bc200dcf4972aae8ac24c7468dfe36e8d8c6350343aa82679550401"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/3x3.dds": {
+    "size": 131200,
+    "sha256": "3f3f776efb6f194f44af0cd78681d5ed700e35b14126d2f010c28fbd2691ebcb"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/3x4.dds": {
+    "size": 131200,
+    "sha256": "6cfbf733db5ea91f8c30d73af17155677affaad2abbcf67772137efee1fd802e"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/3x5.dds": {
+    "size": 131200,
+    "sha256": "157fc0b118293fc362ad74e5ea300a58273cb9fb4733e18dbff4175c22a7a783"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/4x0.dds": {
+    "size": 131200,
+    "sha256": "e95c583054ce1d6065e2fc924a249cb7d9f443bb0e7fc6c53ee215ab7b0ff497"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/4x1.dds": {
+    "size": 131200,
+    "sha256": "2b96bbf1e3817faacd96d97659c5a45efd847259e90acc65058510715ddbfd88"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/4x2.dds": {
+    "size": 131200,
+    "sha256": "dcc803823b3342b26527243155c1f4c0bd76c1716b98b31a4c9877df0a0a03ab"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/4x3.dds": {
+    "size": 131200,
+    "sha256": "a05d68a590eef387870354ea38946b4867fcfb36ba18bee587629d8423429d18"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/4x4.dds": {
+    "size": 131200,
+    "sha256": "bcc3d7bf740bf8f8178ad4aefd110a2c144ae0e62e5570ed2521052f2f0414e8"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/4x5.dds": {
+    "size": 131200,
+    "sha256": "3d0f5b658eb9887c7a7f78ee03a3fdd039ddd5c616565c58f54d4582dc94f7d1"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/5x0.dds": {
+    "size": 131200,
+    "sha256": "2527d13b643895296e3f0be37eabe38fd43254792ce315341389f2db3e51a258"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/5x1.dds": {
+    "size": 131200,
+    "sha256": "a092f29b67d8f9f4122a37b04f35b8f291ef48e9eb7905e8400f6a4e5cdc798c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/5x2.dds": {
+    "size": 131200,
+    "sha256": "9a29f3562de8e9265e558516ad941d73780e0ebecf7c9dd5ec099482b5940b89"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/5x3.dds": {
+    "size": 131200,
+    "sha256": "3d72cd12c3d3238bd694dd3d34507625257bee6ce9c9001e84f397e28f693e7f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/5x4.dds": {
+    "size": 131200,
+    "sha256": "6e6d1b279a952abda7327cbbdfffa6e8b20ed5e31349709ceac7997e7820e9d4"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/1/5x5.dds": {
+    "size": 131200,
+    "sha256": "17286d1f5fe297d98bbf9615bae2d9a777f9f013ca10fe37589ef44de515fa9f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/2/0x0.dds": {
+    "size": 131200,
+    "sha256": "4efc6323d1d4088639e6e28d911724e317195ad3be76401ca8e4b28f2049969b"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/2/0x1.dds": {
+    "size": 131200,
+    "sha256": "5e91a9185e92fa37edb9a30826bdf090c3f2c0c82000de6d667a78a82b4dadad"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/2/0x2.dds": {
+    "size": 131200,
+    "sha256": "52becb2c04ec5ed7f5189c1170d28485906e991730cf38f5455836e116a1de06"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/2/1x0.dds": {
+    "size": 131200,
+    "sha256": "2e3317cb98536fe673457aec4c6cd891e6258859739b0879376c86063db8832f"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/2/1x1.dds": {
+    "size": 131200,
+    "sha256": "ba5e4db564318942a6199b46bd2ab11dfcafddabd9c304f3dfde080aa65c2108"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/2/1x2.dds": {
+    "size": 131200,
+    "sha256": "fbcfa09e4b85a1dcda870a7435edfc4126c0bdb15244c712addc48af462afc17"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/2/2x0.dds": {
+    "size": 131200,
+    "sha256": "65ff5e97f23f67e0d058c45f65d12e5499b80c6df6edbca8902c3001a8dd5968"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/2/2x1.dds": {
+    "size": 131200,
+    "sha256": "c8522d99533cdcb9c9d8e7d65b587f26a8f99ce038a585de2218dac9bd1e6c23"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/2/2x2.dds": {
+    "size": 131200,
+    "sha256": "076524adbd44f3eaebb3892cc697b1936a2d7915bd8cffa3ef25adc4aad7f71c"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/3/0x0.dds": {
+    "size": 131200,
+    "sha256": "7aec4683f1e61fbc36efb819d4ad279027a6a10356ad48ee9e36363f83c60428"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/3/0x1.dds": {
+    "size": 131200,
+    "sha256": "e8e68be0dfd05a3c320cc552d68f9fb64994a4c8b0a2cc130b0d04b5e2bbc773"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/3/1x0.dds": {
+    "size": 131200,
+    "sha256": "c360430f9359edb087266b19927b9a0ccbce90abad52eac57e6506cbb38f0f49"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/3/1x1.dds": {
+    "size": 131200,
+    "sha256": "c097b2b3e9564efcc9872328983e25b749c86b317513c5b05ae6c618e7249e4d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/tintmaps/4/0x0.dds": {
+    "size": 131200,
+    "sha256": "931ea8f49cfbfb0c93f4923f96dda3b5422b886883be5da6d819e75bfff632f0"
+   },
+   "data/ore-traders/islands/ore_traders_albion/ore_traders_albion.a7m": {
+    "size": 979693,
+    "sha256": "262aaf826f5574ded18777f736f81c57ac063decd7134ca6dee1049ad744019d"
+   },
+   "data/ore-traders/islands/ore_traders_albion/ore_traders_albion.a7me": {
+    "size": 575,
+    "sha256": "39497161376aacc944d65d718c2f0b4d76e9a20a0b51d1e4e5181a458561bb04"
+   },
+   "data/ore-traders/islands/ore_traders_albion/ore_traders_albion.a7minfo": {
+    "size": 1272,
+    "sha256": "117623cf03bc463f3ac6144e8742105e2ba3b86afddd230345778afb8c557903"
+   }
+  }
+ }
+}
