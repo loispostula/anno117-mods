@@ -135,6 +135,7 @@ tools/package.py        reproducible ZIP builder
 reference/verified.md   sources and evidence for every GUID and assumption
 media/modio-logo.png    mod.io listing image, 1920×1080 (not in the ZIP)
 media/modio-chains.png  mod.io gallery image: production chains
+media/modio-description.html  mod.io description (paste with the editor's source code button)
 ```
 
 ## Licensing
