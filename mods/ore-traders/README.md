@@ -51,6 +51,14 @@ Any mod that replaces the same map template files (`data/base/provinces/{roman,c
 - [ ] Map variety: try several templates (Default, Donut, Rift, Corners, Chain; easy/medium/hard); each new game should get all three traders and the pirate.
 - [ ] With Aristarchus also enabled, `mod-loader.log` reports the incompatibility.
 
+## mod.io
+
+Listing image `media/modio-logo.png` (1920×1080, goods icons from the game via anno-117-calculator) and description `media/modio-description.html` (paste with the editor's source code button). Neither is in the ZIP. Summary (max 250 characters):
+
+> Two new NPC traders on islands of their own: Metallarius in Latium and Gobannix in Albion sell the ores and minerals of their region (coal, iron, gold, silver, tin, copper, marble, granite...). New game required.
+
+Once the mod.io page exists, add `modio.json` with its `mod_id` so tag releases upload there.
+
 ## Unresolved issues
 
 - **Not tested in game.** See the checklist.
