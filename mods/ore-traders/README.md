@@ -2,7 +2,7 @@
 
 Mod for Anno 117: Pax Romana. Adds one new NPC trader in Latium and one in Albion, each on his own island, selling the raw ores and stone of his region.
 
-**Status: 0.1.0, not tested in game yet.** The asset patch runs through the mod loader's own patch engine (`xmltest`) on the vanilla `assets.xml` of game 3.0 with no warning. The island and map files are byte-level copies of vanilla files with the changes listed in [Evidence](#evidence). See [In-game test checklist](#in-game-test-checklist).
+**Status: 0.1.0, early release.** Seen in game (game 3.0.1, new Latium and Albion games): the mod loads with no warning, Metallarius (Fodinae) and Gobannix (Dun Gobann) get their own island with a working harbour, the terrain renders, and the vanilla traders and the pirate keep their islands. Not yet seen in game: the ore offers and their refill, which only show once the player's city has unlocked them. The asset patch also runs through the mod loader's own patch engine (`xmltest`) on the vanilla `assets.xml` of game 3.0 with no warning. The island and map files are byte-level copies of vanilla files with the changes listed in [Evidence](#evidence).
 
 ## What it adds
 
@@ -38,19 +38,6 @@ Any mod that replaces the same map template files (`data/base/provinces/{roman,c
 2. Extract it into `<user documents>/Anno 117 - Pax Romana/mods/`, so you get `mods/[Gameplay] Ore Traders/modinfo.json`.
 3. Enable the mod and start a **new** game (Endless / sandbox) with a Latium or Albion start. Existing saves keep their map: the traders will not appear there.
 
-## In-game test checklist
-
-- [ ] `<user documents>/Anno 117 - Pax Romana/mods/mod-loader.log` has no warning or error for `ore-traders-postula`.
-- [ ] New game, Latium: Metallarius is listed among the traders; his island (Diana's island layout) is on the map with his harbour, and Diana still has her own island.
-- [ ] Metallarius' trade screen offers the 8 Latium ores (only those already unlocked are shown, as with every trader), refilling 1/min up to 50.
-- [ ] Metallarius' name, portrait (Diana's), description, city name "Fodinae", harbour and lighthouse names show correctly.
-- [ ] The island terrain renders (no holes or flat sea where the island should be).
-- [ ] Contracts from Metallarius are offered at his lighthouse, not at Diana's.
-- [ ] Same for Gobannix in Albion (Procurator's island layout, 8 Albion ores, 7 stock levels).
-- [ ] With the Prophecies of Ash enlarged map, the trader is placed inside the initial map area.
-- [ ] Map variety: try several templates (Default, Donut, Rift, Corners, Chain; easy/medium/hard); each new game should get all three traders and the pirate.
-- [ ] With Aristarchus also enabled, `mod-loader.log` reports the incompatibility.
-
 ## mod.io
 
 Listing image `media/modio-logo.png` (1920×1080, goods icons from the game via anno-117-calculator) and description `media/modio-description.html` (paste with the editor's source code button). Neither is in the ZIP. Summary (max 250 characters):
@@ -61,7 +48,7 @@ Once the mod.io page exists, add `modio.json` with its `mod_id` so tag releases 
 
 ## Unresolved issues
 
-- **Not tested in game.** See the checklist.
+- **Partly tested in game.** Not yet seen: the ore offers and their refill, contracts at the new lighthouses, the Prophecies of Ash enlarged maps (placement inside the initial area), and the conflict report with Aristarchus.
 - **Child assets.** Trader, harbour and lighthouse are children (`BaseAssetGUID`) of the vanilla ones, like the vanilla campaign trader Julia (`41986`, child of Diana). Each overridden block is copied whole from the base, and the stock levels keep the base's count, so the result does not depend on how the game merges child blocks or lists. Untested: whether a child trader keeps the base trader's quests, voice lines and contracts working for the new profile.
 - **Island ownership.** The island copies keep the base islands' prebuilt objects. Every `OwnerProfile` of the base trader was changed to the new trader, the harbour and lighthouse objects to the new GUIDs (see Evidence). The game is assumed to bind the prebuilt harbour to the trader through `Trader/KontorBuilding` and the object's `OwnerProfile`, as in the vanilla islands and in Aristarchus.
 - **Leftover base-island objects.** The copies keep inert scenery owned by the trader (Latium: campaign quest objects Julia's Temple `52643`, Imperial Villa Sick Wing `87314`, 16 auxilia units; Albion: deprecated Geirr story objects such as the Castrum `55003` and prison cells, soldiers), campaign position markers owned by nobody (`34`), and the Prophecies of Ash markers "Ash Spawnpoint Diana 3/4" (`147683`, `147684`), which may make volcanic ash fall on Metallarius' island too. Only Diana's hidden campaign lighthouse `69186` was removed.

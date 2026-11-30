@@ -1,7 +1,7 @@
 """Static checks for the Ore Traders mod. They need no game files and no Git LFS content (the checks of
 the island _gamedata files skip when those are LFS pointers). They prove the files are well-formed and
 consistent with tests/fixtures/*.json (written by tools/islands.py and tools/templates.py from the game
-files); they do NOT prove the game accepts them. See README "In-game test checklist".
+files); they do NOT prove the game accepts them. README "Status" lists what was seen in game.
 """
 import hashlib
 import json
