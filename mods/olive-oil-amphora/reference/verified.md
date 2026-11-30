@@ -68,3 +68,18 @@ Source: `data/base/config/export/assets.xml` (35,065,668 bytes, 40,460 assets) e
 - Tags under `FactoryBase`: CycleTime, IsMainFactory, MaxTransporterRange, NeedsFuelInput, OverrideMaxTransporterRange, FactoryInputs/FactoryOutputs `Item/{Product, Amount, StorageAmount}`. No per-input cycle or chance. `AdditionalOutputCycle` exists only in buffs (`FactoryUpgrade/AdditionalOutput`). **confirmed**
 - No vanilla factory consumes `31700`; residents do (`NeedProduct`). **confirmed**
 - Batched press (3 olives + 1 amphora → 3 oil, CycleTime 270): input Amount > 1 has a vanilla precedent (monuments), output Amount > 1 has none. In-game test 2026-10-13 (0.2.0, new Latium game with `dev/test-unlock`): one completed cycle put 3 Olive Oil Amphorae in the warehouse. **confirmed** for output Amount 3. Before the first cycle ended, the warehouse had given the press 7 olives and 3 amphorae, which fits the press filling its input storage (9 / 3). Run-out check: the 30 olives / 10 amphorae gift (10 batches) was left to run until the press stopped; the user reported the result as matching (1 amphora per 3 oil). **confirmed** (user report).
+
+## Aegyptus (0.3.0)
+
+Source: vanilla `assets.xml` of game 3.0 (Steam build 26783132, `config.rda` entry 2026-11-18), read on the game machine.
+
+- `152729` Production Household Greco Roman Olive Oil: same FactoryBase as `4831` without `MaxTransporterRange`; Egyptian costs (Mud Bricks `151704` instead of Timber, no Marble); 5 Scribes `150545`. **confirmed**
+- `152951` Egyptian olive oil chain: `Building 152729`, `Tier1` Greco Roman Olives field `152153`. Listed in menu `152081` (Greco-Roman T2 Scribes). Pool `153254` (chain, olives, field, oil, press) is unlocked by trigger `153931` (300 Scribes). **confirmed**
+- No amphorae producer in Aegyptus: only `3199` (Roman) and `55962` (Celtic) output `31700`. **confirmed**
+- `3199` / `55962`: same block list; `55962` uses Mud `2102` + Resin, 4 workers `2198`, population `1503`. Chains `3300` / `55971`. **confirmed**
+- Egyptian Mud Drier `151998` (Mud `2102`) and Reed field `151997` (Reeds `2103`, embankment module owner). **confirmed**
+- 13 Egyptian `Production` assets have `NeedsFuelInput 1` (Tiles, Mosaics, Bread, Weapons…), so fuel works in Aegyptus. **confirmed**
+- `151750` Need Greco-Roman Household Olive Oil (calculator data). **confirmed** (calculator)
+- `BaseAssetGUID`: 962 vanilla assets use it; none is a production building. Child lists either patch the parent's items by index (`VectorElement/InheritedIndex`) or give a complete list (e.g. Costs of `153386`, `153326`). The mod overrides only lists of the parent's length, so both readings give the same result. **hypothesis** until tested in game.
+- Mod loader: an `<Asset>` can sit directly in `<ModOps>` (Anno 117), after the `Add="/AssetList/Groups[last()]"` workaround ModOp (`docs/changes-117.md`). **confirmed** (docs)
+- GUIDs `2001004200`–`2001004209` unused in vanilla. **confirmed**

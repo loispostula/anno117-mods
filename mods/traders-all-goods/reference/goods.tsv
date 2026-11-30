@@ -14,6 +14,7 @@ guid	name	english	base_price	regions
 2149	Good Olive Oil	Olive Oil	36	Roman;Celtic;Egyptian
 2150	Good Wax Tablets	Writing Tablets	67	Roman
 2151	Good Fine Glass	Fine Glass	110	Roman;Celtic;Egyptian
+2152	Good Mosaics	Mosaics	93	Roman;Egyptian
 2153	Good Cheese	Cheese	24	Roman;Celtic;Egyptian
 2154	Good Beer	Beer	20	Roman;Celtic;Egyptian
 2155	Good Bird Tongues in Aspic	Bird Tongues in Aspic	98	Roman;Celtic
@@ -25,11 +26,21 @@ guid	name	english	base_price	regions
 2162	Good Mirrors	Handmirrors	94	Roman;Celtic;Egyptian
 2163	Good Chariots	Chariots	88	Roman;Celtic
 2166	Good Lyres	Standing Lyres	187	Roman
+2169	Good Wattle and Daub	Wattle & Daub	18	Celtic
+2171	Good Ropes	Rope	24	Roman;Celtic;Egyptian
+2172	Good Sails	Sails	20	Roman;Celtic;Egyptian
+2173	Good Weapons	Weapons	42	Roman;Celtic;Egyptian
+2174	Good Timber	Timber	6	Roman;Celtic;Egyptian
+2176	Good Tiles	Tiles	18	Roman;Celtic;Egyptian
+2178	Good Concrete	Concrete	38	Roman;Celtic;Egyptian
+2179	Good Marble	Marble	52	Roman
 8405	Good Sausages	Sausages	28	Celtic
+13810	Good Armor	Armour	65	Roman;Celtic;Egyptian
 31700	Good Amphorae	Amphorae	28	Roman;Celtic
 31706	Good Clan Shields	Clan Shields	39	Celtic
 31707	Good Pelt Hats	Fur Hats	64	Celtic
 31708	Good Wigs	Wigs	96	Celtic;Egyptian
+31709	Good Granite	Granite	38	Celtic;Egyptian
 31768	Good Roast Beef	Roast Beef	52	Celtic
 55954	Good Drinking Horns	Drinking Horns	30	Celtic;Egyptian
 145220	Good Idols	Statuettes	68	Roman;Celtic;Egyptian
@@ -49,3 +60,5 @@ guid	name	english	base_price	regions
 151701	Good Egyptian Sistrum	Sistrums	68	Roman;Egyptian
 151702	Good Egyptian Scribe Sets	Scribing Sets	82	Roman;Celtic;Egyptian
 151703	Good Egyptian Ivory Caskets	Ivory Caskets	138	Roman;Egyptian
+151704	Good Egyptian Mud Bricks	Mud Bricks	11	Egyptian
+151705	Good Egyptian Limestone Bricks	Limestone Bricks	16	Egyptian

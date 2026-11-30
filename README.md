@@ -4,8 +4,8 @@ My mods for Anno 117: Pax Romana. One folder per mod under `mods/`, each self-co
 
 | Mod | Folder | ModID | Version | mod.io |
 |---|---|---|---|---|
-| Olive Oil in Amphorae | [`mods/olive-oil-amphora`](mods/olive-oil-amphora) | `olive-oil-amphora-compat` | 0.2.0 | ID `6446381` |
-| NPC Traders Sell All Finished Goods | [`mods/traders-all-goods`](mods/traders-all-goods) | `traders-sell-all-goods-postula` | 0.3.1 | [page](https://mod.io/g/anno-117-pax-romana/m/npc-traders-sell-all-finished-goods) |
+| Olive Oil in Amphorae | [`mods/olive-oil-amphora`](mods/olive-oil-amphora) | `olive-oil-amphora-compat` | 0.3.0 | ID `6446381` |
+| NPC Traders Sell All Finished Goods | [`mods/traders-all-goods`](mods/traders-all-goods) | `traders-sell-all-goods-postula` | 0.4.0 | [page](https://mod.io/g/anno-117-pax-romana/m/npc-traders-sell-all-finished-goods) |
 
 ## Development
 
@@ -37,7 +37,7 @@ mod.io upload runs when `MODIO_GAME_ID` is set and the mod has a `modio.json` wi
 
 Create the mod.io page manually first. `MODIO_TOKEN` must be an OAuth 2 access token with read+write scope from mod.io/me/access: an API key is read-only and cannot upload.
 
-Release flow: bump `Version` in `mods/<mod>/mod/modinfo.json`, commit, tag `<mod>/v<version>`, push the tag.
+Release flow: bump `Version` in `mods/<mod>/mod/modinfo.json`, add a `## <version>` section to `mods/<mod>/CHANGELOG.md` (CI fails without it; it becomes the GitHub release notes and the mod.io file changelog), commit, tag `<mod>/v<version>`, push the tag.
 
 Releases before the hub (`v*` tags) stay where they were: olive oil in this repository, traders in `loispostula/anno117-traders-all-goods`.
 

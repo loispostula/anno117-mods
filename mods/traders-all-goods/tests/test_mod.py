@@ -90,9 +90,11 @@ class StaticTests(unittest.TestCase):
         self.assertEqual(len(GOODS), len(set(GOODS)))
         self.assertTrue(set(generate.UNBLOCKED) <= set(GOODS))
         self.assertNotIn("145102", GOODS)  # Obsidian stays unsellable
-        # Final products only: no raw goods, intermediates or building materials.
-        for raw in ("2088", "2075", "2174", "2178", "2121", "2152"):  # Sardines, Horses, Timber, Concrete, Cloth, Mosaics
+        # Finished goods and construction materials; no raw goods or intermediates.
+        for raw in ("2088", "2075", "2121"):  # Sardines, Horses, Cloth
             self.assertNotIn(raw, GOODS)
+        for material in ("2174", "2178", "2152", "151704"):  # Timber, Concrete, Mosaics, Mud Bricks
+            self.assertIn(material, GOODS)
         self.assertFalse(set(CIO_GOODS) & set(GOODS))
 
     def test_cio_goods_need_cio(self):

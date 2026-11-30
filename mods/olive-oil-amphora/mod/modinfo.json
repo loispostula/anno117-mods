@@ -1,5 +1,5 @@
 {
-  "Version": "0.2.0",
+  "Version": "0.3.0",
   "Anno": 8,
   "ModID": "olive-oil-amphora-compat",
   "Difficulty": "harder",
@@ -13,11 +13,13 @@
     "Require": [],
     "Optional": [
       "unguentarium-khayi",
-      "roman-night-lamps-koopas"
+      "roman-night-lamps-koopas",
+      "papyrus-stalks-khayi"
     ],
     "LoadAfter": [
       "unguentarium-khayi",
-      "roman-night-lamps-koopas"
+      "roman-night-lamps-koopas",
+      "papyrus-stalks-khayi"
     ],
     "Deprecate": [],
     "Incompatible": [
@@ -33,12 +35,16 @@
     "French": "Huile d'olive en amphores"
   },
   "Description": {
-    "English": "The Olive Press needs amphorae: 3 olives + 1 amphora -> 3 Olive Oil Amphorae (renamed olive oil, amphora icon). Perfume (Unguentarium) and oil lamps keep their recipes and now consume the Olive Oil Amphora. Replaces 'Olive Oil Needs Glass' (Taludas), which is incompatible.",
-    "French": "Le pressoir à olives a besoin d'amphores : 3 olives + 1 amphore -> 3 amphores d'huile d'olive (huile d'olive renommée, icône amphore). Le parfum (Unguentarium) et les lampes à huile gardent leurs recettes et consomment l'amphore d'huile d'olive. Remplace 'Olive Oil Needs Glass' (Taludas), incompatible."
+    "English": "The Olive Press needs amphorae: 3 olives + 1 amphora -> 3 Olive Oil Amphorae (renamed olive oil, amphora icon). In Latium, Albion and Aegyptus. Aegyptus gets a Potter (mud + reeds, or Papyrus Stalks with that mod; unlocked with olive oil). Perfume (Unguentarium) and oil lamps keep their recipes and now consume the Olive Oil Amphora. Replaces 'Olive Oil Needs Glass' (Taludas), which is incompatible.",
+    "French": "Le pressoir à olives a besoin d'amphores : 3 olives + 1 amphore -> 3 amphores d'huile d'olive (huile d'olive renommée, icône amphore). Au Latium, en Albion et en Aegyptus. L'Aegyptus reçoit un potier (boue + roseaux, ou tiges de papyrus avec ce mod ; débloqué avec l'huile d'olive). Le parfum (Unguentarium) et les lampes à huile gardent leurs recettes et consomment l'amphore d'huile d'olive. Remplace 'Olive Oil Needs Glass' (Taludas), incompatible."
   },
   "KnownIssues": [
     {
       "English": "Roman Oil Lamp Maker not yet tested in game."
+    },
+    {
+      "English": "Aegyptus (Egyptian Olive Press and Potter) not yet tested in game.",
+      "French": "Aegyptus (pressoir à olives et potier égyptiens) pas encore testé en jeu."
     }
   ],
   "AssetsPath": "data/base/config/export/assets.xml"

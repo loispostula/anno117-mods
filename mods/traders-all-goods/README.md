@@ -1,6 +1,6 @@
 # Anno 117: NPC Traders Sell All Finished Goods
 
-Mod for Anno 117: Pax Romana. The NPC traders sell every finished good of Latium, Albion and Aegyptus: the 50 goods residents consume, including the Prophecies of Ash and Dawn of the Delta goods. With Celtic Independence Overhaul, also its Wicker Baskets and Ornamented Ponies.
+Mod for Anno 117: Pax Romana. The NPC traders sell every finished good and construction material of Latium, Albion and Aegyptus: the 50 goods residents consume, including the Prophecies of Ash and Dawn of the Delta goods, and the 13 construction materials (Concrete, Mosaics, Marble, Mud Bricks…). With Celtic Independence Overhaul, also its Wicker Baskets and Ornamented Ponies.
 
 Download: [mod.io](https://mod.io/g/anno-117-pax-romana/m/npc-traders-sell-all-finished-goods) or [GitHub Releases](https://github.com/loispostula/anno117-traders-all-goods/releases).
 
@@ -20,9 +20,9 @@ Download: [mod.io](https://mod.io/g/anno-117-pax-romana/m/npc-traders-sell-all-f
 | Valeria (Aegyptus, Dawn of the Delta) | `153068` | 1 |
 | Kandis (Aegyptus pirate, Dawn of the Delta) | `153069` | 1 |
 
-- Every stock tier of these traders (`Trader/OfferedGoods/Item`) gets every finished good from [`reference/goods.tsv`](reference/goods.tsv). Goods are offered from the start of the game, in both provinces.
+- Every stock tier of these traders (`Trader/OfferedGoods/Item`) gets every finished good and construction material from [`reference/goods.tsv`](reference/goods.tsv). Goods are offered from the start of the game, in both provinces.
 - With Celtic Independence Overhaul (`celtic-independence-overhaul-jtmzac`, optional, loads before) active, they also get Wicker Baskets (`1400300500`) and Ornamented Ponies (`1400300510`). These ModOps sit in a `#celtic-independence-overhaul-jtmzac` group and do nothing without CIO. GUIDs read from CIO 0.9.2 (`includes/goods/celtic_wicker_baskets.include.xml`, `celtic_ornamented_ponies.include.xml`), same on its `main`.
-- Raw goods, intermediates and building materials are not added. Those a trader already sold in vanilla (Timber, Tiles, Sardines…) stay.
+- Raw goods and intermediates are not added. Those a trader already sold in vanilla (Sardines…) stay.
 - Goods a trader already sells in a tier keep their vanilla refill rate and cap. Each added good refills **0.5 per minute up to 30** (vanilla uses 0.25–0.5 and 15–75).
 - Statuettes (`145220`) and Latrunculi Sets (`145221`) are removed from `UnsellableGoodsByNonPlayerCharacters` (TradeBalancing `140115`), so NPCs can sell them.
 - Buying is not changed. In vanilla (game 3.0) Diana, Valeria, the Procurator, Heron and Valeria of Aegyptus buy every good (`AcceptAllGoods` 1); Manx and the three pirates buy only their `PreferredGoods`. Prices are unchanged.
@@ -36,13 +36,13 @@ Not changed:
 
 ### Which goods
 
-Finished goods = `Product` assets with `TransportGoodsType` `Needs`, the game's own category for consumer goods: 50 goods, all residence needs, all with a production building. Raw goods residents also consume directly (Sardines, Cockles, Eels, Horses) have no transport category and are left out. Full list with English names, prices and regions: [`reference/goods.tsv`](reference/goods.tsv). 0.1.0 used every stored good with a base price (112); 0.2.0 had 35 finished goods (before Dawn of the Delta).
+Finished goods = `Product` assets with `TransportGoodsType` `Needs`, the game's own category for consumer goods: 50 goods, all residence needs, all with a production building. Construction materials = `TransportGoodsType` `Material`: 13 goods (Timber, Tiles, Concrete, Marble, Mosaics, Rope, Sails, Weapons, Armour, Wattle & Daub, Granite, Mud Bricks, Limestone Bricks), all with a production building. 0.2.0 to 0.3.1 left the materials out; players missed Concrete and Mosaics, so 0.4.0 adds them back (63 goods). Raw goods residents also consume directly (Sardines, Cockles, Eels, Horses) have no transport category and are left out. Full list with English names, prices and regions: [`reference/goods.tsv`](reference/goods.tsv). 0.1.0 used every stored good with a base price (112); 0.2.0 had 35 finished goods (before Dawn of the Delta).
 
 ## DLC
 
 Checked against game update 3.0 (Steam build 26043928, 2026-11-10), which ships Dawn of the Delta (DLC3): 15 Egyptian finished goods and the Aegyptus traders Heron, Valeria and Kandis. In vanilla, Valeria of Aegyptus already sells Latium and Albion goods (Bread, Brooches, Cloaks, Hand Mirrors, Chariots).
 
-After a game patch or a new DLC, regenerate the goods list (see [Development](#development)). New finished goods are picked up automatically; one without a production building stops the script and asks for a decision.
+After a game patch or a new DLC, regenerate the goods list (see [Development](#development)). New finished goods and materials are picked up automatically; one without a production building stops the script and asks for a decision.
 
 ## Compatibility
 
@@ -117,6 +117,8 @@ python3 tools/check_patched.py <vanilla assets.xml> patched.xml
 ```
 
 `xmltest` treats every `#mod-id` condition as false and its `-p` option only knows Anno 1800 paths. To check the CIO branch: apply CIO to vanilla with `xmltest -m <cio> -o vanilla_cio.xml <vanilla> <cio>/data/base/config/export/assets.xml`, copy `mod/`, replace `Condition="#celtic-independence-overhaul-jtmzac"` with `Condition="true()"`, patch `vanilla_cio.xml` with that copy, then run `check_patched.py <vanilla> <result> --with-mod-goods`. (CIO's own new `<Asset>` entries log 162 warnings under `xmltest`; the trader patch does not need them.)
+
+Result for 0.4.0 on 2026-11-30 (xmltest GU17.1, vanilla `assets.xml` of Steam build 26783132): `vanilla.py` regenerates the same 63 goods and an identical fixture, no xmltest warning, every tier of the 9 traders has the 63 goods once (Valeria, Manx and the Aegyptus traders keep a few extra vanilla goods), `UnsellableGoodsByNonPlayerCharacters` keeps only Obsidian.
 
 Result for 0.3.0 on 2026-11-10 (xmltest GU17.1, vanilla `assets.xml` of game 3.0): no warning, every tier of the 9 traders has the 50 finished goods once and no CIO good, vanilla entries unchanged, a second run gives a byte-identical file, `UnsellableGoodsByNonPlayerCharacters` keeps only Obsidian. CIO branch (checked on 0.2.0 with CIO 0.9.2): no warning from this mod, the CIO goods once in all 29 tiers.
 
