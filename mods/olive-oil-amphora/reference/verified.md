@@ -80,6 +80,6 @@ Source: vanilla `assets.xml` of game 3.0 (Steam build 26783132, `config.rda` ent
 - Egyptian Mud Drier `151998` (Mud `2102`) and Reed field `151997` (Reeds `2103`, embankment module owner). **confirmed**
 - 13 Egyptian `Production` assets have `NeedsFuelInput 1` (Tiles, Mosaics, Bread, Weapons…), so fuel works in Aegyptus. **confirmed**
 - `151750` Need Greco-Roman Household Olive Oil (calculator data). **confirmed** (calculator)
-- `BaseAssetGUID`: 962 vanilla assets use it; none is a production building. Child lists either patch the parent's items by index (`VectorElement/InheritedIndex`) or give a complete list (e.g. Costs of `153386`, `153326`). The mod overrides only lists of the parent's length, so both readings give the same result. **hypothesis** until tested in game.
+- `BaseAssetGUID`: 962 vanilla assets use it; none is a production building. Child lists either patch the parent's items by index (`VectorElement/InheritedIndex`) or give a complete list (e.g. Costs of `153386`, `153326`). **Confirmed in game (player screenshot, 0.3.0):** a child `Standard` block with only GUID and Name loses the base's `IconFilename` (placeholder icon in the chain view), so a property block given by the child replaces the base's block as a whole. 0.3.1 writes complete blocks.
 - Mod loader: an `<Asset>` can sit directly in `<ModOps>` (Anno 117), after the `Add="/AssetList/Groups[last()]"` workaround ModOp (`docs/changes-117.md`). **confirmed** (docs)
 - GUIDs `2001004200`–`2001004209` unused in vanilla. **confirmed**

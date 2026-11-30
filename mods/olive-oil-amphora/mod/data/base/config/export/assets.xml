@@ -70,8 +70,9 @@
   <!--
     Egyptian Potter: vanilla has no amphorae workshop in Aegyptus. Built on the Roman Potter (3199,
     Roman graphics, as some vanilla Egyptian buildings use) with mud + reeds, Egyptian costs and
-    Scribe workers. Every overridden list keeps the base list's length, so it reads the same whether
-    the game replaces the list or patches it item by item.
+    Scribe workers. The game replaces a child's property block as a whole (0.3.0 gave Standard
+    without IconFilename and the Potter showed the placeholder icon), so every block written here
+    is complete. Block contents follow vanilla 55962 / 3199 / 3300.
   -->
   <ModOp Add="/AssetList/Groups[last()]"><Group><Assets /></Group></ModOp>  <!-- loader workaround: needed once before Asset ModOps -->
   <Asset>
@@ -80,9 +81,17 @@
       <Standard>
         <GUID>2001004200</GUID>
         <Name>Production Household Greco Roman Amphorae (olive-oil-amphora)</Name>
+        <IconFilename>data/ui/fhd/base/icon_content/production_goods/icon_3d_amphorae_goods.png</IconFilename>
+        <InfoDescription>-6901412390570301234</InfoDescription>
       </Standard>
       <Building>
+        <BuildingCategoryName>-6912770209059714441</BuildingCategoryName>
+        <BuildModeRandomRotation>180</BuildModeRandomRotation>
         <AssociatedRegions>Egyptian</AssociatedRegions>
+        <FunctionalEffects>
+          <Item><FunctionalEffect>99036</FunctionalEffect></Item>
+          <Item><FunctionalEffect>98417</FunctionalEffect></Item>
+        </FunctionalEffects>
       </Building>
       <Cost>
         <Costs>
@@ -95,6 +104,12 @@
         </Costs>
       </Cost>
       <Selection>
+        <OnSelection>
+          <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+          <Values>
+            <ActionList />
+          </Values>
+        </OnSelection>
         <ParticipantMessageArcheType>153073</ParticipantMessageArcheType>
       </Selection>
       <FactoryBase>
@@ -102,14 +117,27 @@
           <Item><Product>2102</Product><Amount>1</Amount><StorageAmount>4</StorageAmount></Item>
           <Item><Product>2103</Product><Amount>1</Amount><StorageAmount>4</StorageAmount></Item>
         </FactoryInputs>
+        <FactoryOutputs>
+          <Item><Product>31700</Product><Amount>1</Amount><StorageAmount>3</StorageAmount></Item>
+        </FactoryOutputs>
+        <NeedsFuelInput>1</NeedsFuelInput>
+        <CycleTime>60</CycleTime>
+        <IsMainFactory>1</IsMainFactory>
+        <MaxTransporterRange>30</MaxTransporterRange>
       </FactoryBase>
       <Maintenance>
         <Maintenances>
           <Item><Product>1010017</Product><Amount>14</Amount></Item>
           <Item><Product>150545</Product><Amount>4</Amount></Item>
         </Maintenances>
+        <ConsumerPriority>5</ConsumerPriority>
       </Maintenance>
       <AttributeProvider>
+        <Attributes>
+          <FireSafety>
+            <Value>-2</Value>
+          </FireSafety>
+        </Attributes>
         <Population>150534</Population>
       </AttributeProvider>
     </Values>
@@ -120,6 +148,8 @@
       <Standard>
         <GUID>2001004201</GUID>
         <Name>Production Chain Greco Roman Amphorae (olive-oil-amphora)</Name>
+        <IconFilename>data/ui/fhd/base/icon_content/production_goods/icon_3d_amphorae_goods.png</IconFilename>
+        <InfoDescription>-6912859977079865418</InfoDescription>
       </Standard>
       <ProductionChain>
         <Building>2001004200</Building>

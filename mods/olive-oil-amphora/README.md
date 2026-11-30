@@ -86,7 +86,7 @@ Run with Unguentarium and Roman Oil Lamp Maker enabled and Taludas' mod disabled
 - **Vanilla XML shape.** The Olive Press and Amphorae Workshop blocks were read from the vanilla `assets.xml` (see `reference/verified.md`). `ProductionChain/Tier1` follows Taludas' published patch; `Values/Text/OasisId` follows Unguentarium.
 - **LineId / GUID range.** `2001004149` and the new assets `2001004200`, `2001004201` sit in the shared personal range (2.001.000.000 – 2.001.009.999). Reserve a range on [GuidRanges](https://github.com/anno-mods/GuidRanges) before a wide public release.
 - **Input storage.** Vanilla stores 3 olives and 2 oil (3 / 2 cycles). The batched press stores 9 olives, 6 oil and 3 amphorae (3 / 2 / 3 batches).
-- **New building from a base asset.** The Egyptian Potter is a child of `3199` (`BaseAssetGUID`). No vanilla production building is made this way (vanilla children are troops, ships, walls, streets), so it needs an in-game test. Every list it overrides keeps the length of the parent's list, so it reads the same whether the game replaces the list or patches it item by item.
+- **New building from a base asset.** The Egyptian Potter is a child of `3199` (`BaseAssetGUID`). In 0.3.0 its blocks only held the changed fields; in game (player report) its chain view showed the placeholder icon, so the game replaces a child's property block as a whole instead of merging fields. Since 0.3.1 every block it overrides is complete (contents from vanilla `55962`/`3199`/`3300`). Needs an in-game recheck.
 - **Perfume chain views.** Only the Amphorae Workshop is added under the Olive Press (no Clay Pit / Resin level below it).
 
 ## Development

@@ -258,7 +258,15 @@ class StaticTests(unittest.TestCase):
         self.assertEqual(len(potter.findall("Values/FactoryBase/FactoryInputs/Item")), 2)
         self.assertEqual(len(potter.findall("Values/Maintenance/Maintenances/Item")), 2)
         self.assertEqual(len(potter.findall("Values/Cost/Costs/Item")), 6)
+        # The game replaces a child's property block as a whole: every block must be complete.
+        values = potter.find("Values")
+        for path in ("Standard/IconFilename", "Building/BuildingCategoryName", "Building/FunctionalEffects",
+                     "Selection/OnSelection", "FactoryBase/FactoryOutputs/Item/Product", "FactoryBase/NeedsFuelInput",
+                     "FactoryBase/CycleTime", "Maintenance/ConsumerPriority", "AttributeProvider/Attributes"):
+            self.assertIsNotNone(values.find(path), path)
+        self.assertEqual(values.findtext("FactoryBase/FactoryOutputs/Item/Product"), AMPHORAE)
         chain = assets[EGYPT_POTTER_CHAIN]
+        self.assertIsNotNone(chain.find("Values/Standard/IconFilename"))
         self.assertEqual(chain.findtext("BaseAssetGUID"), "3300")
         self.assertEqual(chain.findtext("Values/ProductionChain/Building"), EGYPT_POTTER)
 
@@ -285,7 +293,7 @@ class StaticTests(unittest.TestCase):
         self.assertTrue((MOD / info["AssetsPath"]).is_file())
 
     def test_icons_exist_and_are_png(self):
-        icons = {e.text for e in our_modops().iter("IconFilename")}
+        icons = {e.text for op in our_modops().iter("ModOp") for e in op.iter("IconFilename")}
         self.assertTrue(icons)
         for icon in icons:
             path = MOD / icon
@@ -296,8 +304,9 @@ class StaticTests(unittest.TestCase):
             self.assertEqual((width, height), (256, 256), icon)
 
     def test_icon_path_is_namespaced(self):
-        for e in our_modops().iter("IconFilename"):
-            self.assertTrue(e.text.startswith("data/olive-oil-amphora/"), e.text)
+        for op in our_modops().iter("ModOp"):
+            for e in op.iter("IconFilename"):
+                self.assertTrue(e.text.startswith("data/olive-oil-amphora/"), e.text)
 
     def test_texts_for_every_game_language(self):
         oasis = [e.text for e in our_modops().iter("OasisId")]
