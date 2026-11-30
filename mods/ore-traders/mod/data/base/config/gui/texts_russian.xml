@@ -1,0 +1,44 @@
+<ModOps>
+  <ModOp Add="/TextExport/Texts[1]">
+    <Text>
+      <LineId>2001004305</LineId>
+      <Text>Металларий</Text>
+    </Text>
+    <Text>
+      <LineId>2001004306</LineId>
+      <Text>Фодины</Text>
+    </Text>
+    <Text>
+      <LineId>2001004307</LineId>
+      <Text>Металларий арендует рудники Лация. Со своего острова он продаёт уголь, руду и камень любому наместнику, который платит.</Text>
+    </Text>
+    <Text>
+      <LineId>2001004308</LineId>
+      <Text>Порт Металлария</Text>
+    </Text>
+    <Text>
+      <LineId>2001004309</LineId>
+      <Text>Маяк Металлария</Text>
+    </Text>
+    <Text>
+      <LineId>2001004315</LineId>
+      <Text>Гобанникс</Text>
+    </Text>
+    <Text>
+      <LineId>2001004316</LineId>
+      <Text>Дун-Гобан</Text>
+    </Text>
+    <Text>
+      <LineId>2001004317</LineId>
+      <Text>Гобанникс, сын кузнеца с холмов, торгует рудой и камнем Альбиона с каждым, кто платит серебром.</Text>
+    </Text>
+    <Text>
+      <LineId>2001004318</LineId>
+      <Text>Порт Гобанникса</Text>
+    </Text>
+    <Text>
+      <LineId>2001004319</LineId>
+      <Text>Маяк Гобанникса</Text>
+    </Text>
+  </ModOp>
+</ModOps>

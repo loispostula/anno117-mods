@@ -1,0 +1,2 @@
+# Ore Traders: island terrain copied from the game (~128 MB), stored in Git LFS.
+mods/ore-traders/mod/data/ore-traders/islands/**/_gamedata/** filter=lfs diff=lfs merge=lfs -text

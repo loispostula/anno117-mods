@@ -1,0 +1,44 @@
+{
+  "Version": "0.1.0",
+  "Anno": 8,
+  "ModID": "ore-traders-postula",
+  "Difficulty": "easier",
+  "GameSetup": {
+    "RequiresNewGame": true,
+    "SafeToRemove": false,
+    "Multiplayer": true,
+    "Campaign": false
+  },
+  "Dependencies": {
+    "Require": [],
+    "Optional": [],
+    "LoadAfter": [],
+    "Deprecate": [],
+    "Incompatible": [
+      "ows-aristarchus"
+    ]
+  },
+  "Category": {
+    "English": "Gameplay",
+    "French": "Gameplay"
+  },
+  "ModName": {
+    "English": "Ore Traders",
+    "French": "Marchands de minerai"
+  },
+  "Description": {
+    "English": "Two new NPC traders, each on his own island, sell the raw ores and stone of their region. Latium: Metallarius sells Coal, Iron Ore, Limestone, Uncut Marble, Minerals, Gold Ore, Silica and Salt. Albion: Gobannix sells Coal, Iron Ore, Limestone, Silver Ore, Tin Ore, Copper Ore, Granite Block and Silica. Each good refills 1 per minute up to 50. New game only (endless/sandbox maps, Latium and Albion; not the campaign, not Aegyptus). Incompatible with Aristarchus - Trader of Specialists (same map files).",
+    "French": "Deux nouveaux marchands PNJ, chacun sur son île, vendent les minerais et la pierre brute de leur région. Latium : Metallarius vend charbon, minerai de fer, calcaire, marbre brut, minéraux, minerai d'or, silice et sel. Albion : Gobannix vend charbon, minerai de fer, calcaire, minerai d'argent, minerai d'étain, minerai de cuivre, blocs de granit et silice. Chaque marchandise se recharge de 1 par minute jusqu'à 50. Nouvelle partie uniquement (cartes sans fin, Latium et Albion ; pas la campagne, pas l'Aegyptus). Incompatible avec Aristarchus - Trader of Specialists (mêmes fichiers de carte)."
+  },
+  "KnownIssues": [
+    {
+      "English": "Not yet tested in game.",
+      "French": "Pas encore testé en jeu."
+    },
+    {
+      "English": "No ore trader in Aegyptus: its map has no free island slot.",
+      "French": "Pas de marchand de minerai en Aegyptus : sa carte n'a pas d'emplacement d'île libre."
+    }
+  ],
+  "AssetsPath": "data/base/config/export/assets.xml"
+}

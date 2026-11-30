@@ -1,0 +1,44 @@
+<ModOps>
+  <ModOp Add="/TextExport/Texts[1]">
+    <Text>
+      <LineId>2001004305</LineId>
+      <Text>Metallarius</Text>
+    </Text>
+    <Text>
+      <LineId>2001004306</LineId>
+      <Text>Fodinae</Text>
+    </Text>
+    <Text>
+      <LineId>2001004307</LineId>
+      <Text>Metallarius dzierżawi kopalnie Lacjum. Ze swojej wyspy sprzedaje węgiel, rudy i kamień każdemu namiestnikowi, który zapłaci.</Text>
+    </Text>
+    <Text>
+      <LineId>2001004308</LineId>
+      <Text>Port Metallariusa</Text>
+    </Text>
+    <Text>
+      <LineId>2001004309</LineId>
+      <Text>Latarnia morska Metallariusa</Text>
+    </Text>
+    <Text>
+      <LineId>2001004315</LineId>
+      <Text>Gobannix</Text>
+    </Text>
+    <Text>
+      <LineId>2001004316</LineId>
+      <Text>Dun Gobann</Text>
+    </Text>
+    <Text>
+      <LineId>2001004317</LineId>
+      <Text>Gobannix, syn kowala ze wzgórz, handluje rudami i kamieniem Albionu z każdym, kto płaci srebrem.</Text>
+    </Text>
+    <Text>
+      <LineId>2001004318</LineId>
+      <Text>Port Gobannixa</Text>
+    </Text>
+    <Text>
+      <LineId>2001004319</LineId>
+      <Text>Latarnia morska Gobannixa</Text>
+    </Text>
+  </ModOp>
+</ModOps>

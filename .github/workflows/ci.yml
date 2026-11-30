@@ -42,7 +42,10 @@ jobs:
       version: ${{ steps.package.outputs.version }}
       modio_id: ${{ steps.package.outputs.modio_id }}
     steps:
+      # Git LFS holds the ore-traders island terrain (~125 MB); only that mod's job downloads it.
       - uses: actions/checkout@v4
+        with:
+          lfs: ${{ matrix.mod == 'ore-traders' }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
