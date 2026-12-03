@@ -9,7 +9,7 @@ Compatibility mod for Anno 117: Pax Romana. Olive oil is pressed into amphorae a
 | Building | With this mod |
 |---|---|
 | Olive Press `4831` (Latium, Albion) and `152729` (Aegyptus) | 3 Olives + 1 **Amphorae** → 3 **Olive Oil Amphora** every 270 s (vanilla: 1 olive → 1 oil every 90 s) |
-| **Potter (Aegyptus)** `2001004200`, new | Mud + Reeds → Amphorae every 60 s, needs fuel (coal or charcoal), like the Latium and Albion potters |
+| **Potter (Aegyptus)** `2002000000`, new | Mud + Reeds → Amphorae every 60 s, needs fuel (coal or charcoal), like the Latium and Albion potters |
 | Unguentarium `1556002101` | Olive Oil Amphora + Glass + Lavender → Perfume (recipe unchanged) |
 | Oil Lamp Workshop `2100200101` | Clay + Olive Oil Amphora → Oil Lamp (recipe unchanged) |
 
@@ -19,14 +19,14 @@ The Olive Oil Amphora is the vanilla olive oil product (`2149`), renamed and giv
 - Perfume and oil lamps keep consuming `2149`; their recipes are not patched.
 - Warehouses, trade and existing saves keep working.
 
-The new name uses LineId `2001004149` and ships in all 12 game languages. French, English and German are proofread. The other languages are best-effort translations.
+The new name uses LineId `2002000002` and ships in all 12 game languages. French, English and German are proofread. The other languages are best-effort translations.
 
 ### Aegyptus (since 0.3.0)
 
 Vanilla has no amphorae workshop in Aegyptus, so the mod adds one:
 
-- **Potter** `2001004200`: built on the Roman Potter `3199` (`BaseAssetGUID`, Roman model and the vanilla "Potter" name). Inputs Mud `2102` (Mud Drier) + Reeds `2103` (Reed field), in place of clay and resin. Needs fuel like every potter. Costs Money, 2 Mud Bricks, 2 Tiles, Concrete, Mosaics, Limestone Bricks; 4 Scribes.
-- **Amphorae chain** `2001004201` (built on `3300`): Potter ← Mud Drier `151998` + Reed field `151997`. Listed in the Scribes build menu (`152081`).
+- **Potter** `2002000000`: built on the Roman Potter `3199` (`BaseAssetGUID`, Roman model and the vanilla "Potter" name). Inputs Mud `2102` (Mud Drier) + Reeds `2103` (Reed field), in place of clay and resin. Needs fuel like every potter. Costs Money, 2 Mud Bricks, 2 Tiles, Concrete, Mosaics, Limestone Bricks; 4 Scribes.
+- **Amphorae chain** `2002000001` (built on `3300`): Potter ← Mud Drier `151998` + Reed field `151997`. Listed in the Scribes build menu (`152081`).
 - Potter and chain join the olive oil unlock pool `153254`, so they unlock together with the Egyptian Olive Press (300 Scribes).
 - The Egyptian olive oil chain view `152951` shows the Potter under the press.
 - The amphora icon stays the same in every region: it is the same good (`31700`).
@@ -84,7 +84,7 @@ Run with Unguentarium and Roman Oil Lamp Maker enabled and Taludas' mod disabled
 - **Amphorae as a factory input.** Confirmed in game: the Olive Press consumes amphorae and stops without them.
 - **Batch recipe.** The game data has no fractional Amount and no per-input cycle, so 1/3 amphora per oil is done as a batch of 3 (see `reference/verified.md`). No vanilla production building outputs more than 1 per cycle; confirmed in game on 0.2.0: 3 oil per cycle, 1 amphora per 3 oil.
 - **Vanilla XML shape.** The Olive Press and Amphorae Workshop blocks were read from the vanilla `assets.xml` (see `reference/verified.md`). `ProductionChain/Tier1` follows Taludas' published patch; `Values/Text/OasisId` follows Unguentarium.
-- **LineId / GUID range.** `2001004149` and the new assets `2001004200`, `2001004201` sit in the shared personal range (2.001.000.000 – 2.001.009.999). Reserve a range on [GuidRanges](https://github.com/anno-mods/GuidRanges) before a wide public release.
+- **LineId / GUID range.** Since 0.3.2, `2002000000`–`2002000002`, inside 2.002.000.000 – 2.002.009.999, the range requested for Loïs Postula on [GuidRanges](https://github.com/anno-mods/GuidRanges) (this mod: `2002000000`–`2002000099`). Up to 0.3.1 the Potter was `2001004200` in the shared personal range, which Pharos of Dubris (antalj) 1.5.1 also uses for its "Celtic Infrastructure Harbor"; with both mods, the one loaded last replaced the other's asset. Egyptian Potters built with 0.3.0 or 0.3.1 disappear from saves on 0.3.2.
 - **Input storage.** Vanilla stores 3 olives and 2 oil (3 / 2 cycles). The batched press stores 9 olives, 6 oil and 3 amphorae (3 / 2 / 3 batches).
 - **New building from a base asset.** The Egyptian Potter is a child of `3199` (`BaseAssetGUID`). In 0.3.0 its blocks only held the changed fields; in game (player report) its chain view showed the placeholder icon, so the game replaces a child's property block as a whole instead of merging fields. Since 0.3.1 every block it overrides is complete (contents from vanilla `55962`/`3199`/`3300`). Needs an in-game recheck.
 - **Perfume chain views.** Only the Amphorae Workshop is added under the Olive Press (no Clay Pit / Resin level below it).

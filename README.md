@@ -4,9 +4,11 @@ My mods for Anno 117: Pax Romana. One folder per mod under `mods/`, each self-co
 
 | Mod | Folder | ModID | Version | mod.io |
 |---|---|---|---|---|
-| Olive Oil in Amphorae | [`mods/olive-oil-amphora`](mods/olive-oil-amphora) | `olive-oil-amphora-compat` | 0.3.1 | ID `6446381` |
+| Olive Oil in Amphorae | [`mods/olive-oil-amphora`](mods/olive-oil-amphora) | `olive-oil-amphora-compat` | 0.3.2 | ID `6446381` |
 | NPC Traders Sell All Finished Goods | [`mods/traders-all-goods`](mods/traders-all-goods) | `traders-sell-all-goods-postula` | 0.4.0 | [page](https://mod.io/g/anno-117-pax-romana/m/npc-traders-sell-all-finished-goods) |
-| Ore Traders | [`mods/ore-traders`](mods/ore-traders) | `ore-traders-postula` | 0.1.0 | [page](https://mod.io/g/anno-117-pax-romana/m/ore-traders) |
+| Ore Traders | [`mods/ore-traders`](mods/ore-traders) | `ore-traders-postula` | 0.2.0 | [page](https://mod.io/g/anno-117-pax-romana/m/ore-traders) |
+
+New GUIDs and LineIds come from 2.002.000.000 – 2.002.009.999, the range requested for Loïs Postula on [GuidRanges](https://github.com/anno-mods/GuidRanges): `olive-oil-amphora` 2002000000–2002000099, `ore-traders` 2002000100–2002000199. Never use the shared personal range (2.001.000.000 – 2.001.009.999) in a published mod: other published mods use it too.
 
 ## Development
 

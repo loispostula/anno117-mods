@@ -24,13 +24,13 @@ OLIVE_PRESS, OLIVES, OLIVE_OIL, AMPHORAE, GLASS, LAVENDER, CLAY = "4831", "2072"
 # Every asset this mod may touch. Sources: anno-mods/anno-117-calculator params, Taludas' patch.
 PERFUME_CHAINS = ("1556002102", "1556002103")  # Unguentarium chain views, display only
 EGYPT_PRESS, EGYPT_CHAIN, EGYPT_MENU, EGYPT_POOL = "152729", "152951", "152081", "153254"
-EGYPT_POTTER, EGYPT_POTTER_CHAIN = "2001004200", "2001004201"  # new assets
+EGYPT_POTTER, EGYPT_POTTER_CHAIN = "2002000000", "2002000001"  # new assets
 MUD, REEDS, MUD_DRIER, REED_FIELD = "2102", "2103", "151998", "151997"
 PATCHED_GUIDS = {OLIVE_PRESS, "31806", "55972", OLIVE_OIL, "2778", "55961", "151750",
                  EGYPT_PRESS, EGYPT_CHAIN, EGYPT_MENU, EGYPT_POOL, *PERFUME_CHAINS}
 PERFUMERY, LAMP_WORKSHOP, AMPHORA_WORKSHOP = "1556002101", "2100200101", "3199"
 TALUDAS = "taludas-oliveoilneedsglass"
-LINE_ID = "2001004149"
+LINE_ID = "2002000002"
 ICON = "data/olive-oil-amphora/ui/icon_olive_oil_amphora.png"
 GAME_LANGUAGES = ("brazilian", "english", "french", "german", "italian", "japanese", "korean", "polish",
                   "russian", "simplified_chinese", "spanish", "traditional_chinese")
@@ -249,7 +249,7 @@ class StaticTests(unittest.TestCase):
         assets = new_assets()
         self.assertEqual(set(assets), {EGYPT_POTTER, EGYPT_POTTER_CHAIN})
         for guid in assets:
-            self.assertTrue(2_001_000_000 <= int(guid) <= 2_001_009_999)
+            self.assertTrue(2_002_000_000 <= int(guid) <= 2_002_000_099)
         potter = assets[EGYPT_POTTER]
         self.assertEqual(potter.findtext("BaseAssetGUID"), AMPHORA_WORKSHOP)
         self.assertEqual(potter.findtext("Values/Building/AssociatedRegions"), "Egyptian")
@@ -322,8 +322,11 @@ class StaticTests(unittest.TestCase):
             self.assertEqual(texts[0][0], LINE_ID, lang)
             self.assertTrue(texts[0][1].strip(), lang)
 
-    def test_line_id_in_personal_range(self):
-        self.assertTrue(2_001_000_000 <= int(LINE_ID) <= 2_001_009_999)
+    def test_new_ids_in_reserved_range(self):
+        # 2.002.000.000-2.002.009.999 is reserved for Loïs Postula on github.com/anno-mods/GuidRanges;
+        # this mod uses 2002000000-2002000099 (ore-traders uses 2002000100-2002000199).
+        for i in (LINE_ID, EGYPT_POTTER, EGYPT_POTTER_CHAIN):
+            self.assertTrue(2_002_000_000 <= int(i) <= 2_002_000_099, i)
 
 
 class PatchSimulationTests(unittest.TestCase):

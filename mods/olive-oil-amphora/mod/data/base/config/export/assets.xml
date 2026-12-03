@@ -79,7 +79,7 @@
     <BaseAssetGUID>3199</BaseAssetGUID>
     <Values>
       <Standard>
-        <GUID>2001004200</GUID>
+        <GUID>2002000000</GUID>
         <Name>Production Household Greco Roman Amphorae (olive-oil-amphora)</Name>
         <IconFilename>data/ui/fhd/base/icon_content/production_goods/icon_3d_amphorae_goods.png</IconFilename>
         <InfoDescription>-6901412390570301234</InfoDescription>
@@ -146,13 +146,13 @@
     <BaseAssetGUID>3300</BaseAssetGUID>
     <Values>
       <Standard>
-        <GUID>2001004201</GUID>
+        <GUID>2002000001</GUID>
         <Name>Production Chain Greco Roman Amphorae (olive-oil-amphora)</Name>
         <IconFilename>data/ui/fhd/base/icon_content/production_goods/icon_3d_amphorae_goods.png</IconFilename>
         <InfoDescription>-6912859977079865418</InfoDescription>
       </Standard>
       <ProductionChain>
-        <Building>2001004200</Building>
+        <Building>2002000000</Building>
         <Tier1>
           <Item><Building>151998</Building></Item>
           <Item><Building>151997</Building></Item>
@@ -165,24 +165,24 @@
     and leaves Aegyptus without reeds, so the Potter switches to them.
   -->
   <Group Condition="#papyrus-stalks-khayi">
-    <ModOp GUID="2001004200" Merge="FactoryBase/FactoryInputs/Item[Product='2103']">
+    <ModOp GUID="2002000000" Merge="FactoryBase/FactoryInputs/Item[Product='2103']">
       <Product>1556231000</Product>
     </ModOp>
   </Group>
   <!-- Build menu: Scribes tier (152081). Unlocked with olive oil (pool 153254, 300 Scribes). -->
   <ModOp GUID="152081" Add="ConstructionCategory/BuildingList"
-         Condition="!ConstructionCategory/BuildingList/Item[Building='2001004201']">
-    <Item><Building>2001004201</Building></Item>
+         Condition="!ConstructionCategory/BuildingList/Item[Building='2002000001']">
+    <Item><Building>2002000001</Building></Item>
   </ModOp>
   <ModOp GUID="153254" Add="AssetPool/AssetList"
-         Condition="!AssetPool/AssetList/Item[Asset='2001004200']">
-    <Item><Asset>2001004201</Asset></Item>
-    <Item><Asset>2001004200</Asset></Item>
+         Condition="!AssetPool/AssetList/Item[Asset='2002000000']">
+    <Item><Asset>2002000001</Asset></Item>
+    <Item><Asset>2002000000</Asset></Item>
   </ModOp>
   <ModOp GUID="152951" Add="ProductionChain/Tier1"
-         Condition="!ProductionChain/Tier1/Item[Building='2001004200']">
+         Condition="!ProductionChain/Tier1/Item[Building='2002000000']">
     <Item>
-      <Building>2001004200</Building>
+      <Building>2002000000</Building>
       <Tier2>
         <Item><Building>151998</Building></Item>
         <Item><Building>151997</Building></Item>
@@ -196,7 +196,7 @@
   -->
   <ModOp GUID="2149" Merge="">
     <Text>
-      <OasisId>2001004149</OasisId>
+      <OasisId>2002000002</OasisId>
     </Text>
   </ModOp>
   <ModOp GUID="2149" Merge="Standard">

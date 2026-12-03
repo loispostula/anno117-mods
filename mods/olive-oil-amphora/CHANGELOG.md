@@ -2,6 +2,10 @@
 
 Each `## X.Y.Z` section is the GitHub release notes and the mod.io file changelog of that version.
 
+## 0.3.2
+- Fix: compatible with Pharos of Dubris. Both mods used GUID 2001004200 (here the Aegyptus Potter), so one replaced the other. The mod now uses its own reserved range (2002000000-2002000002).
+- Aegyptus Potters built with 0.3.0 or 0.3.1 disappear from existing saves: build them again.
+
 ## 0.3.1
 - Aegyptus Potter fixed: it showed a blank icon in the production chain and could miss its output, fuel and cycle. The game replaces a whole block of a derived building, so every block of the Potter is now written in full.
 

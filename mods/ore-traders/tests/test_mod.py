@@ -28,7 +28,7 @@ import templates  # noqa: E402
 
 TEMPLATES = json.loads((FIXTURES / "templates.json").read_text(encoding="utf-8"))
 ISLANDS = json.loads((FIXTURES / "islands.json").read_text(encoding="utf-8"))
-NEW_RANGE = range(2001004300, 2001004400)
+NEW_RANGE = range(2002000100, 2002000200)
 
 
 def sha(b):

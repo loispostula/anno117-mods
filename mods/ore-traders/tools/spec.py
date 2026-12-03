@@ -1,11 +1,13 @@
 """Single source of truth for the mod: GUIDs, LineIds, names, ore lists, island and template choices.
 
 Every vanilla GUID here was read from game update 3.0 (Steam build 26783132) config.rda assets.xml.
-New GUIDs and LineIds use 2001004300-2001004399 (free in vanilla, personal range 2.001.000.000-2.001.009.999).
+New GUIDs and LineIds use 2002000100-2002000199, inside the range 2.002.000.000-2.002.009.999 reserved for
+Loïs Postula in the community registry github.com/anno-mods/GuidRanges (0.1.0 used the personal range and
+collided with Pharos of Dubris).
 """
 
 MOD_ID = "ore-traders-postula"
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 DATA_DIR = "data/ore-traders"
 
 DIFFICULTY_SETTINGS = "2002450"  # DifficultySettings: AvailableThirdParties, NormalAutoParticipants
@@ -25,9 +27,13 @@ LANGS = ("brazilian", "english", "french", "german", "italian", "japanese", "kor
 TRADERS = {
     "latium": {
         "region": "Roman",
-        "trader": "2001004300", "harbour": "2001004301", "lighthouse": "2001004302", "random_island": "2001004303",
+        "trader": "2002000100", "harbour": "2002000101", "lighthouse": "2002000102", "random_island": "2002000103",
         "base_trader": "32777", "base_harbour": "33047", "base_lighthouse": "39476",  # Diana
         "base_tiers": ["", "43965", "43966", "43967"],  # Diana's OfferedGoods tier UnlockConditions
+        # Own face: Portrait 38942 "Resident Roman Tier 3 (Equites)", used by no other participant
+        # (the equites leased the Roman mines). Vanilla icon of that Portrait asset.
+        "portrait": "38942",
+        "portrait_icon": "data/ui/fhd/base/icon_content/portraits/portrait_resident_roman_tier3_eques.png",
         "ores": ["2085", "2080", "2078", "2084", "8563", "31697", "2091", "2090"],
         "city_region_tag": "Roman",
         "island": {
@@ -36,14 +42,17 @@ TRADERS = {
             # 69186: Diana's campaign lighthouse (BaseAssetGUID 39476), hidden at start, no other reference.
             "remove": ["69186"],
         },
-        "lines": {"name": "2001004305", "city": "2001004306", "description": "2001004307",
-                  "harbour": "2001004308", "lighthouse": "2001004309"},
+        "lines": {"name": "2002000105", "city": "2002000106", "description": "2002000107",
+                  "harbour": "2002000108", "lighthouse": "2002000109"},
     },
     "albion": {
         "region": "Celtic",
-        "trader": "2001004310", "harbour": "2001004311", "lighthouse": "2001004312", "random_island": "2001004313",
+        "trader": "2002000110", "harbour": "2002000111", "lighthouse": "2002000112", "random_island": "2002000113",
         "base_trader": "27124", "base_harbour": "37203", "base_lighthouse": "39478",  # Procurator Corvinus
         "base_tiers": ["", "43970", "43971", "43972", "109173", "109514", "109518"],
+        # Own face: Portrait 38959 "Resident Celtic Tier 2 (Smith)", used by no other participant.
+        "portrait": "38959",
+        "portrait_icon": "data/ui/fhd/base/icon_content/portraits/portrait_resident_celtic_tier2_smith.png",
         "ores": ["2085", "2080", "2078", "2079", "2100", "2099", "2101", "2091"],
         "city_region_tag": "Celtic",
         "island": {
@@ -51,8 +60,8 @@ TRADERS = {
             "name": "ore_traders_albion",
             "remove": [],
         },
-        "lines": {"name": "2001004315", "city": "2001004316", "description": "2001004317",
-                  "harbour": "2001004318", "lighthouse": "2001004319"},
+        "lines": {"name": "2002000115", "city": "2002000116", "description": "2002000117",
+                  "harbour": "2002000118", "lighthouse": "2002000119"},
     },
 }
 
