@@ -109,6 +109,7 @@ def trader_assets(xml, key, t):
         raise SystemExit("an ore is a preferred good of the base trader (never offered)")
 
     participant = block(base, "Participant")
+    set_text(participant, "Portrait", t["portrait"])
     set_text(participant, "InfoCornerDescription", t["lines"]["description"])
     set_text(participant, "QuestStarterObject", t["lighthouse"])
     obj = block(base, "Object")
@@ -123,8 +124,10 @@ def trader_assets(xml, key, t):
         e.text = t["lines"]["city"]
     if third.findtext("AllowedRegions") != t["region"] or third.findtext("IslandPlacement") != "InFirstSessionUnique":
         raise SystemExit("unexpected ThirdParty block")
+    st = standard(base, t["trader"], f"Ore Trader {t['region']} ({name}) (ore-traders)")
+    set_text(st, "IconFilename", t["portrait_icon"])
     trader_a = child_asset(t["base_trader"], [
-        standard(base, t["trader"], f"Ore Trader {t['region']} ({name}) (ore-traders)"),
+        st,
         text_block(t["lines"]["name"]), participant, obj, trader, third])
 
     hb = vanilla_values(xml, t["base_harbour"])

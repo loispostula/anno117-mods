@@ -1,43 +1,43 @@
 <ModOps>
   <ModOp Add="/TextExport/Texts[1]">
     <Text>
-      <LineId>2001004305</LineId>
+      <LineId>2002000105</LineId>
       <Text>メタラリウス</Text>
     </Text>
     <Text>
-      <LineId>2001004306</LineId>
+      <LineId>2002000106</LineId>
       <Text>フォディナエ</Text>
     </Text>
     <Text>
-      <LineId>2001004307</LineId>
+      <LineId>2002000107</LineId>
       <Text>メタラリウスはラティウムの鉱山を借り受けている。彼は自分の島から、代金を払う総督なら誰にでも石炭、鉱石、石材を売る。</Text>
     </Text>
     <Text>
-      <LineId>2001004308</LineId>
+      <LineId>2002000108</LineId>
       <Text>メタラリウスの港</Text>
     </Text>
     <Text>
-      <LineId>2001004309</LineId>
+      <LineId>2002000109</LineId>
       <Text>メタラリウスの灯台</Text>
     </Text>
     <Text>
-      <LineId>2001004315</LineId>
+      <LineId>2002000115</LineId>
       <Text>ゴバンニクス</Text>
     </Text>
     <Text>
-      <LineId>2001004316</LineId>
+      <LineId>2002000116</LineId>
       <Text>ダン・ゴバン</Text>
     </Text>
     <Text>
-      <LineId>2001004317</LineId>
+      <LineId>2002000117</LineId>
       <Text>丘陵の鍛冶屋の息子ゴバンニクスは、銀で支払う者なら誰とでもアルビオンの鉱石と石材を取引する。</Text>
     </Text>
     <Text>
-      <LineId>2001004318</LineId>
+      <LineId>2002000118</LineId>
       <Text>ゴバンニクスの港</Text>
     </Text>
     <Text>
-      <LineId>2001004319</LineId>
+      <LineId>2002000119</LineId>
       <Text>ゴバンニクスの灯台</Text>
     </Text>
   </ModOp>

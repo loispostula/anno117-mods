@@ -1,43 +1,43 @@
 <ModOps>
   <ModOp Add="/TextExport/Texts[1]">
     <Text>
-      <LineId>2001004305</LineId>
+      <LineId>2002000105</LineId>
       <Text>Metallarius</Text>
     </Text>
     <Text>
-      <LineId>2001004306</LineId>
+      <LineId>2002000106</LineId>
       <Text>Fodinae</Text>
     </Text>
     <Text>
-      <LineId>2001004307</LineId>
+      <LineId>2002000107</LineId>
       <Text>Metallarius arrenda as minas do Lácio. De sua ilha, vende carvão, minérios e pedra a qualquer governador que pague.</Text>
     </Text>
     <Text>
-      <LineId>2001004308</LineId>
+      <LineId>2002000108</LineId>
       <Text>Porto de Metallarius</Text>
     </Text>
     <Text>
-      <LineId>2001004309</LineId>
+      <LineId>2002000109</LineId>
       <Text>Farol de Metallarius</Text>
     </Text>
     <Text>
-      <LineId>2001004315</LineId>
+      <LineId>2002000115</LineId>
       <Text>Gobannix</Text>
     </Text>
     <Text>
-      <LineId>2001004316</LineId>
+      <LineId>2002000116</LineId>
       <Text>Dun Gobann</Text>
     </Text>
     <Text>
-      <LineId>2001004317</LineId>
+      <LineId>2002000117</LineId>
       <Text>Gobannix, filho de um ferreiro das colinas, negocia os minérios e a pedra de Albion com quem pagar em prata.</Text>
     </Text>
     <Text>
-      <LineId>2001004318</LineId>
+      <LineId>2002000118</LineId>
       <Text>Porto de Gobannix</Text>
     </Text>
     <Text>
-      <LineId>2001004319</LineId>
+      <LineId>2002000119</LineId>
       <Text>Farol de Gobannix</Text>
     </Text>
   </ModOp>

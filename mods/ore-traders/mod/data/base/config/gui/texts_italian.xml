@@ -1,43 +1,43 @@
 <ModOps>
   <ModOp Add="/TextExport/Texts[1]">
     <Text>
-      <LineId>2001004305</LineId>
+      <LineId>2002000105</LineId>
       <Text>Metallarius</Text>
     </Text>
     <Text>
-      <LineId>2001004306</LineId>
+      <LineId>2002000106</LineId>
       <Text>Fodinae</Text>
     </Text>
     <Text>
-      <LineId>2001004307</LineId>
+      <LineId>2002000107</LineId>
       <Text>Metallarius ha in concessione le miniere del Lazio. Dalla sua isola vende carbone, minerali e pietra a ogni governatore che paga.</Text>
     </Text>
     <Text>
-      <LineId>2001004308</LineId>
+      <LineId>2002000108</LineId>
       <Text>Porto di Metallarius</Text>
     </Text>
     <Text>
-      <LineId>2001004309</LineId>
+      <LineId>2002000109</LineId>
       <Text>Faro di Metallarius</Text>
     </Text>
     <Text>
-      <LineId>2001004315</LineId>
+      <LineId>2002000115</LineId>
       <Text>Gobannix</Text>
     </Text>
     <Text>
-      <LineId>2001004316</LineId>
+      <LineId>2002000116</LineId>
       <Text>Dun Gobann</Text>
     </Text>
     <Text>
-      <LineId>2001004317</LineId>
+      <LineId>2002000117</LineId>
       <Text>Gobannix, figlio di un fabbro delle colline, commercia minerali e pietra di Albion con chiunque paghi in argento.</Text>
     </Text>
     <Text>
-      <LineId>2001004318</LineId>
+      <LineId>2002000118</LineId>
       <Text>Porto di Gobannix</Text>
     </Text>
     <Text>
-      <LineId>2001004319</LineId>
+      <LineId>2002000119</LineId>
       <Text>Faro di Gobannix</Text>
     </Text>
   </ModOp>

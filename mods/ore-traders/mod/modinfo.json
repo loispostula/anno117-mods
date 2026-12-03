@@ -1,5 +1,5 @@
 {
-  "Version": "0.1.0",
+  "Version": "0.2.0",
   "Anno": 8,
   "ModID": "ore-traders-postula",
   "Difficulty": "easier",
@@ -32,12 +32,16 @@
   },
   "KnownIssues": [
     {
-      "English": "Not yet tested in game.",
-      "French": "Pas encore testé en jeu."
+      "English": "Seen in game: the traders, their islands and harbours. Not yet seen: the ore offers and their refill.",
+      "French": "Vu en jeu : les marchands, leurs îles et leurs ports. Pas encore vu : les offres de minerai et leur recharge."
     },
     {
       "English": "No ore trader in Aegyptus: its map has no free island slot.",
       "French": "Pas de marchand de minerai en Aegyptus : sa carte n'a pas d'emplacement d'île libre."
+    },
+    {
+      "English": "0.2.0 changes every GUID (0.1.0 collided with Pharos of Dubris): games started with 0.1.0 lose the two traders. Start a new game.",
+      "French": "La 0.2.0 change tous les GUID (la 0.1.0 entrait en conflit avec Pharos of Dubris) : les parties commencées avec la 0.1.0 perdent les deux marchands. Commencez une nouvelle partie."
     }
   ],
   "AssetsPath": "data/base/config/export/assets.xml"

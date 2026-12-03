@@ -33,7 +33,7 @@ No vanilla factory consumes a product that is also a household need (scanned all
 | `roman-night-lamps-koopas` 1.2.0 | `assets.xml` | factory `2100200101` inputs `2086`, `2149`; output `2100200100`; chain `2100200202` Tier1 `4831`, `2970` |
 | `taludas-oliveoilneedsglass` 1.0.0 (declared Incompatible) | `assets.xml` | `Add="@4831/FactoryBase/FactoryInputs"` glass `2117` (StorageAmount 3); adds `3074` to `31806` and `55972` Tier1; Glass Smelter rebalance; trigger `1999100012` |
 
-Upstream LineIds in use: `2001000010`, `2001000011` (lamps), `2001000020`–`2001000022` (perfume). This mod uses `2001004149`.
+Upstream LineIds in use: `2001000010`, `2001000011` (lamps), `2001000020`–`2001000022` (perfume). This mod used `2001004149` up to 0.3.1, `2002000002` since 0.3.2.
 
 Neither supported mod patches `4831`, `31806`, `55972`, `2149`, `2778` or `55961` (checked by `UpstreamTests`).
 
@@ -82,4 +82,4 @@ Source: vanilla `assets.xml` of game 3.0 (Steam build 26783132, `config.rda` ent
 - `151750` Need Greco-Roman Household Olive Oil (calculator data). **confirmed** (calculator)
 - `BaseAssetGUID`: 962 vanilla assets use it; none is a production building. Child lists either patch the parent's items by index (`VectorElement/InheritedIndex`) or give a complete list (e.g. Costs of `153386`, `153326`). **Confirmed in game (player screenshot, 0.3.0):** a child `Standard` block with only GUID and Name loses the base's `IconFilename` (placeholder icon in the chain view), so a property block given by the child replaces the base's block as a whole. 0.3.1 writes complete blocks.
 - Mod loader: an `<Asset>` can sit directly in `<ModOps>` (Anno 117), after the `Add="/AssetList/Groups[last()]"` workaround ModOp (`docs/changes-117.md`). **confirmed** (docs)
-- GUIDs `2001004200`–`2001004209` unused in vanilla. **confirmed**
+- GUIDs `2001004200`–`2001004209` unused in vanilla. **confirmed** (but `2001004200` is used by Pharos of Dubris; since 0.3.2 the mod uses `2002000000`–`2002000001`, unused in vanilla, **confirmed**)

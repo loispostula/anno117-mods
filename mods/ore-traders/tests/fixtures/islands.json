@@ -3,19 +3,19 @@
   "source": "data/base/provinces/roman/islands/3rdparty/roman_island_3rdparty_trader_01",
   "source_a7m_archive": "zz_patchfiles_200.rda",
   "source_a7m_sha256": "efa1a4e243cf194a7997a2c831404ecea55bb8020d1e6cdce57c5fa5785bfec2",
-  "gamedata_sha256": "c4815e50f1fd657e4a02e3a9f6c4c9b17d2cd6e43974861d38474a0d49eb6efa",
+  "gamedata_sha256": "f2cda6f949aa8b629e4e1e09b140bfbfe4ef3a057ca64267c5c4406245c9c9bb",
   "rd3d_sha256": "1b1c9e6b9d3dc8f66e3717dd8ea763db7a3393b313680436b1fbf0b94705fe31",
   "changes": [
    "a7minfo SourceMap data\\base\\provinces\\roman\\islands\\3rdparty\\roman_island_3rdparty_trader_01\\roman_island_3rdparty_trader_01.a7me -> data\\ore-traders\\islands\\ore_traders_latium\\ore_traders_latium.a7me",
-   "area 0 GameObject: guid 33047 -> 2001004301",
-   "area 0 GameObject: guid 39476 -> 2001004302",
+   "area 0 GameObject: guid 33047 -> 2002000101",
+   "area 0 GameObject: guid 39476 -> 2002000102",
    "area 0 GameObject: removed object guid 69186",
-   "area 0: OwnerProfile 32777 -> 2001004300 x20"
+   "area 0: OwnerProfile 32777 -> 2002000100 x20"
   ],
   "our_id_counts": {
-   "2001004300": 20,
-   "2001004301": 1,
-   "2001004302": 1
+   "2002000100": 20,
+   "2002000101": 1,
+   "2002000102": 1
   },
   "files": {
    "data/ore-traders/islands/ore_traders_latium/_gamedata/ore_traders_latium/activemapimage.png": {
@@ -1580,7 +1580,7 @@
    },
    "data/ore-traders/islands/ore_traders_latium/ore_traders_latium.a7m": {
     "size": 1784509,
-    "sha256": "1cff921e229ce49599a7fc5a6b282ed4c1d5d93f0619cf20c627ec9b33a109b3"
+    "sha256": "db4c545ae39fe256d7702728b2bb88922aeb5aef551d52cf8b63a9a7280dac9b"
    },
    "data/ore-traders/islands/ore_traders_latium/ore_traders_latium.a7me": {
     "size": 786,
@@ -1596,19 +1596,19 @@
   "source": "data/base/provinces/celtic/islands/3rdparty/celtic_island_3rdparty_trader_01",
   "source_a7m_archive": "zz_patchfiles_300.rda",
   "source_a7m_sha256": "70eb6263d08052bb3b8227ea575d76ad9cba2f50f18cc4dd841a31698356ac4c",
-  "gamedata_sha256": "9998641e704fad2738e297afeac339136cece6261940cd9f894ee765ad919923",
+  "gamedata_sha256": "8d2e9a415e80448df938ca28def9dfc864a3e4a58e75ae3517aeefa2b147d7f4",
   "rd3d_sha256": "7c9ec137ef7bdfbf4520d56427876cef934397467bbf47b50f3cb09fa93ffcc3",
   "changes": [
    "a7minfo SourceMap data\\base\\provinces\\celtic\\islands\\3rdparty\\celtic_island_3rdparty_trader_01\\celtic_island_3rdparty_trader_01.a7me -> data\\ore-traders\\islands\\ore_traders_albion\\ore_traders_albion.a7me",
-   "area 0: OwnerProfile 27124 -> 2001004310 x167",
-   "area 1 GameObject: guid 37203 -> 2001004311",
-   "area 1 GameObject: guid 39478 -> 2001004312",
-   "area 1: OwnerProfile 27124 -> 2001004310 x18"
+   "area 0: OwnerProfile 27124 -> 2002000110 x167",
+   "area 1 GameObject: guid 37203 -> 2002000111",
+   "area 1 GameObject: guid 39478 -> 2002000112",
+   "area 1: OwnerProfile 27124 -> 2002000110 x18"
   ],
   "our_id_counts": {
-   "2001004310": 185,
-   "2001004311": 1,
-   "2001004312": 1
+   "2002000110": 185,
+   "2002000111": 1,
+   "2002000112": 1
   },
   "files": {
    "data/ore-traders/islands/ore_traders_albion/_gamedata/ore_traders_albion/activemapimage.png": {
@@ -3320,8 +3320,8 @@
     "sha256": "931ea8f49cfbfb0c93f4923f96dda3b5422b886883be5da6d819e75bfff632f0"
    },
    "data/ore-traders/islands/ore_traders_albion/ore_traders_albion.a7m": {
-    "size": 979693,
-    "sha256": "262aaf826f5574ded18777f736f81c57ac063decd7134ca6dee1049ad744019d"
+    "size": 979650,
+    "sha256": "add00bceed45735f880eb5df4a04e8fd0d4b9aadb6873cb7c1551c20fe1cf85a"
    },
    "data/ore-traders/islands/ore_traders_albion/ore_traders_albion.a7me": {
     "size": 575,

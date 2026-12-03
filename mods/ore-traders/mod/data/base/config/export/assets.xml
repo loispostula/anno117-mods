@@ -6,24 +6,24 @@
     <BaseAssetGUID>32777</BaseAssetGUID>
     <Values>
       <Standard>
-        <GUID>2001004300</GUID>
+        <GUID>2002000100</GUID>
         <Name>Ore Trader Roman (Metallarius) (ore-traders)</Name>
-        <IconFilename>data/ui/fhd/base/icon_content/portraits/portrait_trader_diana.png</IconFilename>
+        <IconFilename>data/ui/fhd/base/icon_content/portraits/portrait_resident_roman_tier3_eques.png</IconFilename>
       </Standard>
       <Text>
-        <OasisId>2001004305</OasisId>
+        <OasisId>2002000105</OasisId>
       </Text>
       <Participant>
-        <Portrait>33071</Portrait>
+        <Portrait>38942</Portrait>
         <CompanyIcon>77589</CompanyIcon>
         <InfoCornerInfoTip>25000162</InfoCornerInfoTip>
-        <InfoCornerDescription>2001004307</InfoCornerDescription>
-        <QuestStarterObject>2001004302</QuestStarterObject>
+        <InfoCornerDescription>2002000107</InfoCornerDescription>
+        <QuestStarterObject>2002000102</QuestStarterObject>
         <ShipDropRewardPool>95446</ShipDropRewardPool>
         <DefaultColor>130000</DefaultColor>
       </Participant>
       <Object>
-        <DefaultProfile>2001004300</DefaultProfile>
+        <DefaultProfile>2002000100</DefaultProfile>
       </Object>
       <Trader>
         <OfferedGoods>
@@ -459,7 +459,7 @@
           </Item>
         </ShipOfferPresets>
         <UnitInterval>1800000</UnitInterval>
-        <KontorBuilding>2001004301</KontorBuilding>
+        <KontorBuilding>2002000101</KontorBuilding>
         <HideFeedbackGroupsDuringVolcanoEruptions>
           <Item>
             <FeedbackGroupName>villa_earthquake_damage</FeedbackGroupName>
@@ -471,10 +471,10 @@
         <IslandPlacement>InFirstSessionUnique</IslandPlacement>
         <PredefinedCityNames>
           <Meta>
-            <PredefinedCityName>2001004306</PredefinedCityName>
+            <PredefinedCityName>2002000106</PredefinedCityName>
           </Meta>
           <Roman>
-            <PredefinedCityName>2001004306</PredefinedCityName>
+            <PredefinedCityName>2002000106</PredefinedCityName>
           </Roman>
         </PredefinedCityNames>
       </ThirdParty>
@@ -484,12 +484,12 @@
     <BaseAssetGUID>33047</BaseAssetGUID>
     <Values>
       <Standard>
-        <GUID>2001004301</GUID>
+        <GUID>2002000101</GUID>
         <Name>Harbor Ore Trader Roman (Metallarius) (ore-traders)</Name>
         <IconFilename>data/ui/fhd/base/icon_content/building/icon_3d_harbour_kontor.png</IconFilename>
       </Standard>
       <Text>
-        <OasisId>2001004308</OasisId>
+        <OasisId>2002000108</OasisId>
       </Text>
       <Object>
         <Variations>
@@ -498,7 +498,7 @@
           </Item>
         </Variations>
         <AssignDefaultProfile>1</AssignDefaultProfile>
-        <DefaultProfile>2001004300</DefaultProfile>
+        <DefaultProfile>2002000100</DefaultProfile>
       </Object>
     </Values>
   </Asset>
@@ -506,13 +506,13 @@
     <BaseAssetGUID>39476</BaseAssetGUID>
     <Values>
       <Standard>
-        <GUID>2001004302</GUID>
+        <GUID>2002000102</GUID>
         <Name>Harbor Ore Trader Roman QuestObject Lighthouse (Metallarius) (ore-traders)</Name>
         <IconFilename>data/ui/fhd/base/icon_content/infrastructure/icon_3d_lighthouse_diana.png</IconFilename>
         <InfoDescription>-6914409237961064308</InfoDescription>
       </Standard>
       <Text>
-        <OasisId>2001004309</OasisId>
+        <OasisId>2002000109</OasisId>
       </Text>
       <Object>
         <Variations>
@@ -520,7 +520,7 @@
             <Filename>data/base/graphics/roman/buildings/3rd_party/3rd_party_questobject/3rd_party_questobject.cfg</Filename>
           </Item>
         </Variations>
-        <DefaultProfile>2001004300</DefaultProfile>
+        <DefaultProfile>2002000100</DefaultProfile>
       </Object>
     </Values>
   </Asset>
@@ -528,7 +528,7 @@
     <Template>RandomIsland</Template>
     <Values>
       <Standard>
-        <GUID>2001004303</GUID>
+        <GUID>2002000103</GUID>
         <Name>ore_traders_latium_random_island_3rdparty (ore-traders)</Name>
       </Standard>
       <RandomIsland>
@@ -536,7 +536,7 @@
         <IslandRegion>Roman</IslandRegion>
         <IslandDifficulty>Normal;Hard</IslandDifficulty>
         <IslandType>ThirdParty</IslandType>
-        <ThirdPartyProfile>2001004300</ThirdPartyProfile>
+        <ThirdPartyProfile>2002000100</ThirdPartyProfile>
       </RandomIsland>
     </Values>
   </Asset>
@@ -545,24 +545,24 @@
     <BaseAssetGUID>27124</BaseAssetGUID>
     <Values>
       <Standard>
-        <GUID>2001004310</GUID>
+        <GUID>2002000110</GUID>
         <Name>Ore Trader Celtic (Gobannix) (ore-traders)</Name>
-        <IconFilename>data/ui/fhd/base/icon_content/portraits/portrait_trader_corvinus.png</IconFilename>
+        <IconFilename>data/ui/fhd/base/icon_content/portraits/portrait_resident_celtic_tier2_smith.png</IconFilename>
       </Standard>
       <Text>
-        <OasisId>2001004315</OasisId>
+        <OasisId>2002000115</OasisId>
       </Text>
       <Participant>
-        <Portrait>38059</Portrait>
+        <Portrait>38959</Portrait>
         <CompanyIcon>106667</CompanyIcon>
         <InfoCornerInfoTip>25000162</InfoCornerInfoTip>
-        <InfoCornerDescription>2001004317</InfoCornerDescription>
-        <QuestStarterObject>2001004312</QuestStarterObject>
+        <InfoCornerDescription>2002000117</InfoCornerDescription>
+        <QuestStarterObject>2002000112</QuestStarterObject>
         <ShipDropRewardPool>95448</ShipDropRewardPool>
         <DefaultColor>130002</DefaultColor>
       </Participant>
       <Object>
-        <DefaultProfile>2001004310</DefaultProfile>
+        <DefaultProfile>2002000110</DefaultProfile>
       </Object>
       <Trader>
         <OfferedGoods>
@@ -1158,17 +1158,17 @@
           </Item>
         </ShipOfferPresets>
         <UnitInterval>1800000</UnitInterval>
-        <KontorBuilding>2001004311</KontorBuilding>
+        <KontorBuilding>2002000111</KontorBuilding>
       </Trader>
       <ThirdParty>
         <AllowedRegions>Celtic</AllowedRegions>
         <IslandPlacement>InFirstSessionUnique</IslandPlacement>
         <PredefinedCityNames>
           <Meta>
-            <PredefinedCityName>2001004316</PredefinedCityName>
+            <PredefinedCityName>2002000116</PredefinedCityName>
           </Meta>
           <Celtic>
-            <PredefinedCityName>2001004316</PredefinedCityName>
+            <PredefinedCityName>2002000116</PredefinedCityName>
           </Celtic>
         </PredefinedCityNames>
       </ThirdParty>
@@ -1178,12 +1178,12 @@
     <BaseAssetGUID>37203</BaseAssetGUID>
     <Values>
       <Standard>
-        <GUID>2001004311</GUID>
+        <GUID>2002000111</GUID>
         <Name>Harbor Ore Trader Celtic (Gobannix) (ore-traders)</Name>
         <IconFilename>data/ui/fhd/base/icon_content/building/icon_3d_harbour_kontor.png</IconFilename>
       </Standard>
       <Text>
-        <OasisId>2001004318</OasisId>
+        <OasisId>2002000118</OasisId>
       </Text>
       <Object>
         <Variations>
@@ -1192,7 +1192,7 @@
           </Item>
         </Variations>
         <AssignDefaultProfile>1</AssignDefaultProfile>
-        <DefaultProfile>2001004310</DefaultProfile>
+        <DefaultProfile>2002000110</DefaultProfile>
       </Object>
     </Values>
   </Asset>
@@ -1200,13 +1200,13 @@
     <BaseAssetGUID>39478</BaseAssetGUID>
     <Values>
       <Standard>
-        <GUID>2001004312</GUID>
+        <GUID>2002000112</GUID>
         <Name>Harbor Ore Trader Celtic QuestObject Lighthouse (Gobannix) (ore-traders)</Name>
         <IconFilename>data/ui/fhd/base/icon_content/infrastructure/icon_3d_lighthouse_corvinus.png</IconFilename>
         <InfoDescription>-6914409237961064308</InfoDescription>
       </Standard>
       <Text>
-        <OasisId>2001004319</OasisId>
+        <OasisId>2002000119</OasisId>
       </Text>
       <Object>
         <Variations>
@@ -1214,7 +1214,7 @@
             <Filename>data/base/graphics/roman/buildings/3rd_party/3rd_party_questobject/3rd_party_questobject.cfg</Filename>
           </Item>
         </Variations>
-        <DefaultProfile>2001004310</DefaultProfile>
+        <DefaultProfile>2002000110</DefaultProfile>
       </Object>
     </Values>
   </Asset>
@@ -1222,7 +1222,7 @@
     <Template>RandomIsland</Template>
     <Values>
       <Standard>
-        <GUID>2001004313</GUID>
+        <GUID>2002000113</GUID>
         <Name>ore_traders_albion_random_island_3rdparty (ore-traders)</Name>
       </Standard>
       <RandomIsland>
@@ -1230,50 +1230,50 @@
         <IslandRegion>Celtic</IslandRegion>
         <IslandDifficulty>Normal;Hard</IslandDifficulty>
         <IslandType>ThirdParty</IslandType>
-        <ThirdPartyProfile>2001004310</ThirdPartyProfile>
+        <ThirdPartyProfile>2002000110</ThirdPartyProfile>
       </RandomIsland>
     </Values>
   </Asset>
   <!-- New game setup: the traders exist and can get an island (DifficultySettings 2002450). -->
-  <ModOp GUID="2002450" Add="DifficultySettings/AvailableThirdParties" Condition="!DifficultySettings/AvailableThirdParties/Item[Profile='2001004300']">
+  <ModOp GUID="2002450" Add="DifficultySettings/AvailableThirdParties" Condition="!DifficultySettings/AvailableThirdParties/Item[Profile='2002000100']">
     <Item>
-      <Profile>2001004300</Profile>
+      <Profile>2002000100</Profile>
     </Item>
   </ModOp>
-  <ModOp GUID="2002450" Add="DifficultySettings/NormalAutoParticipants" Condition="!DifficultySettings/NormalAutoParticipants/Item[Profile='2001004300']">
+  <ModOp GUID="2002450" Add="DifficultySettings/NormalAutoParticipants" Condition="!DifficultySettings/NormalAutoParticipants/Item[Profile='2002000100']">
     <Item>
-      <Profile>2001004300</Profile>
+      <Profile>2002000100</Profile>
     </Item>
   </ModOp>
-  <ModOp GUID="2002450" Add="DifficultySettings/AvailableThirdParties" Condition="!DifficultySettings/AvailableThirdParties/Item[Profile='2001004310']">
+  <ModOp GUID="2002450" Add="DifficultySettings/AvailableThirdParties" Condition="!DifficultySettings/AvailableThirdParties/Item[Profile='2002000110']">
     <Item>
-      <Profile>2001004310</Profile>
+      <Profile>2002000110</Profile>
     </Item>
   </ModOp>
-  <ModOp GUID="2002450" Add="DifficultySettings/NormalAutoParticipants" Condition="!DifficultySettings/NormalAutoParticipants/Item[Profile='2001004310']">
+  <ModOp GUID="2002450" Add="DifficultySettings/NormalAutoParticipants" Condition="!DifficultySettings/NormalAutoParticipants/Item[Profile='2002000110']">
     <Item>
-      <Profile>2001004310</Profile>
+      <Profile>2002000110</Profile>
     </Item>
   </ModOp>
   <!-- Same pools as the vanilla traders and harbours (quests: meet a trader, deliver to a kontor). -->
-  <ModOp GUID="154547" Add="AssetPool/AssetList" Condition="!AssetPool/AssetList/Item[Asset='2001004300']">
+  <ModOp GUID="154547" Add="AssetPool/AssetList" Condition="!AssetPool/AssetList/Item[Asset='2002000100']">
     <Item>
-      <Asset>2001004300</Asset>
+      <Asset>2002000100</Asset>
     </Item>
   </ModOp>
-  <ModOp GUID="30930" Add="AssetPool/AssetList" Condition="!AssetPool/AssetList/Item[Asset='2001004301']">
+  <ModOp GUID="30930" Add="AssetPool/AssetList" Condition="!AssetPool/AssetList/Item[Asset='2002000101']">
     <Item>
-      <Asset>2001004301</Asset>
+      <Asset>2002000101</Asset>
     </Item>
   </ModOp>
-  <ModOp GUID="154547" Add="AssetPool/AssetList" Condition="!AssetPool/AssetList/Item[Asset='2001004310']">
+  <ModOp GUID="154547" Add="AssetPool/AssetList" Condition="!AssetPool/AssetList/Item[Asset='2002000110']">
     <Item>
-      <Asset>2001004310</Asset>
+      <Asset>2002000110</Asset>
     </Item>
   </ModOp>
-  <ModOp GUID="30930" Add="AssetPool/AssetList" Condition="!AssetPool/AssetList/Item[Asset='2001004311']">
+  <ModOp GUID="30930" Add="AssetPool/AssetList" Condition="!AssetPool/AssetList/Item[Asset='2002000111']">
     <Item>
-      <Asset>2001004311</Asset>
+      <Asset>2002000111</Asset>
     </Item>
   </ModOp>
 </ModOps>
